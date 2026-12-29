@@ -1,5 +1,13 @@
 # Tradução pt-BR para roteadores Xiaomi/Redmi (firmware MiWiFi chinês)
 
+> Este projeto depende inteiramente da ferramenta
+> **[xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher)**, de
+> **[openwrt-xiaomi](https://github.com/openwrt-xiaomi)** — é ela quem abre
+> SSH no roteador, instala o idioma e faz todo o trabalho pesado. Este
+> repositório só adiciona um arquivo de tradução para ela usar e, à parte,
+> um menu opcional em português (veja `menu-pt-wrapper/`). Crédito e
+> agradecimento aos mantenedores do xmir-patcher.
+
 Este pacote adiciona **português do Brasil** à interface web (LuCI) do
 firmware original chinês de roteadores Xiaomi/Redmi da linha MiWiFi, usando
 o recurso **"Install EN/RU languages"** da ferramenta
@@ -37,7 +45,15 @@ viu.
   xmir-patcher espera (mesmo formato de `data/base.en.po` e
   `data/base.ru.po` do projeto original).
 - `lang_patch.pt-br.diff` — ajuste **obrigatório** em `data/lang_patch.sh`
-  para o pt-BR aparecer no seletor de idiomas (veja "Como usar").
+  para o pt-BR aparecer no seletor de idiomas (veja "Como usar"), e um
+  ajuste em `data/lang_uninstall.sh` para a desinstalação limpar de
+  verdade os idiomas antes registrados (sem isso, um idioma já instalado
+  uma vez fica preso no seletor mesmo depois de "desinstalar" — veja
+  "Status").
+- `menu-pt-wrapper/` — um menu interativo opcional em português para rodar
+  o xmir-patcher (em vez de traduzir os arquivos originais dele, que não
+  têm licença declarada, escrevemos um menu próprio do zero que só chama os
+  scripts originais sem modificá-los). Veja o README dentro da pasta.
 
 ## Como usar
 

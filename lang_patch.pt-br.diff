@@ -32,3 +32,34 @@ base.en e base.pt-br.
 Se você já tinha instalado os idiomas antes de aplicar este diff, use
 primeiro a opção "8 - Other functions → Uninstall EN/RU languages" do
 menu.py e depois instale de novo, para o lang_patch.sh corrigido rodar.
+
+--------------------------------------------------------------------------
+
+SEGUNDO ajuste, também necessário: data/lang_uninstall.sh original nunca
+remove o registro dos idiomas (`uci set luci.languages.*`) nem os arquivos
+.lmo extras da pasta real do sistema — ele só restaura uma cópia de backup
+dos arquivos que já existiam ANTES da primeira instalação de idioma (ou
+seja, nenhum, no caso de en/ru/pt-br). Resultado: depois de "desinstalar",
+um idioma que você instalou uma vez continua aparecendo no seletor para
+sempre, mesmo depois de reinstalar com um lang_patch.sh já corrigido
+(confirmado em teste real). Sem este segundo ajuste, o primeiro acima não
+resolve sozinho se você já tinha instalado o russo antes.
+
+--- a/data/lang_uninstall.sh
++++ b/data/lang_uninstall.sh
+@@ -42,6 +42,15 @@
+ rm -f $SYNCOBJECT1
+ rm -f $SYNCOBJECT2
+
++# Fix (pt-br package): a desinstalação original não remove os idiomas
++# registrados nem os .lmo extras instalados — só restaura o backup
++# original (que não tinha nenhum). Limpa isso também.
++uci delete luci.languages.ru 2>/dev/null
++uci delete luci.languages.en 2>/dev/null
++uci delete luci.languages.pt-br 2>/dev/null
++uci commit luci
++rm -f /usr/lib/lua/luci/i18n/base.en.lmo
++rm -f /usr/lib/lua/luci/i18n/base.ru.lmo
++rm -f /usr/lib/lua/luci/i18n/base.pt-br.lmo
++
+ luci-reload
