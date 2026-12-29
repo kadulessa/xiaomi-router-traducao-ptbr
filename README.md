@@ -136,9 +136,15 @@ xmir-patcher).
   o xmir-patcher (em vez de traduzir os arquivos originais dele, que não
   têm licença declarada, escrevemos um menu próprio do zero que só chama os
   scripts originais sem modificá-los). Veja o README dentro da pasta.
-- `scripts/apply_pt_br_translation.py` — aplica tudo automaticamente (veja
-  "Como usar" abaixo): copia o catálogo, remove o russo e corrige os dois
-  scripts shell. Substitui os passos manuais 2 e 3 de baixo.
+- `scripts/traduzir_tudo.py` — **script recomendado**: roda, em sequência,
+  `apply_pt_br_translation.py`, a instalação do idioma direto por SSH (sem
+  precisar abrir o menu do xmir-patcher) e `patch_hardcoded_strings.py`,
+  tudo com um único comando (veja "Como usar" abaixo). Único pré-requisito:
+  o SSH do roteador já estar habilitado.
+- `scripts/apply_pt_br_translation.py` — aplica só a parte local
+  automaticamente: copia o catálogo, remove o russo e corrige os dois
+  scripts shell. Usado por `traduzir_tudo.py`; chame direto só se quiser
+  rodar os passos separadamente (veja "Como usar").
 - `scripts/find_missing_translations.py` e `scripts/merge_translations.py`
   — ferramentas para quem quiser **contribuir** ampliando a tradução (veja
   "Contribuindo com mais traduções" abaixo).
@@ -157,38 +163,82 @@ xmir-patcher).
   copie `patch_hardcoded_strings.py` para dentro de `xmir-patcher-main\python\`
   por causa da restrição de import do Python embarcado).
 
-## Como usar (recomendado: script automático)
+## Como usar (recomendado: um único script, 100% automático)
+
+Pré-requisito único: o **SSH do roteador já precisa estar habilitado**.
+Isso é uma etapa própria do xmir-patcher (ele usa uma falha conhecida do
+firmware chinês para abrir o SSH, de forma diferente para cada
+modelo/versão de firmware) e por isso continua sendo feita pelo menu
+interativo dele:
 
 1. Baixe o [xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher)
    (o botão verde "Code → Download ZIP" no GitHub) e extraia em alguma
    pasta, por exemplo `C:\xmir-patcher-main`.
-2. Baixe ou clone este repositório.
-3. Rode o script de instalação, usando o Python embarcado que já vem
-   dentro do próprio xmir-patcher (não precisa instalar Python):
+2. Rode `run.bat` dentro dessa pasta e escolha a opção **"Conectar"**,
+   informando o IP do roteador. Isso só precisa ser feito uma vez por
+   roteador (o SSH, depois de aberto, continua disponível).
 
-   ```
-   C:\xmir-patcher-main\python\python.exe scripts\apply_pt_br_translation.py C:\xmir-patcher-main
-   ```
+A partir daqui, **tudo o resto é automático**. Baixe ou clone este
+repositório e rode, usando o Python embarcado que já vem dentro do
+próprio xmir-patcher (não precisa instalar Python):
 
-   Isso copia `data/base.pt-br.po`, remove o russo (`base.ru.po`/`.lmo`,
-   se existirem) e corrige `data/lang_patch.sh` e `data/lang_uninstall.sh`
-   dentro da pasta do xmir-patcher. O script pode ser rodado várias vezes
-   sem problema (não duplica nada se já estiver aplicado).
-4. Rode `run.bat` (ou `run-br.bat`, se também quiser usar o menu em
-   português de `menu-pt-wrapper/`) dentro da pasta do xmir-patcher e
-   escolha a opção **"Instalar idiomas"**.
-5. Depois de instalado, troque o idioma do painel do roteador (em
-   `Configurações do sistema → Idioma`, ou o equivalente em chinês/inglês).
-   Se o roteador já tinha algum idioma instalado antes (de uma tentativa
-   anterior sem o patch), rode primeiro a opção de desinstalar e depois
-   instale de novo.
-6. **Depois de qualquer atualização de firmware**, repita só o passo 4
-   (não precisa rodar o script de novo, a não ser que baixe uma cópia nova
-   do xmir-patcher).
+```
+C:\xmir-patcher-main\python\python.exe scripts\traduzir_tudo.py C:\xmir-patcher-main 192.168.1.1
+```
 
-Para desinstalar (voltar ao chinês original), use a opção correspondente de
-desinstalação no mesmo menu — ela reverte os arquivos originais guardados
-em backup antes do patch.
+(troque o caminho e o IP pelos seus — dá para informar vários roteadores
+de uma vez, por exemplo `... traduzir_tudo.py C:\xmir-patcher-main 192.168.1.1 192.168.1.2`,
+cada um recebe a tradução completa).
+
+Esse único comando faz tudo o que fizemos manualmente, roteador por
+roteador, para chegar numa tradução completa:
+
+1. Copia `data/base.pt-br.po` para dentro do xmir-patcher, remove o russo
+   (`base.ru.po`/`.lmo`, se existirem) e corrige `data/lang_patch.sh` e
+   `data/lang_uninstall.sh` (o que `scripts/apply_pt_br_translation.py`
+   já fazia sozinho).
+2. Compila o catálogo para `.lmo`, envia para o roteador e roda a
+   instalação do idioma — o equivalente exato à opção **"Instalar
+   idiomas"** do menu do xmir-patcher, só que direto por SSH, sem precisar
+   abrir o menu. Depois já troca o idioma padrão do painel para Português
+   (Brasil) automaticamente (sem isso, o painel abriria em inglês e seria
+   preciso trocar manualmente no seletor de idiomas).
+3. Corrige, direto no roteador, as strings que estão escritas literalmente
+   no HTML/JS dos templates e por isso não são alcançadas só pelo catálogo
+   (`scripts/patch_hardcoded_strings.py` — ver "Limitações conhecidas").
+
+Pode rodar esse comando quantas vezes quiser: cada passo é idempotente
+(não duplica nada, não refaz o que já está certo) e qualquer arquivo de
+template alterado no roteador é salvo com backup automático
+(`<arquivo>.orig-ptbr`) antes da primeira alteração.
+
+**Depois de qualquer atualização de firmware**, o roteador volta ao chinês
+original (a atualização apaga esses arquivos) — basta rodar o mesmo
+comando de novo, não precisa repetir o passo "Conectar" (o SSH geralmente
+continua ativo; se não continuar, repita o passo 2 antes).
+
+Para desinstalar (voltar ao chinês original sem atualizar o firmware), use
+a opção de desinstalação do menu do xmir-patcher (`run.bat` → "Desinstalar
+idiomas") — ela reverte os arquivos originais guardados em backup pelo
+próprio xmir-patcher. Os arquivos tocados por
+`scripts/patch_hardcoded_strings.py` ficam com backup em
+`<arquivo>.orig-ptbr` no próprio roteador, e podem ser restaurados
+manualmente por SSH (`cp arquivo.orig-ptbr arquivo`) se quiser desfazer só
+essa parte.
+
+### Como usar (passo a passo, sem o script tudo-em-um)
+
+Se preferir rodar cada etapa separada (por exemplo, para entender o que
+está acontecendo, ou se quiser usar o menu em português de
+`menu-pt-wrapper/`):
+
+1. Rode `scripts\apply_pt_br_translation.py C:\xmir-patcher-main` (prepara
+   o catálogo localmente).
+2. Rode `run.bat` (ou `run-br.bat`) e escolha **"Instalar idiomas"**.
+3. Troque o idioma do painel em `Configurações do sistema → Idioma`, se
+   não tiver aberto automaticamente em português.
+4. Rode `scripts\patch_hardcoded_strings.py 192.168.1.1` (corrige as
+   strings fixas no HTML/JS).
 
 ### Como usar (manual, sem o script)
 
