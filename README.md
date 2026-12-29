@@ -47,14 +47,14 @@ a tradução por este método. O roteador também não tem inglês nativo (só
 `zh_cn`/`zh_hk`/`zh_tw` na API `get_languages`), então não há nem um
 fallback em inglês para usar.
 
-Não há solução segura para isso agora: as alternativas seriam (a) esperar o
-projeto xmir-patcher adicionar um novo exploit para firmwares com
-`hackCheck:3`, ou (b) fazer downgrade manual para um firmware mais antigo e
-vulnerável — o que eu não recomendo, pois reduz de propósito a segurança do
-roteador e pode não ser suportado oficialmente pela Xiaomi para esse
-modelo. Construir ou distribuir uma firmware modificada (com a tradução já
-embutida, dispensando o exploit) também não é uma rota que eu siga aqui:
-seria necessário desempacotar, alterar e reempacotar um firmware
+Não há solução segura *no roteador em si* para isso agora: as alternativas
+seriam (a) esperar o projeto xmir-patcher adicionar um novo exploit para
+firmwares com `hackCheck:3`, ou (b) fazer downgrade manual para um firmware
+mais antigo e vulnerável — o que eu não recomendo, pois reduz de propósito
+a segurança do roteador e pode não ser suportado oficialmente pela Xiaomi
+para esse modelo. Construir ou distribuir uma firmware modificada (com a
+tradução já embutida, dispensando o exploit) também não é uma rota que eu
+siga aqui: seria necessário desempacotar, alterar e reempacotar um firmware
 assinado/proprietário da Xiaomi — o risco de inutilizar (“brickar”) o
 roteador é real (ao contrário do patch de idioma por cima do sistema já
 instalado, que é só um ajuste reversível, flashear uma imagem inteira
@@ -62,6 +62,12 @@ alterada pode falhar na verificação de assinatura, falhar no meio do
 processo, ou simplesmente não ser aceita, sem uma forma simples de
 reverter) e também envolve redistribuir uma firmware derivada de um binário
 com direitos autorais da Xiaomi, o que este projeto não faz.
+
+**Alternativa sem SSH**: veja `extensao-navegador-rd15/` — uma extensão de
+Chrome/Edge que traduz a interface só na tela do navegador, sem tocar no
+roteador. Não depende de exploit nenhum, então funciona independente do
+`hackCheck`, e sobrevive a qualquer atualização de firmware (porque não
+instala nada no roteador).
 
 ## Status: **confirmado funcionando num Xiaomi AX3000T (RD03) real**
 
@@ -123,6 +129,10 @@ xmir-patcher).
 
 ## O que tem aqui
 
+- `extensao-navegador-rd15/` — extensão de navegador (Chrome/Edge) que
+  traduz a interface só na tela, sem SSH e sem alterar o roteador. Única
+  opção para roteadores com `hackCheck:3` (ex: BE3600/RD15), mas funciona
+  em qualquer roteador MiWiFi chinês. Veja o README dentro da pasta.
 - `data/base.pt-br.po` — arquivo de tradução pronto, no formato que o
   xmir-patcher espera (mesmo formato de `data/base.en.po` e
   `data/base.ru.po` do projeto original).

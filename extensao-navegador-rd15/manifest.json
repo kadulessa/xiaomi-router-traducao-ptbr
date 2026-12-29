@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Xiaomi Router BE3600 - Tradução PT-BR",
+  "version": "1.0.0",
+  "description": "Traduz a interface em chinês do roteador Xiaomi BE3600 (192.168.4.1) para Português (Brasil), direto no navegador. Funciona offline e não altera o roteador.",
+  "content_scripts": [
+    {
+      "matches": ["http://192.168.4.1/*", "https://192.168.4.1/*"],
+      "js": ["dict.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "Tradução PT-BR do roteador"
+  },
+  "permissions": []
+}
