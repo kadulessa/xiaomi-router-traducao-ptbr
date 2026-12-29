@@ -304,7 +304,7 @@ def patch_router(ip):
         except Exception as e:
             print(f"  skip {remote_path}: cannot download ({e})")
             continue
-        with open(local_tmp, encoding="utf-8") as f:
+        with open(local_tmp, encoding="utf-8", newline="") as f:
             content = f.read()
         orig_content = content
         for zh, pt in REPLACEMENTS:
@@ -315,7 +315,10 @@ def patch_router(ip):
         if "EXISTS" not in check:
             gw.run_cmd(f"cp \'{remote_path}\' \'{bak_remote}\'")
             print(f"  backed up {remote_path} -> {bak_remote}")
-        with open(local_tmp, "w", encoding="utf-8") as f:
+        # newline="" avoids Python's universal-newline translation, which on
+        # Windows would turn \n into \r\n and corrupt the LuCI Lua template
+        # parser on upload (this broke the login page once already).
+        with open(local_tmp, "w", encoding="utf-8", newline="") as f:
             f.write(content)
         gw.upload(local_tmp, remote_path, verbose=0)
         print(f"  patched {remote_path}")
