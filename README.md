@@ -29,15 +29,27 @@ Deve funcionar em qualquer roteador suportado pelo recurso de idioma do
 xmir-patcher, já que o arquivo de tradução usa exatamente as mesmas chaves
 do `base.en.po` oficial do projeto (veja "Como foi verificado" abaixo).
 
-## Status: **testado e funcionando em um Xiaomi AX3000T (RD03) real**
+## Status: **em teste num Xiaomi AX3000T (RD03) real, ainda não 100% confirmado**
 
-Testado em 2026-12-29 num roteador físico (RD03, firmware 1.0.64): o
-`.lmo` foi gerado e instalado sem erro pelo próprio xmir-patcher, e a opção
-"pt-br" passou a aparecer no seletor de idiomas do painel depois do ajuste
-em `lang_patch.pt-br.diff` (veja abaixo por que esse ajuste é obrigatório,
-não opcional). Ainda não revisei a tela inteira em busca de texto cortado
-ou campos estourados — se você testar, abra uma *issue* relatando o que
-viu.
+Testado em 2026-12-29 num roteador físico (RD03, firmware 1.0.64):
+
+- O `.lmo` em pt-BR é gerado e instalado sem erro pelo próprio
+  xmir-patcher.
+- O registro no seletor de idiomas (`data/lang_patch.sh`) é
+  **obrigatório**, não opcional — sem editar esse arquivo, o `.lmo` sobe
+  mas o idioma não aparece na lista (confirmado).
+- A desinstalação original (`data/lang_uninstall.sh`) **não limpa** os
+  idiomas já registrados nem os `.lmo` extras — um idioma instalado uma
+  vez fica preso no seletor para sempre, mesmo depois de "desinstalar"
+  (confirmado; corrigido em `lang_patch.pt-br.diff`).
+- O valor `luci.languages.pt-br=Português (Brasil)` **precisa de aspas**
+  (tem espaço e parênteses) — sem aspas, o `uci set` falha em silêncio e
+  só o inglês é registrado (confirmado). Corrigido com aspas no diff;
+  **ainda aguardando confirmação** de que o pt-BR aparece no seletor com
+  a correção.
+
+Ainda não revisei a tela inteira em busca de texto cortado ou campos
+estourados. Se você testar, abra uma *issue* relatando o que viu.
 
 ## O que tem aqui
 

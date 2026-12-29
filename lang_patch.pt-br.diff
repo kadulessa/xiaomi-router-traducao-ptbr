@@ -21,8 +21,17 @@ clone do xmir-patcher):
  [ "$MAIN_LANG" == "" ] && uci set luci.main.lang=en
 -uci set luci.languages.ru=Русский
  uci set luci.languages.en=English
-+uci set luci.languages.pt-br=Português (Brasil)
++uci set luci.languages.pt-br='Português (Brasil)'
  uci commit luci
+
+ATENÇÃO às aspas simples em volta de 'Português (Brasil)': o valor tem
+espaço e parênteses, e sem aspas o shell do roteador (busybox ash) corta
+o comando em pedaços e o `uci set` falha silenciosamente — só o inglês
+é registrado, o português nunca aparece no seletor. Isso aconteceu de
+verdade num teste (2026-12-29): depois de corrigir a linha anterior (tirar
+o russo) sem colocar as aspas, só o inglês voltou a aparecer no seletor,
+sem pt-br. O diff acima (com aspas) ainda está aguardando confirmação de
+teste real.
 
 Se também for remover o russo do seletor, apague data/base.ru.po (e o
 data/base.ru.lmo gerado, se existir) antes de rodar a opção "5 - Install
