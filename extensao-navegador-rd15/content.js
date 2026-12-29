@@ -9,6 +9,20 @@
   var HAN_RE = /[\u4e00-\u9fff]/;
   var ATTRS_TO_TRANSLATE = ["placeholder", "title", "alt", "aria-label", "value"];
   var SKIP_TAGS = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1 };
+  // Below this length, a catalog key (e.g. a lone "分"/"min" unit word used
+  // in duration pickers elsewhere) is too likely to appear inside an
+  // unrelated, not-yet-translated sentence and get swapped in out of
+  // context, leaving a garbled chinese/portuguese mix. Full-string exact
+  // matches (translateString's first check) have no such risk and are not
+  // affected by this floor.
+  var MIN_SUBSTRING_KEY_LEN = 3;
+
+  // Elements whose text changed in the current pass, to re-check for
+  // overflow afterwards (see shrinkToFit) - translated phrases run longer
+  // than the original chinese and can overflow fixed-width boxes (e.g. the
+  // top nav tabs), overlapping neighboring elements.
+  var touched = new Set();
+  var shrinkScheduled = false;
 
   function translateString(s) {
     if (!s || !HAN_RE.test(s)) return s;
@@ -19,6 +33,7 @@
     // Replace any catalog phrase that appears inside this string.
     for (var i = 0; i < KEYS.length; i++) {
       var k = KEYS[i];
+      if (k.length < MIN_SUBSTRING_KEY_LEN) continue;
       if (out.indexOf(k) !== -1) {
         out = out.split(k).join(DICT[k]);
         if (!HAN_RE.test(out)) break;
@@ -31,7 +46,39 @@
     var original = node.nodeValue;
     if (!original || !HAN_RE.test(original)) return;
     var translated = translateString(original);
-    if (translated !== original) node.nodeValue = translated;
+    if (translated !== original) {
+      node.nodeValue = translated;
+      if (node.parentElement) {
+        touched.add(node.parentElement);
+        scheduleShrinkPass();
+      }
+    }
+  }
+
+  function shrinkToFit(el) {
+    if (!el || !el.isConnected || !el.clientWidth) return;
+    if (el.scrollWidth <= el.clientWidth + 1) return;
+    var cs = window.getComputedStyle(el);
+    var size = parseFloat(cs.fontSize);
+    if (!size) return;
+    var minSize = size * 0.6;
+    var guard = 0;
+    while (el.scrollWidth > el.clientWidth + 1 && size > minSize && guard < 20) {
+      size -= 1;
+      el.style.fontSize = size + "px";
+      guard++;
+    }
+  }
+
+  function scheduleShrinkPass() {
+    if (shrinkScheduled) return;
+    shrinkScheduled = true;
+    setTimeout(function () {
+      shrinkScheduled = false;
+      var els = touched;
+      touched = new Set();
+      els.forEach(shrinkToFit);
+    }, 150);
   }
 
   function translateElementAttrs(el) {
