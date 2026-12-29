@@ -6378,3 +6378,1499 @@ msgstr "Miquelon"
 msgid 0xFFEC254B
 msgstr "s"
 
+# --- Strings da UI moderna (header/sysinfo/led-switch/syslock) ---
+msgid "修改路由器名称"
+msgstr "Alterar nome do roteador"
+
+msgid "系统升级"
+msgstr "Atualização do sistema"
+
+msgid "下载客户端"
+msgstr "Baixar cliente"
+
+msgid "下载米家APP"
+msgstr "Baixar o app Mi Home"
+
+msgid "重启"
+msgstr "Reiniciar"
+
+msgid "关机"
+msgstr "Desligar"
+
+msgid "注销"
+msgstr "Sair"
+
+msgid "路由器名称"
+msgstr "Nome do roteador"
+
+msgid "位置"
+msgstr "Local"
+
+msgid "路由器位置"
+msgstr "Localização do roteador"
+
+msgid "保存"
+msgstr "Salvar"
+
+msgid "关闭路由器将断开其他设备的数据访问和网络连接，之后便可以安全的断开电源。（再次启动需要手工连接电源）"
+msgstr "Desligar o roteador interromperá o acesso a dados e a conexão de rede dos outros dispositivos. Depois disso, você pode desconectar a energia com segurança. (Para ligar novamente, é necessário conectar a energia manualmente)"
+
+msgid "关闭路由器"
+msgstr "Desligar roteador"
+
+msgid "路由器重启需要等待十几秒或更多时间，重启过程中将会断开网络连接，稍后将自动重新连接网络。"
+msgstr "O roteador levará de dez a vários segundos (ou mais) para reiniciar. Durante o processo, a conexão de rede será interrompida e reconectada automaticamente em seguida."
+
+msgid "重启路由器"
+msgstr "Reiniciar roteador"
+
+msgid "PC客户端"
+msgstr "Cliente para PC"
+
+msgid "MAC客户端"
+msgstr "Cliente para Mac"
+
+msgid "手机客户端"
+msgstr "Cliente para celular"
+
+msgid "手机扫描二维码安装和家亲APP"
+msgstr "Escaneie o QR code com o celular para instalar o app Hejiaqin (和家亲)"
+
+msgid "手机扫描二维码安装小翼管家APP"
+msgstr "Escaneie o QR code com o celular para instalar o app Xiaoyi Guanjia (小翼管家)"
+
+msgid "手机扫描二维码安装米家APP"
+msgstr "Escaneie o QR code com o celular para instalar o app Mi Home"
+
+msgid "重启中..."
+msgstr "Reiniciando..."
+
+msgid "操作生效，等待设备重启..."
+msgstr "Operação concluída, aguardando o dispositivo reiniciar..."
+
+msgid "操作生效,重启成功！"
+msgstr "Operação concluída, reinício bem-sucedido!"
+
+msgid "自动连接路由器失败，请检查无线或者网线是否连接正确。"
+msgstr "Falha ao conectar automaticamente ao roteador. Verifique se a conexão Wi-Fi ou o cabo de rede estão corretos."
+
+msgid ", 等待自动跳转... 用时{$time}秒"
+msgstr ", aguardando redirecionamento automático... tempo decorrido: {$time}s"
+
+msgid "小时"
+msgstr "hora(s)"
+
+msgid "分"
+msgstr "min"
+
+msgid "秒"
+msgstr "s"
+
+msgid "天 "
+msgstr "dia(s) "
+
+msgid "天"
+msgstr "dia(s)"
+
+msgid "分钟"
+msgstr "minutos"
+
+msgid "处理中"
+msgstr "Processando"
+
+msgid "提示信息"
+msgstr "Mensagem de aviso"
+
+msgid "确认信息"
+msgstr "Mensagem de confirmação"
+
+msgid "官方微信"
+msgstr "WeChat oficial"
+
+msgid "提示"
+msgstr "Aviso"
+
+msgid "可用端口不足，请先关闭其他端口功能后再试"
+msgstr "Portas disponíveis insuficientes. Desative outra função de porta e tente novamente"
+
+msgid "游戏网口"
+msgstr "Porta para jogos"
+
+msgid "请选择一个网口作为游戏网口"
+msgstr "Selecione uma porta de rede para usar como porta de jogos"
+
+msgid "检测到最新版本为{$version}"
+msgstr "Versão mais recente detectada: {$version}"
+
+msgid "点击此处立即升级"
+msgstr "Clique aqui para atualizar agora"
+
+msgid "你有新短信，"
+msgstr "Você tem uma nova mensagem de texto,"
+
+msgid "点击此处查看"
+msgstr "clique aqui para ver"
+
+msgid "5G Wi-Fi启动失败，"
+msgstr "Falha ao iniciar o Wi-Fi de 5G,"
+
+msgid "请联系小米客服解决"
+msgstr "entre em contato com o suporte da Xiaomi"
+
+msgid "检测到与上级路由器存在IP冲突，建议切换到"
+msgstr "Conflito de IP detectado com o roteador superior. Recomendamos mudar para"
+
+msgid "有线中继模式"
+msgstr "modo de repetidor com fio"
+
+msgid "或者"
+msgstr "ou"
+
+msgid "避让IP冲突"
+msgstr "evitar o conflito de IP"
+
+msgid "短信箱已满，"
+msgstr "A caixa de mensagens está cheia,"
+
+msgid "请删除无用短信以保障短信功能正常"
+msgstr "exclua mensagens desnecessárias para manter a função de SMS funcionando corretamente"
+
+msgid "检测到与上级路由器存在IP冲突，请"
+msgstr "Conflito de IP detectado com o roteador superior,"
+
+msgid "修改局域网IP地址网段"
+msgstr "altere a faixa de endereço IP da rede local"
+
+msgid "下载和家亲APP"
+msgstr "Baixar o app Hejiaqin (和家亲)"
+
+msgid "下载小翼管家APP"
+msgstr "Baixar o app Xiaoyi Guanjia (小翼管家)"
+
+msgid "路由器关机"
+msgstr "Desligamento do roteador"
+
+msgid "执行此操作，局域网IP将会变更为"
+msgstr "Ao executar esta ação, o IP da rede local será alterado para"
+
+msgid "该过程无线网络会重启，将出现短暂掉线。"
+msgstr "Durante este processo, a rede sem fio será reiniciada e ocorrerá uma breve queda de conexão."
+
+msgid "请放置在主路由1米以外"
+msgstr "Posicione a pelo menos 1 metro de distância do roteador principal"
+
+msgid "请靠近主路由"
+msgstr "Aproxime-se do roteador principal"
+
+msgid "你的浏览器禁止了Javascript功能，会造成无法使用系统进行路由器管理，请开启。"
+msgstr "Seu navegador bloqueou o JavaScript, o que impede o gerenciamento do roteador pelo sistema. Habilite-o."
+
+msgid "小米路由器"
+msgstr "Roteador Xiaomi"
+
+msgid "路由状态"
+msgstr "Status do roteador"
+
+msgid "存储功能"
+msgstr "Função de armazenamento"
+
+msgid "常用设置"
+msgstr "Configurações comuns"
+
+msgid "高级设置"
+msgstr "Configurações avançadas"
+
+msgid "子Mesh状态"
+msgstr "Status do Mesh secundário"
+
+msgid "子Mesh设置"
+msgstr "Configurações do Mesh secundário"
+
+msgid "中继状态"
+msgstr "Status do modo repetidor"
+
+msgid "中继设置"
+msgstr "Configurações do modo repetidor"
+
+msgid "查看网络拓扑图"
+msgstr "Ver topologia da rede"
+
+msgid "查看完整网络"
+msgstr "Ver rede completa"
+
+msgid "添加Mesh子路由"
+msgstr "Adicionar roteador secundário Mesh"
+
+msgid "存储设置"
+msgstr "Configurações de armazenamento"
+
+msgid "Wi-Fi设置"
+msgstr "Configurações de Wi-Fi"
+
+msgid "上网设置"
+msgstr "Configurações de internet"
+
+msgid "安全中心"
+msgstr "Central de segurança"
+
+msgid "局域网设置"
+msgstr "Configurações de rede local"
+
+msgid "系统设置"
+msgstr "Configurações do sistema"
+
+msgid "其他"
+msgstr "Outros"
+
+msgid "QoS智能限速"
+msgstr "Limitação de velocidade inteligente (QoS)"
+
+msgid "端口转发"
+msgstr "Encaminhamento de portas"
+
+msgid "网口自定义"
+msgstr "Personalização de portas"
+
+msgid "您可以选择以下两种方式来新增Mesh子路由"
+msgstr "Você pode escolher um dos dois métodos abaixo para adicionar um roteador secundário Mesh"
+
+msgid "无线组网："
+msgstr "Rede sem fio:"
+
+msgid "1、将未配置过的路由器作为子路由，放置在需要Wi-Fi信号覆盖的房间 （如已配置请长按Reset按键5秒以上进行重置）  "
+msgstr "1. Use um roteador ainda não configurado como roteador secundário e posicione-o no cômodo onde deseja cobertura de Wi-Fi (se já estiver configurado, pressione e segure o botão Reset por mais de 5 segundos para redefinir)"
+
+msgid "*请确保此路由器处于未配置状态，如已配置请长按Reset按键5秒以上进行重置"
+msgstr "*Certifique-se de que este roteador esteja no estado não configurado; se já estiver configurado, pressione e segure o botão Reset por mais de 5 segundos para redefinir"
+
+msgid "2、接通子路由电源，等待System指示灯变成蓝色或蓝色常亮（颜色取决于具体型号）"
+msgstr "2. Conecte a energia do roteador secundário e aguarde até que o LED do sistema fique azul ou azul fixo (a cor pode variar conforme o modelo)"
+
+msgid "3、点击开始搜索"
+msgstr "3. Clique em Iniciar busca"
+
+msgid "有线组网："
+msgstr "Rede com fio:"
+
+msgid "1、将未配置过的子路由WAN口与主路由LAN口通过网线连接"
+msgstr "1. Conecte a porta WAN do roteador secundário (ainda não configurado) à porta LAN do roteador principal usando um cabo de rede"
+
+msgid "2、将子路由上电，启动完成后将自动进行组网，组网时子路由Internet指示灯快闪"
+msgstr "2. Ligue o roteador secundário; após a inicialização, a rede será formada automaticamente. Durante esse processo, o LED de Internet do roteador secundário piscará rapidamente"
+
+msgid "温馨提示"
+msgstr "Aviso amigável"
+
+msgid "添加Mesh节点"
+msgstr "Adicionar nó Mesh"
+
+msgid "搜索要添加的Mesh子路由"
+msgstr "Buscando o roteador secundário Mesh a ser adicionado"
+
+msgid "选择要添加的Mesh子路由"
+msgstr "Selecione o roteador secundário Mesh a ser adicionado"
+
+msgid "未找到可用的Mesh子路由"
+msgstr "Nenhum roteador secundário Mesh disponível foi encontrado"
+
+msgid "正在扩展Mesh网络"
+msgstr "Expandindo a rede Mesh"
+
+msgid "正在连接Mesh子路由..."
+msgstr "Conectando ao roteador secundário Mesh..."
+
+msgid "Mesh网络扩展成功"
+msgstr "Rede Mesh expandida com sucesso"
+
+msgid "完成"
+msgstr "Concluído"
+
+msgid "Mesh网络扩展失败"
+msgstr "Falha ao expandir a rede Mesh"
+
+msgid "选择放置的位置"
+msgstr "Selecione o local de instalação"
+
+msgid "如何自定义及定时控制路由器灯效"
+msgstr "Como personalizar e agendar os efeitos de LED do roteador"
+
+msgid "灯效控制"
+msgstr "Controle de efeitos de LED"
+
+msgid "此页面仅支持对路由器灯效进行简单管理，如需自定义或定时控制灯效请使用米家App绑定此路由器后进行管理"
+msgstr "Esta página permite apenas um gerenciamento simples dos efeitos de LED do roteador. Para personalizar ou agendar os efeitos, vincule o roteador ao app Mi Home e gerencie por lá"
+
+msgid "状态指示灯"
+msgstr "LED indicador de status"
+
+msgid "开启及关闭此路由器的网络/系统状态指示灯"
+msgstr "Ativar ou desativar o LED indicador de status de rede/sistema deste roteador"
+
+msgid "氛围灯"
+msgstr "Luz ambiente"
+
+msgid "开启及关闭此路由器的氛围灯"
+msgstr "Ativar ou desativar a luz ambiente deste roteador"
+
+msgid "网口灯"
+msgstr "LED das portas de rede"
+
+msgid "开启及关闭此路由器的网口灯"
+msgstr "Ativar ou desativar o LED das portas de rede deste roteador"
+
+msgid "网络异常，请检查是否联网"
+msgstr "Erro de rede, verifique se há conexão com a internet"
+
+msgid "该操作会关闭路由器所有指示灯及氛围灯，请确认"
+msgstr "Esta ação desligará todos os LEDs indicadores e a luz ambiente do roteador. Confirme a ação"
+
+msgid "确定重启路由器，重启将断开和小米路由器的连接。"
+msgstr "Confirma o reinício do roteador? A conexão com o roteador Xiaomi será interrompida."
+
+msgid "是否确定关闭路由器，操作将断开和小米路由器的连接。"
+msgstr "Deseja realmente desligar o roteador? A conexão com o roteador Xiaomi será interrompida."
+
+msgid "关机中，请等待路由器指示灯熄灭后再断开电源"
+msgstr "Desligando, aguarde o LED do roteador apagar antes de desconectar a energia"
+
+msgid "恢复出厂设置"
+msgstr "Restaurar configurações de fábrica"
+
+msgid "确定要恢复出厂设置让小米路由器回到初始状态？"
+msgstr "Confirma a restauração das configurações de fábrica para retornar o roteador Xiaomi ao estado inicial?"
+
+msgid "升级检测"
+msgstr "Verificação de atualização"
+
+msgid "立即升级"
+msgstr "Atualizar agora"
+
+msgid "手动升级"
+msgstr "Atualização manual"
+
+msgid "系统版本"
+msgstr "Versão do sistema"
+
+msgid "更新日志"
+msgstr "Notas de atualização"
+
+msgid "日志管理"
+msgstr "Gerenciamento de logs"
+
+msgid "上传日志"
+msgstr "Enviar log"
+
+msgid "下载日志"
+msgstr "Baixar log"
+
+msgid "立即恢复"
+msgstr "Restaurar agora"
+
+msgid "备份与恢复"
+msgstr "Backup e restauração"
+
+msgid "备份路由器的配置，重新刷机或重置路由器后可以用来恢复。"
+msgstr "Faça backup das configurações do roteador para restaurá-las após reinstalar o firmware ou redefinir o roteador."
+
+msgid "新建备份"
+msgstr "Novo backup"
+
+msgid "定时重启"
+msgstr "Reinício programado"
+
+msgid "定时重启时间列表："
+msgstr "Lista de horários de reinício programado:"
+
+msgid "重启规则"
+msgstr "Regra de reinício"
+
+msgid "时间设置"
+msgstr "Configuração de horário"
+
+msgid "状态"
+msgstr "Status"
+
+msgid "操作"
+msgstr "Ação"
+
+msgid "正在查询中..."
+msgstr "Consultando..."
+
+msgid "添加"
+msgstr "Adicionar"
+
+msgid "设置系统语言"
+msgstr "Definir idioma do sistema"
+
+msgid "系统语言"
+msgstr "Idioma do sistema"
+
+msgid "插件安装"
+msgstr "Instalação de plugin"
+
+msgid "手动安装"
+msgstr "Instalação manual"
+
+msgid "地区与时间"
+msgstr "Região e horário"
+
+msgid "更改时区"
+msgstr "Alterar fuso horário"
+
+msgid "更改时间"
+msgstr "Alterar horário"
+
+msgid "碰碰连"
+msgstr "Conectar por toque (NFC)"
+
+msgid "该功能可为支持NFC的设备提供一碰入网服务。当前仅支持安卓手机，在使用前请确认："
+msgstr "Esse recurso oferece conexão com um toque para dispositivos com NFC. No momento, só é compatível com celulares Android. Antes de usar, confirme:"
+
+msgid "路由器正常工作情况下建议使用系统升级检测进行升级。当系统无法升级时使用手动上传ROM包进行升级。"
+msgstr "Com o roteador funcionando normalmente, recomenda-se atualizar usando a verificação automática do sistema. Quando o sistema não conseguir atualizar, use o envio manual do pacote ROM."
+
+msgid "请选择固件:"
+msgstr "Selecione o firmware:"
+
+msgid "开始升级"
+msgstr "Iniciar atualização"
+
+msgid "当安装失败或需要降级到前一版本时使用手动安装插件。"
+msgstr "Use a instalação manual do plugin quando a instalação falhar ou for necessário fazer downgrade para a versão anterior."
+
+msgid "请选择插件安装包:"
+msgstr "Selecione o pacote de instalação do plugin:"
+
+msgid "开始安装"
+msgstr "Iniciar instalação"
+
+msgid "可选备份"
+msgstr "Backup opcional"
+
+msgid "开始备份"
+msgstr "Iniciar backup"
+
+msgid "由于"
+msgstr "Devido a"
+
+msgid "原因，路由器设置备份失败！"
+msgstr ", o backup das configurações do roteador falhou!"
+
+msgid "重试"
+msgstr "Tentar novamente"
+
+msgid "请选择备份文件"
+msgstr "Selecione o arquivo de backup"
+
+msgid "开始恢复"
+msgstr "Iniciar restauração"
+
+msgid "可选恢复的项目"
+msgstr "Itens disponíveis para restauração"
+
+msgid "恢复"
+msgstr "Restaurar"
+
+msgid "路由器设置恢复成功，重启路由器即可生效！"
+msgstr "Configurações do roteador restauradas com sucesso. Reinicie o roteador para aplicar as alterações!"
+
+msgid "恢复出厂设置操作会抹掉当前路由器的所有设置，建议您先进行配置备份再恢复出厂设置。"
+msgstr "A restauração de fábrica apagará todas as configurações atuais do roteador. Recomendamos fazer um backup das configurações antes de prosseguir."
+
+msgid "备份路由器设置"
+msgstr "Fazer backup das configurações do roteador"
+
+msgid "直接恢复出厂设置"
+msgstr "Restaurar de fábrica diretamente"
+
+msgid "1.恢复出厂设置操作会抹掉当前路由器的所有设置；"
+msgstr "1. A restauração de fábrica apagará todas as configurações atuais do roteador;"
+
+msgid "2.若此前已完成Mesh组网，子路由将会失去连接，待恢复出厂设置后需重新进行组网。"
+msgstr "2. Se uma rede Mesh já tiver sido configurada, os roteadores secundários perderão a conexão e será necessário reconfigurar a rede Mesh após a restauração de fábrica."
+
+msgid "确定"
+msgstr "Confirmar"
+
+msgid "年"
+msgstr "Ano"
+
+msgid "月"
+msgstr "Mês"
+
+msgid "日"
+msgstr "Dia"
+
+msgid "时"
+msgstr "Hora"
+
+msgid "当前时间"
+msgstr "Horário atual"
+
+msgid "没有设置信息"
+msgstr "Nenhuma configuração definida"
+
+msgid "编辑"
+msgstr "Editar"
+
+msgid "删除"
+msgstr "Excluir"
+
+msgid "当前版本{$romVersion}，{$ret}"
+msgstr "Versão atual {$romVersion}, {$ret}"
+
+msgid "发现新版本,升级包大小为{$size}，请立即升级。"
+msgstr "Nova versão encontrada. Tamanho do pacote de atualização: {$size}. Atualize agora."
+
+msgid "正在检测更新，请稍候..."
+msgstr "Verificando atualizações, aguarde..."
+
+msgid "你的版本是最新的，无需升级。"
+msgstr "Sua versão já é a mais recente. Não é necessário atualizar."
+
+msgid "检查失败，网络繁忙请刷新页面重试。"
+msgstr "Falha na verificação. Rede ocupada, atualize a página e tente novamente."
+
+msgid "请注意：升级将会使所有已连接设备的网络中断，升级过程中请勿断开路由器电源或关闭本页面！"
+msgstr "Atenção: a atualização interromperá a rede de todos os dispositivos conectados. Não desligue a energia do roteador nem feche esta página durante o processo!"
+
+msgid "升级失败，系统错误或路由硬盘已满。"
+msgstr "Falha na atualização: erro do sistema ou armazenamento do roteador cheio."
+
+msgid "你未选择文件，请重新选择"
+msgstr "Nenhum arquivo selecionado. Selecione novamente"
+
+msgid "文件格式错误，请重新选择"
+msgstr "Formato de arquivo inválido. Selecione novamente"
+
+msgid "日志上传成功"
+msgstr "Log enviado com sucesso"
+
+msgid "碰碰连设置失败"
+msgstr "Falha ao configurar a conexão por toque (NFC)"
+
+msgid "插件安装成功"
+msgstr "Plugin instalado com sucesso"
+
+msgid "安装失败，系统错误或路由器空间不足。"
+msgstr "Falha na instalação: erro do sistema ou espaço insuficiente no roteador."
+
+msgid "手动安装插件"
+msgstr "Instalar plugin manualmente"
+
+msgid "至少选择1个"
+msgstr "Selecione pelo menos 1"
+
+msgid "从备份恢复路由器设置"
+msgstr "Restaurar configurações do roteador a partir de um backup"
+
+msgid "系统错误，请重试。"
+msgstr "Erro do sistema. Tente novamente."
+
+msgid "(UTC-12)国际日期变更线西"
+msgstr "(UTC-12) Linha internacional de data – Oeste"
+
+msgid "(UTC-11)萨摩亚群岛"
+msgstr "(UTC-11) Ilhas Samoa"
+
+msgid "(UTC-11)协调世界时"
+msgstr "(UTC-11) Horário Universal Coordenado"
+
+msgid "(UTC-10)夏威夷"
+msgstr "(UTC-10) Havaí"
+
+msgid "(UTC-9:30)马克萨斯群岛标准时间"
+msgstr "(UTC-9:30) Horário Padrão das Ilhas Marquesas"
+
+msgid "(UTC-9)阿拉斯加"
+msgstr "(UTC-9) Alasca"
+
+msgid "(UTC-8)太平洋时间(美国和加拿大)"
+msgstr "(UTC-8) Horário do Pacífico (EUA e Canadá)"
+
+msgid "(UTC-8)下加利福尼亚州"
+msgstr "(UTC-8) Baja California"
+
+msgid "(UTC-7)奇瓦瓦,拉巴斯,马萨特兰"
+msgstr "(UTC-7) Chihuahua, La Paz, Mazatlán"
+
+msgid "(UTC-7)山地时间(美国和加拿大)"
+msgstr "(UTC-7) Horário das Montanhas (EUA e Canadá)"
+
+msgid "(UTC-7)亚利桑那"
+msgstr "(UTC-7) Arizona"
+
+msgid "(UTC-6)瓜达拉哈拉,墨西哥城,蒙特雷"
+msgstr "(UTC-6) Guadalajara, Cidade do México, Monterrey"
+
+msgid "(UTC-6)萨斯克彻温"
+msgstr "(UTC-6) Saskatchewan"
+
+msgid "(UTC-6)中部时间(美国和加拿大)"
+msgstr "(UTC-6) Horário Central (EUA e Canadá)"
+
+msgid "(UTC-6)中美洲"
+msgstr "(UTC-6) América Central"
+
+msgid "(UTC-5)波哥大,利马,基多"
+msgstr "(UTC-5) Bogotá, Lima, Quito"
+
+msgid "(UTC-5)东部时间(美国和加拿大)"
+msgstr "(UTC-5) Horário do Leste (EUA e Canadá)"
+
+msgid "(UTC-5)印第安纳州(东部)"
+msgstr "(UTC-5) Indiana (Leste)"
+
+msgid "(UTC-4:30)加拉加斯"
+msgstr "(UTC-4:30) Caracas"
+
+msgid "(UTC-4)大西洋时间(加拿大)"
+msgstr "(UTC-4) Horário do Atlântico (Canadá)"
+
+msgid "(UTC-4)库亚巴"
+msgstr "(UTC-4) Cuiabá"
+
+msgid "(UTC-4)乔治敦,拉巴斯,马瑙斯,圣湖安"
+msgstr "(UTC-4) Georgetown, La Paz, Manaus, San Juan"
+
+msgid "(UTC-4)圣地亚哥"
+msgstr "(UTC-4) Santiago"
+
+msgid "(UTC-4)亚松森"
+msgstr "(UTC-4) Assunção"
+
+msgid "(UTC-3:30)纽芬兰"
+msgstr "(UTC-3:30) Terra Nova"
+
+msgid "(UTC-3)巴西利亚"
+msgstr "(UTC-3) Brasília"
+
+msgid "(UTC-3)布宜诺斯艾利斯"
+msgstr "(UTC-3) Buenos Aires"
+
+msgid "(UTC-3)格陵兰"
+msgstr "(UTC-3) Groenlândia"
+
+msgid "(UTC-3)卡宴,福塔雷萨"
+msgstr "(UTC-3) Caiena, Fortaleza"
+
+msgid "(UTC-3)蒙得维的亚"
+msgstr "(UTC-3) Montevidéu"
+
+msgid "(UTC-2)协调世界时-02"
+msgstr "(UTC-2) Horário Universal Coordenado-02"
+
+msgid "(UTC-2)中大西洋"
+msgstr "(UTC-2) Atlântico Médio"
+
+msgid "(UTC-1)佛得角群岛"
+msgstr "(UTC-1) Ilhas de Cabo Verde"
+
+msgid "(UTC-1)亚速尔群岛"
+msgstr "(UTC-1) Ilhas dos Açores"
+
+msgid "(UTC)都柏林,爱丁堡,里斯本,伦敦"
+msgstr "(UTC) Dublin, Edimburgo, Lisboa, Londres"
+
+msgid "(UTC)卡萨布兰卡"
+msgstr "(UTC) Casablanca"
+
+msgid "(UTC)蒙罗维亚,雷克雅未克"
+msgstr "(UTC) Monróvia, Reykjavik"
+
+msgid "(UTC)协调世界时"
+msgstr "(UTC) Horário Universal Coordenado"
+
+msgid "(UTC+1)阿姆斯特丹,柏林,伯尔尼,罗马,斯德歌尔摩,维也纳"
+msgstr "(UTC+1) Amsterdã, Berlim, Berna, Roma, Estocolmo, Viena"
+
+msgid "(UTC+1)贝尔格莱德,布拉迪斯拉发,布达佩斯,卢布尔雅那"
+msgstr "(UTC+1) Belgrado, Bratislava, Budapeste, Liubliana"
+
+msgid "(UTC+1)布鲁塞尔,哥本哈根,马德里,巴黎"
+msgstr "(UTC+1) Bruxelas, Copenhague, Madri, Paris"
+
+msgid "(UTC+1)萨拉热窝,斯科普里,华沙,萨格勒布"
+msgstr "(UTC+1) Sarajevo, Skopje, Varsóvia, Zagreb"
+
+msgid "(UTC+1)温得和克"
+msgstr "(UTC+1) Windhoek"
+
+msgid "(UTC+1)中非西部"
+msgstr "(UTC+1) África Central Ocidental"
+
+msgid "(UTC+2)安曼"
+msgstr "(UTC+2) Amã"
+
+msgid "(UTC+2)贝鲁特"
+msgstr "(UTC+2) Beirute"
+
+msgid "(UTC+2)大马士革"
+msgstr "(UTC+2) Damasco"
+
+msgid "(UTC+2)哈拉雷,比勒陀利亚"
+msgstr "(UTC+2) Harare, Pretória"
+
+msgid "(UTC+2)赫尔辛基,基辅,里加,索非亚,塔林,维尔纽斯"
+msgstr "(UTC+2) Helsinque, Kiev, Riga, Sófia, Tallinn, Vilnius"
+
+msgid "(UTC+2)开罗"
+msgstr "(UTC+2) Cairo"
+
+msgid "(UTC+2)明斯克"
+msgstr "(UTC+2) Minsk"
+
+msgid "(UTC+2)雅典,布加勒斯特"
+msgstr "(UTC+2) Atenas, Bucareste"
+
+msgid "(UTC+2)耶路撒冷"
+msgstr "(UTC+2) Jerusalém"
+
+msgid "(UTC+2)伊斯坦布尔"
+msgstr "(UTC+2) Istambul"
+
+msgid "(UTC+3)巴格达"
+msgstr "(UTC+3) Bagdá"
+
+msgid "(UTC+3)加里宁格勒"
+msgstr "(UTC+3) Kaliningrado"
+
+msgid "(UTC+3)科威特,利雅得"
+msgstr "(UTC+3) Kuwait, Riad"
+
+msgid "(UTC+3)内罗毕"
+msgstr "(UTC+3) Nairóbi"
+
+msgid "(UTC+3:30)德黑兰"
+msgstr "(UTC+3:30) Teerã"
+
+msgid "(UTC+4)阿布扎比,马斯喀特"
+msgstr "(UTC+4) Abu Dhabi, Mascate"
+
+msgid "(UTC+4)埃里温"
+msgstr "(UTC+4) Erevan"
+
+msgid "(UTC+4)巴库"
+msgstr "(UTC+4) Baku"
+
+msgid "(UTC+4)第比利斯"
+msgstr "(UTC+4) Tbilisi"
+
+msgid "(UTC+4)路易港"
+msgstr "(UTC+4) Port Louis"
+
+msgid "(UTC+4)莫斯科,圣彼得堡,伏尔加格勒"
+msgstr "(UTC+4) Moscou, São Petersburgo, Volgogrado"
+
+msgid "(UTC+4:30)喀布尔"
+msgstr "(UTC+4:30) Cabul"
+
+msgid "(UTC+5)塔什干"
+msgstr "(UTC+5) Tashkent"
+
+msgid "(UTC+5)伊斯兰堡,卡拉奇"
+msgstr "(UTC+5) Islamabad, Carachi"
+
+msgid "(UTC+5:30)钦奈,加尔各答,孟买,新德里"
+msgstr "(UTC+5:30) Chennai, Calcutá, Mumbai, Nova Deli"
+
+msgid "(UTC+5:30)斯里加亚渥登普拉"
+msgstr "(UTC+5:30) Sri Jayawardenapura"
+
+msgid "(UTC+5:45)加德满都"
+msgstr "(UTC+5:45) Catmandu"
+
+msgid "(UTC+6)阿斯塔纳"
+msgstr "(UTC+6) Astana"
+
+msgid "(UTC+6)达卡"
+msgstr "(UTC+6) Daca"
+
+msgid "(UTC+6)叶卡捷琳堡"
+msgstr "(UTC+6) Ecaterimburgo"
+
+msgid "(UTC+6:30)仰光"
+msgstr "(UTC+6:30) Rangum"
+
+msgid "(UTC+7)曼谷,河内,雅加达"
+msgstr "(UTC+7) Bangkok, Hanói, Jacarta"
+
+msgid "(UTC+7)新西伯利亚"
+msgstr "(UTC+7) Novosibirsk"
+
+msgid "(UTC+8)北京,重庆,香港特别行政区,乌鲁木齐"
+msgstr "(UTC+8) Pequim, Chongqing, RAE de Hong Kong, Urumqi"
+
+msgid "(UTC+8)吉隆坡,新加坡"
+msgstr "(UTC+8) Kuala Lumpur, Singapura"
+
+msgid "(UTC+8)克拉斯诺亚尔斯克"
+msgstr "(UTC+8) Krasnoyarsk"
+
+msgid "(UTC+8)珀斯"
+msgstr "(UTC+8) Perth"
+
+msgid "(UTC+8)台北"
+msgstr "(UTC+8) Taipé"
+
+msgid "(UTC+8)乌兰巴托"
+msgstr "(UTC+8) Ulaanbaatar"
+
+msgid "(UTC+8:30)朝鲜标准时间"
+msgstr "(UTC+8:30) Horário Padrão da Coreia do Norte"
+
+msgid "(UTC+9)大阪,札幌,东京"
+msgstr "(UTC+9) Osaka, Sapporo, Tóquio"
+
+msgid "(UTC+9)首尔"
+msgstr "(UTC+9) Seul"
+
+msgid "(UTC+9)伊尔库茨克"
+msgstr "(UTC+9) Irkutsk"
+
+msgid "(UTC+9:30)阿德莱德"
+msgstr "(UTC+9:30) Adelaide"
+
+msgid "(UTC+9:30)达尔文"
+msgstr "(UTC+9:30) Darwin"
+
+msgid "(UTC+10)布里斯班"
+msgstr "(UTC+10) Brisbane"
+
+msgid "(UTC+10)关岛,莫尔兹比港"
+msgstr "(UTC+10) Guam, Port Moresby"
+
+msgid "(UTC+10)霍巴特"
+msgstr "(UTC+10) Hobart"
+
+msgid "(UTC+10)堪培拉,墨尔本,悉尼"
+msgstr "(UTC+10) Camberra, Melbourne, Sydney"
+
+msgid "(UTC+10)雅库茨克"
+msgstr "(UTC+10) Yakutsk"
+
+msgid "(UTC+10:30)澳大利亚远东标准时间"
+msgstr "(UTC+10:30) Horário Padrão do Extremo Leste da Austrália"
+
+msgid "(UTC+11)符拉迪沃斯托克"
+msgstr "(UTC+11) Vladivostok"
+
+msgid "(UTC+11)所罗门群岛,新喀里多尼亚"
+msgstr "(UTC+11) Ilhas Salomão, Nova Caledônia"
+
+msgid "(UTC+11:30)诺福克岛标准时间"
+msgstr "(UTC+11:30) Horário Padrão da Ilha Norfolk"
+
+msgid "(UTC+12)奥克兰,惠灵顿"
+msgstr "(UTC+12) Auckland, Wellington"
+
+msgid "(UTC+12)斐济"
+msgstr "(UTC+12) Fiji"
+
+msgid "(UTC+12)马加丹"
+msgstr "(UTC+12) Magadan"
+
+msgid "(UTC+12)协调世界时+12"
+msgstr "(UTC+12) Horário Universal Coordenado+12"
+
+msgid "(UTC+12:45)查塔姆群岛标准时间"
+msgstr "(UTC+12:45) Horário Padrão das Ilhas Chatham"
+
+msgid "(UTC+13)努库阿洛法"
+msgstr "(UTC+13) Nuku'alofa"
+
+msgid "(UTC+14)基里巴斯"
+msgstr "(UTC+14) Quiribati"
+
+msgid "国际日期变更线西"
+msgstr "Linha internacional de data – Oeste"
+
+msgid "中途岛，帕果帕果"
+msgstr "Midway, Pago Pago"
+
+msgid "纽埃"
+msgstr "Niue"
+
+msgid "阿达克"
+msgstr "Adak"
+
+msgid "夏威夷－阿留申标准时间"
+msgstr "Horário Padrão do Havaí-Aleutas"
+
+msgid "火奴鲁鲁"
+msgstr "Honolulu"
+
+msgid "拉罗汤加，塔希提岛"
+msgstr "Rarotonga, Taiti"
+
+msgid "马克萨斯群岛"
+msgstr "Ilhas Marquesas"
+
+msgid "安克雷奇，朱诺，梅特拉卡特拉，诺姆，西特卡，雅库塔特"
+msgstr "Anchorage, Juneau, Metlakatla, Nome, Sitka, Yakutat"
+
+msgid "阿拉斯加"
+msgstr "Alasca"
+
+msgid "甘比尔"
+msgstr "Gambier"
+
+msgid "道森，洛杉矶，蒂华纳，温哥华，怀特霍斯"
+msgstr "Dawson, Los Angeles, Tijuana, Vancouver, Whitehorse"
+
+msgid "太平洋时间(美国和加拿大)"
+msgstr "Horário do Pacífico (EUA e Canadá)"
+
+msgid "皮特克恩"
+msgstr "Pitcairn"
+
+msgid "博伊西，剑桥湾，丹佛，埃德蒙顿，奥吉纳加"
+msgstr "Boise, Cambridge Bay, Denver, Edmonton, Ojinaga"
+
+msgid "山地时间(美国和加拿大)"
+msgstr "Horário das Montanhas (EUA e Canadá)"
+
+msgid "奇瓦瓦，马萨特兰"
+msgstr "Chihuahua, Mazatlán"
+
+msgid "克丽顿，道森克里克，纳尔逊堡，赫莫西略，凤凰城"
+msgstr "Creston, Dawson Creek, Fort Nelson, Hermosillo, Phoenix"
+
+msgid "巴伊亚班德拉斯，梅里达，墨西哥城，蒙特雷"
+msgstr "Bahía de Banderas, Mérida, Cidade do México, Monterrey"
+
+msgid "伯利兹，哥斯达黎加，萨尔瓦多，危地马拉，马那瓜"
+msgstr "Belize, Costa Rica, El Salvador, Guatemala, Manágua"
+
+msgid "芝加哥，马塔莫罗斯，新塞勒姆，雷尼河，温尼伯"
+msgstr "Chicago, Matamoros, New Salem, Rainy River, Winnipeg"
+
+msgid "中部时间(美国和加拿大)"
+msgstr "Horário Central (EUA e Canadá)"
+
+msgid "复活节岛"
+msgstr "Ilha de Páscoa"
+
+msgid "加拉帕戈斯"
+msgstr "Galápagos"
+
+msgid "阿蒂科坎，坎昆，开曼，牙买加，巴拿马"
+msgstr "Atikokan, Cancún, Ilhas Cayman, Jamaica, Panamá"
+
+msgid "波哥大，埃里伦佩，瓜亚基尔，利马，里奥布兰科"
+msgstr "Bogotá, Eirunepé, Guayaquil, Lima, Rio Branco"
+
+msgid "底特律，拿骚，纽约，太子港，多伦多"
+msgstr "Detroit, Nassau, Nova York, Porto Príncipe, Toronto"
+
+msgid "东部时间(美国和加拿大)"
+msgstr "Horário do Leste (EUA e Canadá)"
+
+msgid "哈瓦那"
+msgstr "Havana"
+
+msgid "勃朗萨布隆，格林纳达，西班牙港，波多黎各，圣多明各"
+msgstr "Blanc-Sablon, Granada, Porto de Espanha, Porto Rico, Santo Domingo"
+
+msgid "亚松森"
+msgstr "Assunção"
+
+msgid "坎波格兰德，加拉加斯，圭亚那，拉巴斯，波尔图韦略"
+msgstr "Campo Grande, Caracas, Guiana, La Paz, Porto Velho"
+
+msgid "格拉斯湾，鹅湾，哈利法克斯，百慕大"
+msgstr "Glace Bay, Goose Bay, Halifax, Bermudas"
+
+msgid "大西洋时间(加拿大)"
+msgstr "Horário do Atlântico (Canadá)"
+
+msgid "圣地亚哥"
+msgstr "Santiago"
+
+msgid "库亚巴"
+msgstr "Cuiabá"
+
+msgid "圣约翰斯"
+msgstr "St. John's"
+
+msgid "纽芬兰"
+msgstr "Terra Nova"
+
+msgid "布宜诺斯艾利斯，圣路易斯，马塞奥，蒙得维的亚，帕拉马里博"
+msgstr "Buenos Aires, San Luis, Maceió, Montevidéu, Paramaribo"
+
+msgid "格陵兰"
+msgstr "Groenlândia"
+
+msgid "戈塔布"
+msgstr "Nuuk (Godthåb)"
+
+msgid "米克隆"
+msgstr "Miquelon"
+
+msgid "巴西利亚"
+msgstr "Brasília"
+
+msgid "诺罗尼亚，南乔治亚岛"
+msgstr "Noronha, Ilha Geórgia do Sul"
+
+msgid "佛得角"
+msgstr "Cabo Verde"
+
+msgid "斯科尔斯比松德，亚速尔群岛"
+msgstr "Ittoqqortoormiit, Ilhas dos Açores"
+
+msgid "达喀尔，蒙罗维亚，圣多美，丹马克斯沙文，雷克雅未克"
+msgstr "Dakar, Monróvia, São Tomé, Danmarkshavn, Reykjavik"
+
+msgid "协调世界时"
+msgstr "Horário Universal Coordenado"
+
+msgid "加那利，法罗，马德拉，里斯本"
+msgstr "Canárias, Faroé, Madeira, Lisboa"
+
+msgid "根西岛，马恩岛，泽西岛，伦敦"
+msgstr "Guernsey, Ilha de Man, Jersey, Londres"
+
+msgid "阿布贾，阿尔及尔，突尼斯"
+msgstr "Abuja, Argel, Tunis"
+
+msgid "班吉，布拉柴维尔，杜阿拉，金沙萨，拉各斯"
+msgstr "Bangui, Brazzaville, Douala, Kinshasa, Lagos"
+
+msgid "卡萨布兰卡，阿伊恩"
+msgstr "Casablanca, Aiune"
+
+msgid "伯尔尼，柏林，哥本哈根，马德里，巴黎，罗马"
+msgstr "Berna, Berlim, Copenhague, Madri, Paris, Roma"
+
+msgid "都柏林"
+msgstr "Dublin"
+
+msgid "安曼"
+msgstr "Amã"
+
+msgid "贝鲁特"
+msgstr "Beirute"
+
+msgid "布兰太尔，布琼布拉，哈博罗内，哈拉雷"
+msgstr "Blantyre, Bujumbura, Gaborone, Harare"
+
+msgid "开罗，特里波利，加里宁格勒"
+msgstr "Cairo, Trípoli, Kaliningrado"
+
+msgid "基希讷乌"
+msgstr "Chisinau"
+
+msgid "大马士革"
+msgstr "Damasco"
+
+msgid "雅典，布加勒斯特，赫尔辛基，基辅，马里利亚哈姆"
+msgstr "Atenas, Bucareste, Helsinque, Kiev, Mariehamn"
+
+msgid "加沙，希伯伦"
+msgstr "Gaza, Hebron"
+
+msgid "耶路撒冷"
+msgstr "Jerusalém"
+
+msgid "约翰内斯堡，马塞卢，姆巴巴内"
+msgstr "Joanesburgo, Maseru, Mbabane"
+
+msgid "特罗尔"
+msgstr "Troll"
+
+msgid "亚的斯亚贝巴，阿斯马拉，达累斯萨拉姆，内罗毕，塔那那利佛"
+msgstr "Adis Abeba, Asmara, Dar es Salaam, Nairóbi, Antananarivo"
+
+msgid "莫斯科，辛菲罗波尔"
+msgstr "Moscou, Simferópol"
+
+msgid "巴格达，科威特，卡塔尔，利雅得，伊斯坦布尔"
+msgstr "Bagdá, Kuwait, Catar, Riad, Istambul"
+
+msgid "德黑兰"
+msgstr "Teerã"
+
+msgid "迪拜，阿斯特拉罕，萨拉托夫，马海，毛里求斯"
+msgstr "Dubai, Astracã, Saratov, Mahé, Maurícia"
+
+msgid "第比利斯"
+msgstr "Tbilisi"
+
+msgid "喀布尔"
+msgstr "Cabul"
+
+msgid "卡拉奇"
+msgstr "Carachi"
+
+msgid "阿克托贝，杜尚贝，撒马尔罕，塔什干，叶卡捷琳堡"
+msgstr "Aktobe, Dusambé, Samarcanda, Tashkent, Ecaterimburgo"
+
+msgid "科伦坡"
+msgstr "Colombo"
+
+msgid "钦奈,加尔各答,孟买,新德里"
+msgstr "Chennai, Calcutá, Mumbai, Nova Deli"
+
+msgid "加德满都"
+msgstr "Catmandu"
+
+msgid "沃斯托克，阿拉木图，达卡，鄂木斯克，廷布"
+msgstr "Vostok, Almaty, Daca, Omsk, Thimphu"
+
+msgid "仰光，科科斯"
+msgstr "Rangum, Ilhas Cocos"
+
+msgid "河内，曼谷，巴瑙尔，胡志明，新西伯利亚"
+msgstr "Hanói, Bangkok, Barnaul, Ho Chi Minh, Novosibirsk"
+
+msgid "雅加达，坤甸"
+msgstr "Jacarta, Pontianak"
+
+msgid "文莱，伊尔库茨克，吉隆坡，新加坡，乌兰巴托"
+msgstr "Brunei, Irkutsk, Kuala Lumpur, Singapura, Ulaanbaatar"
+
+msgid "北京,重庆,香港特别行政区,乌鲁木齐"
+msgstr "Pequim, Chongqing, RAE de Hong Kong, Urumqi"
+
+msgid "中国澳门，上海，中国台北"
+msgstr "Macau, Xangai, Taipé"
+
+msgid "望加锡"
+msgstr "Macáçar"
+
+msgid "马尼拉"
+msgstr "Manila"
+
+msgid "珀斯"
+msgstr "Perth"
+
+msgid "尤克拉"
+msgstr "Eucla"
+
+msgid "奇塔，帝力，坎迪加，雅库茨克，帕劳"
+msgstr "Chita, Dili, Khandyga, Yakutsk, Palau"
+
+msgid "查亚普拉"
+msgstr "Jayapura"
+
+msgid "平壤，首尔"
+msgstr "Pyongyang, Seul"
+
+msgid "大阪,札幌,东京"
+msgstr "Osaka, Sapporo, Tóquio"
+
+msgid "阿德莱德，布罗肯希尔"
+msgstr "Adelaide, Broken Hill"
+
+msgid "达尔文"
+msgstr "Darwin"
+
+msgid "布里斯班，林德曼"
+msgstr "Brisbane, Lindeman"
+
+msgid "柯里，霍巴特，墨尔本，悉尼"
+msgstr "Currie, Hobart, Melbourne, Sydney"
+
+msgid "杜蒙特杜尔维尔，乌斯特内拉，弗拉迪沃斯托克，楚克，莫尔斯比港"
+msgstr "Dumont d'Urville, Ust-Nera, Vladivostok, Chuuk, Port Moresby"
+
+msgid "关岛，塞班岛"
+msgstr "Guam, Saipan"
+
+msgid "澳大利亚远东标准时间"
+msgstr "Horário Padrão do Extremo Leste da Austrália"
+
+msgid "罗德豪维岛"
+msgstr "Ilha Lord Howe"
+
+msgid "麦格理，马加丹，萨哈林，斯莱德内科林斯克，布干维尔"
+msgstr "Macquarie, Magadan, Sacalina, Srednekolymsk, Bougainville"
+
+msgid "所罗门群岛,新喀里多尼亚"
+msgstr "Ilhas Salomão, Nova Caledônia"
+
+msgid "诺福克岛标准时间"
+msgstr "Horário Padrão da Ilha Norfolk"
+
+msgid "富纳富蒂，夸贾林，马朱罗，瑙鲁"
+msgstr "Funafuti, Kwajalein, Majuro, Nauru"
+
+msgid "斐济"
+msgstr "Fiji"
+
+msgid "惠灵顿，麦克默多，奥克兰"
+msgstr "Wellington, McMurdo, Auckland"
+
+msgid "查塔姆岛"
+msgstr "Ilha Chatham"
+
+msgid "萨摩亚"
+msgstr "Samoa"
+
+msgid "恩德伯里，法考福，通塔普"
+msgstr "Enderbury, Fakaofo, Tongatapu"
+
+msgid "基里蒂马蒂"
+msgstr "Kiritimati"
+
+msgid "{$year}年{$month}月{$day}日 {$hour}:{$min}:{$sec}"
+msgstr "{$day}/{$month}/{$year} {$hour}:{$min}:{$sec}"
+
+msgid "yyyy年MM月dd日 hh:mm:ss"
+msgstr "dd/MM/yyyy hh:mm:ss"
+
+msgid "设置成功，稍后生效，请等待一会刷新。"
+msgstr "Configuração salva com sucesso. Será aplicada em instantes; aguarde e atualize a página."
+
+msgid "超出最大添加数量"
+msgstr "Número máximo de itens adicionados excedido"
+
+msgid "小米路由器正在下载升级包"
+msgstr "O roteador Xiaomi está baixando o pacote de atualização"
+
+msgid "取消升级"
+msgstr "Cancelar atualização"
+
+msgid "正在升级中"
+msgstr "Atualizando"
+
+msgid "升级过程中请勿断开CPE电源"
+msgstr "Não desligue a energia do CPE durante a atualização"
+
+msgid "升级过程大概需要5-10分钟，等待Wi-Fi指示灯重新变白后，可通过miwifi.com管理更多功能"
+msgstr "O processo de atualização leva cerca de 5 a 10 minutos. Quando o LED de Wi-Fi voltar a ficar branco, você pode acessar mais funções em miwifi.com"
+
+msgid "升级过程中请勿断开路由器电源，避免对路由器造成永久性损坏"
+msgstr "Não desligue a energia do roteador durante a atualização, para evitar danos permanentes"
+
+msgid "升级过程大约需要2-3分钟，路由器指示灯重新变蓝后，可以通过cmcc.wifi/进入管理后台"
+msgstr "O processo de atualização leva cerca de 2 a 3 minutos. Quando o LED do roteador voltar a ficar azul, você pode acessar o painel de administração em cmcc.wifi/"
+
+msgid "升级过程大约需要2-3分钟，路由器指示灯重新变蓝后，可以通过router.ctc/进入管理后台"
+msgstr "O processo de atualização leva cerca de 2 a 3 minutos. Quando o LED do roteador voltar a ficar azul, você pode acessar o painel de administração em router.ctc/"
+
+msgid "升级过程大约需要2-3分钟，路由器指示灯重新变蓝后，可以通过miwifi.com进入管理后台"
+msgstr "O processo de atualização leva cerca de 2 a 3 minutos. Quando o LED do roteador voltar a ficar azul, você pode acessar o painel de administração em miwifi.com"
+
+msgid "升级过程大约需要2-3分钟，路由器指示灯重新变为白色常亮后，可以通过miwifi.com进入管理后台"
+msgstr "O processo de atualização leva cerca de 2 a 3 minutos. Quando o LED do roteador ficar branco fixo, você pode acessar o painel de administração em miwifi.com"
+
+msgid "升级注意"
+msgstr "Observações da atualização"
+
+msgid "当刷回较低版本时，建议您同时清除掉用户配置，以防止版本兼容性引起的异常故障"
+msgstr "Ao fazer downgrade para uma versão anterior, recomendamos também limpar as configurações do usuário para evitar falhas de compatibilidade entre versões"
+
+msgid "清除当前所有用户配置"
+msgstr "Limpar todas as configurações atuais do usuário"
+
+msgid "出于安全考虑，不允许选择低于当前版本号的固件进行升级"
+msgstr "Por motivos de segurança, não é permitido selecionar um firmware com versão inferior à atual para atualização"
+
+msgid "返回"
+msgstr "Voltar"
+
+msgid "升级失败"
+msgstr "Falha na atualização"
+
+msgid "确认"
+msgstr "Confirmar"
+
+msgid "下载失败"
+msgstr "Falha no download"
+
+msgid "没有磁盘空间"
+msgstr "Sem espaço em disco"
+
+msgid "升级包校验失败"
+msgstr "Falha na verificação do pacote de atualização"
+
+msgid "刷写失败"
+msgstr "Falha na gravação"
+
+msgid "正在进行系统升级，请不要离开页面"
+msgstr "Atualização do sistema em andamento. Não saia desta página"
+
+# --- Strings de WAN dupla / agregacao de portas LAN ---
+msgid "双WAN设置"
+msgstr "Configuração de WAN dupla"
+
+msgid "请选择网口作为WAN口，并在"
+msgstr "Selecione uma porta de rede como WAN e, em"
+
+msgid "模式"
+msgstr "Modo"
+
+msgid "带宽聚合"
+msgstr "Agregação de banda"
+
+msgid "WAN1优先，WAN2备份"
+msgstr "WAN1 prioritária, WAN2 backup"
+
+msgid "WAN2优先，WAN1备份"
+msgstr "WAN2 prioritária, WAN1 backup"
+
+msgid "WAN1口/WAN2口转发比例设置"
+msgstr "Configuração da proporção de encaminhamento WAN1/WAN2"
+
+msgid "设置"
+msgstr "Configurar"
+
+msgid "WAN口转发规则设置"
+msgstr "Configuração de regras de encaminhamento da WAN"
+
+msgid "WAN口转发规则列表："
+msgstr "Lista de regras de encaminhamento da WAN:"
+
+msgid "设备名称"
+msgstr "Nome do dispositivo"
+
+msgid "MAC地址"
+msgstr "Endereço MAC"
+
+msgid "WAN口策略"
+msgstr "Política de WAN"
+
+msgid "从在线列表添加"
+msgstr "Adicionar da lista online"
+
+msgid "手工添加"
+msgstr "Adicionar manualmente"
+
+msgid "设备信息"
+msgstr "Informações do dispositivo"
+
+msgid "设备IP"
+msgstr "IP do dispositivo"
+
+msgid "名称"
+msgstr "Nome"
+
+msgid "WAN1口带宽"
+msgstr "Largura de banda WAN1"
+
+msgid "WAN2口带宽"
+msgstr "Largura de banda WAN2"
+
+msgid "WAN1优先"
+msgstr "WAN1 prioritária"
+
+msgid "WAN2优先"
+msgstr "WAN2 prioritária"
+
+msgid "为保证正常上网，请在“常用设置”-“上网设置”中进行WAN口配置"
+msgstr "Para garantir o funcionamento normal da internet, configure a porta WAN em \"Configurações comuns\" - \"Configurações de internet\""
+
+msgid "不再提示"
+msgstr "Não mostrar novamente"
+
+msgid "前往上网配置设置"
+msgstr "Ir para as configurações de internet"
+
+msgid "取消"
+msgstr "Cancelar"
+
+msgid "请至少选择一个设备"
+msgstr "Selecione pelo menos um dispositivo"
+
+msgid "错误：策略数量最大值为1000"
+msgstr "Erro: o número máximo de políticas é 1000"
+
+msgid "没有未添加的设备连接进来"
+msgstr "Nenhum dispositivo não adicionado está conectado"
+
+msgid " 还没有策略adicionada "
+msgstr " Ainda não há política adicionada "
+
+msgid " 网络异常，获取列表失败 "
+msgstr " Erro de rede, falha ao obter a lista "
+
+msgid "双WAN设置中，请稍等..."
+msgstr "Configurando WAN dupla, aguarde..."
+
+msgid "设备列表"
+msgstr "Lista de dispositivos"
+
+msgid "错误：策略数量最大值为'+ MAX_ROUTER_POLICY_LIST_NUM +'"
+msgstr "Erro: o número máximo de políticas é '+ MAX_ROUTER_POLICY_LIST_NUM +'"
+
+msgid "手工设置外网带宽"
+msgstr "Definir manualmente a banda externa"
+
+msgid "保存成功"
+msgstr "Salvo com sucesso"
+
+msgid "前往上网设置配置"
+msgstr "Ir para as configurações de internet"
+
+msgid "修改端口设置"
+msgstr "Alterar configuração de porta"
+
+msgid "LAN口聚合注意事项"
+msgstr "Observações sobre a agregação de portas LAN"
+
+msgid "LAN口聚合"
+msgstr "Agregação de portas LAN"
+
+msgid "网口协商速率不同时，将无法聚合成功。对端网卡需开启LACP协议。"
+msgstr "A agregação falhará se as portas negociarem velocidades diferentes. A placa de rede do outro lado precisa ter o protocolo LACP ativado."
+
+msgid "将两个LAN口聚合，实现网口速率叠加"
+msgstr "Agregue duas portas LAN para somar a velocidade das portas"
+
+msgid "请选择需要聚合的两个LAN口"
+msgstr "Selecione as duas portas LAN a serem agregadas"
+
+msgid "LAN口聚合成功"
+msgstr "Agregação de portas LAN concluída com sucesso"
+
+msgid "聚合失败，检测到聚合的LAN口未插入网线"
+msgstr "Falha na agregação: detectado que uma das portas LAN selecionadas não tem cabo de rede conectado"
+
+msgid "聚合失败，检测到选定的LAN口实际生效速率不同"
+msgstr "Falha na agregação: as portas LAN selecionadas estão operando em velocidades diferentes"
+
+msgid "聚合中，请确保接入聚合口的设备支持聚合功能"
+msgstr "Agregando, certifique-se de que o dispositivo conectado às portas agregadas suporte agregação"
+
+msgid "聚合未开启，请配置聚合"
+msgstr "Agregação não ativada. Configure a agregação"
+
+msgid "网口"
+msgstr "Porta de rede"
+
+msgid "未连接"
+msgstr "Não conectado"
+
+msgid "速率为"
+msgstr "Velocidade:"
+
+msgid "配置生效过程中连接在路由器上的有线设备会短暂断开网络，请确认是否保存修改？"
+msgstr "Durante a aplicação da configuração, os dispositivos conectados por cabo ao roteador perderão a conexão brevemente. Confirma salvar as alterações?"
+
+msgid "WAN口选择"
+msgstr "Seleção da porta WAN"
+
+msgid "全LAN口"
+msgstr "Todas as portas LAN"
+
+msgid "保存中..."
+msgstr "Salvando..."
+
+msgid "修改WAN口选择"
+msgstr "Alterar seleção da porta WAN"
+
+msgid "设置成功，正在重启，请等待…"
+msgstr "Configuração salva com sucesso. Reiniciando, aguarde…"
+
+msgid "未检测到宽带网线接入，请将网线连接到任意高亮网口"
+msgstr "Nenhum cabo de banda larga detectado. Conecte o cabo a qualquer porta destacada"
+
+msgid "智能识别网口“{$wanPort}”作为WAN口"
+msgstr "Porta \"{$wanPort}\" identificada automaticamente como WAN"
+
+msgid "请将网线连接到任意高亮网口"
+msgstr "Conecte o cabo de rede a qualquer porta destacada"
+

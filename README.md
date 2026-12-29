@@ -29,27 +29,56 @@ Deve funcionar em qualquer roteador suportado pelo recurso de idioma do
 xmir-patcher, já que o arquivo de tradução usa exatamente as mesmas chaves
 do `base.en.po` oficial do projeto (veja "Como foi verificado" abaixo).
 
-## Status: **em teste num Xiaomi AX3000T (RD03) real, ainda não 100% confirmado**
+## Status: **confirmado funcionando num Xiaomi AX3000T (RD03) real**
 
-Testado em 2026-12-29 num roteador físico (RD03, firmware 1.0.64):
+Testado em 2026-12-29 num roteador físico (RD03, firmware 1.0.64 e depois
+1.0.108): o seletor de idiomas mostra "Português (Brasil)" e a grande
+maioria da interface (status, configurações de Wi-Fi/rede/LAN, segurança,
+configurações do sistema, backup/restauração, atualização, Mesh, LED,
+conexão por toque/NFC, WAN dupla, agregação de portas LAN) aparece
+traduzida. Detalhes do processo e dos problemas encontrados (e corrigidos)
+pelo caminho:
 
-- O `.lmo` em pt-BR é gerado e instalado sem erro pelo próprio
-  xmir-patcher.
 - O registro no seletor de idiomas (`data/lang_patch.sh`) é
   **obrigatório**, não opcional — sem editar esse arquivo, o `.lmo` sobe
-  mas o idioma não aparece na lista (confirmado).
+  mas o idioma não aparece na lista.
 - A desinstalação original (`data/lang_uninstall.sh`) **não limpa** os
   idiomas já registrados nem os `.lmo` extras — um idioma instalado uma
-  vez fica preso no seletor para sempre, mesmo depois de "desinstalar"
-  (confirmado; corrigido em `lang_patch.pt-br.diff`).
+  vez fica preso no seletor para sempre, mesmo depois de "desinstalar".
+  Corrigido em `lang_patch.pt-br.diff` / `scripts/apply_pt_br_translation.py`.
 - O valor `luci.languages.pt-br=Português (Brasil)` **precisa de aspas**
-  (tem espaço e parênteses) — sem aspas, o `uci set` falha em silêncio e
-  só o inglês é registrado (confirmado). Corrigido com aspas no diff;
-  **ainda aguardando confirmação** de que o pt-BR aparece no seletor com
-  a correção.
+  (tem espaço e parênteses) — sem aspas, o `uci set` falha em silêncio.
+- **Pegadinha importante**: o identificador usado no `uci` (a *chave*,
+  ex. `luci.languages.pt_br`) **não aceita hífen** — só letras, números e
+  underscore (por isso os idiomas chineses nativos do roteador usam
+  `zh_cn`, `zh_hk`, `zh_tw`, nunca `zh-cn`). Só que o **nome do arquivo**
+  `.lmo` lido pelo motor de tradução (`luci.i18n`) é baseado no código de
+  idioma do LuCI, que usa **hífen** (`base.pt-br.lmo`), não underscore.
+  São dois namespaces diferentes: a chave do `uci` tem que ser `pt_br`
+  (underscore), mas o arquivo final tem que se chamar `base.pt-br.lmo`
+  (hífen). Usar o mesmo "nome" para os dois quebra um ou outro. O
+  `data/base.pt-br.po` deste repositório e o `lang_patch.sh` corrigido já
+  refletem essa distinção.
+- Algumas telas (ex: "灯效控制"/controle de LED, "添加Mesh子路由"/adicionar
+  Mesh) usam o sistema de tradução normal (`<%:texto%>`), só que com
+  strings que nunca tinham entrado no catálogo `base.en.po` original (são
+  recursos mais novos do firmware). Foram extraídas direto dos templates
+  do roteador e adicionadas ao catálogo aqui.
+- Algumas strings bem pontuais estão **fixas direto no HTML**, sem passar
+  pelo sistema de tradução (ex: a palavra "频段"/faixa de frequência na
+  tela inicial, dentro de `<span>频段</span>`). Essas não são corrigíveis
+  só editando o catálogo `.po` — exigiriam editar o template HTML/JS do
+  próprio firmware diretamente, o que está fora do escopo (mais arriscado
+  e não reversível do mesmo jeito simples). Ver "Limitações conhecidas".
 
-Ainda não revisei a tela inteira em busca de texto cortado ou campos
-estourados. Se você testar, abra uma *issue* relatando o que viu.
+### Importante: isso não sobrevive a uma atualização de firmware
+
+Atualizar o firmware reflasheia o sistema de arquivos inteiro e apaga os
+arquivos que este pacote instala (incluindo a pasta de auto-reaplicação no
+reboot). **Depois de qualquer atualização de firmware, é preciso rodar de
+novo a opção "Instalar idiomas"** do xmir-patcher (não precisa repetir o
+`apply_pt_br_translation.py`, a não ser que você baixe uma cópia nova do
+xmir-patcher).
 
 ## O que tem aqui
 
@@ -66,35 +95,52 @@ estourados. Se você testar, abra uma *issue* relatando o que viu.
   o xmir-patcher (em vez de traduzir os arquivos originais dele, que não
   têm licença declarada, escrevemos um menu próprio do zero que só chama os
   scripts originais sem modificá-los). Veja o README dentro da pasta.
+- `scripts/apply_pt_br_translation.py` — aplica tudo automaticamente (veja
+  "Como usar" abaixo): copia o catálogo, remove o russo e corrige os dois
+  scripts shell. Substitui os passos manuais 2 e 3 de baixo.
+- `scripts/find_missing_translations.py` e `scripts/merge_translations.py`
+  — ferramentas para quem quiser **contribuir** ampliando a tradução (veja
+  "Contribuindo com mais traduções" abaixo).
 
-## Como usar
+## Como usar (recomendado: script automático)
 
-1. Clone o [xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher).
-2. Copie `data/base.pt-br.po` deste pacote para a pasta `data/` do clone.
-3. **Aplique o ajuste de `lang_patch.pt-br.diff` em `data/lang_patch.sh`.**
-   Esse passo é obrigatório: o `lang_patch.sh` original só registra
-   manualmente inglês e russo no seletor de idiomas (duas linhas fixas,
-   `uci set luci.languages.en=...` / `...ru=...`); ele não detecta sozinho
-   cada `.po` que existe na pasta. Sem editar isso, o `.lmo` em português é
-   gerado e instalado normalmente, mas **não aparece no seletor** — foi
-   exatamente o que aconteceu no primeiro teste real (veja "Status" acima).
-   Se você também não quiser o russo, apague `data/base.ru.po` (e o
-   `.lmo` gerado, se já existir) antes de instalar, e remova a linha do
-   russo do `lang_patch.sh` (o diff já mostra como deve ficar).
-4. Siga as instruções normais do xmir-patcher para abrir SSH no roteador e
-   use a opção **"5 - Install EN/RU languages"** do menu (`menu.py`). A
-   ferramenta converte e envia automaticamente qualquer `.po` que estiver
-   na pasta `data/`.
+1. Baixe o [xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher)
+   (o botão verde "Code → Download ZIP" no GitHub) e extraia em alguma
+   pasta, por exemplo `C:\xmir-patcher-main`.
+2. Baixe ou clone este repositório.
+3. Rode o script de instalação, usando o Python embarcado que já vem
+   dentro do próprio xmir-patcher (não precisa instalar Python):
+
+   ```
+   C:\xmir-patcher-main\python\python.exe scripts\apply_pt_br_translation.py C:\xmir-patcher-main
+   ```
+
+   Isso copia `data/base.pt-br.po`, remove o russo (`base.ru.po`/`.lmo`,
+   se existirem) e corrige `data/lang_patch.sh` e `data/lang_uninstall.sh`
+   dentro da pasta do xmir-patcher. O script pode ser rodado várias vezes
+   sem problema (não duplica nada se já estiver aplicado).
+4. Rode `run.bat` (ou `run-br.bat`, se também quiser usar o menu em
+   português de `menu-pt-wrapper/`) dentro da pasta do xmir-patcher e
+   escolha a opção **"Instalar idiomas"**.
 5. Depois de instalado, troque o idioma do painel do roteador (em
    `Configurações do sistema → Idioma`, ou o equivalente em chinês/inglês).
-   Se você já tinha instalado antes sem o ajuste do passo 3, rode primeiro
-   a opção de desinstalar (em "8 - Other functions → Uninstall EN/RU
-   languages") e depois instale de novo, para que o `lang_patch.sh`
-   corrigido seja executado.
+   Se o roteador já tinha algum idioma instalado antes (de uma tentativa
+   anterior sem o patch), rode primeiro a opção de desinstalar e depois
+   instale de novo.
+6. **Depois de qualquer atualização de firmware**, repita só o passo 4
+   (não precisa rodar o script de novo, a não ser que baixe uma cópia nova
+   do xmir-patcher).
 
 Para desinstalar (voltar ao chinês original), use a opção correspondente de
-desinstalação no mesmo menu — ela reverte todos os arquivos originais que
-foram guardados em backup antes do patch.
+desinstalação no mesmo menu — ela reverte os arquivos originais guardados
+em backup antes do patch.
+
+### Como usar (manual, sem o script)
+
+Se preferir editar à mão: copie `data/base.pt-br.po` para a pasta `data/`
+do xmir-patcher e aplique as mudanças descritas em `lang_patch.pt-br.diff`
+em `data/lang_patch.sh` e `data/lang_uninstall.sh` — o diff explica cada
+mudança e por quê.
 
 ## Como foi feito (e como foi verificado sem acesso a um roteador para teste)
 
@@ -148,16 +194,54 @@ traduzidos quando o nome em português é de uso comum no Brasil).
 
 ## Limitações conhecidas
 
-- Não traduzi literalmente do chinês original: traduzi a partir do
+- Não traduzi literalmente do chinês original: a maior parte veio do
   `base.en.po` (inglês) do próprio xmir-patcher, que já é uma tradução da
-  Xiaomi/comunidade. Pode haver pequenas imprecisões herdadas dessa segunda
-  tradução.
+  Xiaomi/comunidade; o restante (strings mais novas, não presentes no
+  `base.en.po`) foi extraído e traduzido direto do chinês original dos
+  templates do roteador. Pode haver pequenas imprecisões herdadas dessas
+  traduções.
 - Tradução feita com apoio de IA (Claude), revisada item a item quanto a
-  alinhamento e coerência, mas **não revisada por um tradutor humano nativo
-  especializado em redes** nem testada visualmente num roteador ainda.
+  alinhamento e coerência, mas não revisada por um tradutor humano nativo
+  especializado em redes.
+- Ainda existem textos em chinês não traduzidos em páginas menos comuns
+  (ex: configurações avançadas de Wi-Fi, páginas de diagnóstico) — uma
+  varredura completa dos templates do roteador encontrou cerca de 1000
+  strings adicionais que ainda não entraram no catálogo. Ajuda é bem-vinda
+  (veja "Contribuindo com mais traduções" abaixo).
+- Algumas poucas strings (ex: a palavra "频段" na tela inicial) estão
+  fixas direto no HTML do firmware, sem passar pelo sistema de tradução —
+  não são corrigíveis só editando o `.po` (veja "Status" acima).
+- Não revisei a tela inteira em busca de texto cortado ou campos
+  estourados (textos em português tendem a ser mais longos que em chinês).
 - O repositório `openwrt-xiaomi/xmir-patcher` não declara uma licença
   explícita no GitHub. Antes de abrir um PR lá com este arquivo, vale
   perguntar aos mantenedores sobre os termos de contribuição.
+
+## Contribuindo com mais traduções
+
+Ainda falta traduzir bastante coisa (veja "Limitações conhecidas"). Para
+ajudar:
+
+1. Conecte no roteador pelo xmir-patcher normalmente (opção "Conectar") e,
+   com a sessão ativa, rode:
+
+   ```
+   C:\xmir-patcher-main\python\python.exe scripts\find_missing_translations.py 192.168.1.1 C:\xmir-patcher-main
+   ```
+
+   (troque o IP pelo do seu roteador). Isso baixa todos os templates da
+   interface web, encontra o que ainda não está traduzido e salva em
+   `scripts/missing_translations.json`.
+2. Traduza esse arquivo para português do Brasil — peça para uma IA
+   (ChatGPT, Claude, etc.) converter para um dicionário
+   `{"texto chinês": "tradução", ...}`, mantendo qualquer coisa entre
+   chaves (`{$nome}`) exatamente igual.
+3. Aplique e já envie direto para o roteador:
+
+   ```
+   C:\xmir-patcher-main\python\python.exe scripts\merge_translations.py traducoes_novas.json C:\xmir-patcher-main 192.168.1.1
+   ```
+4. Abra um Pull Request aqui com o `data/base.pt-br.po` atualizado.
 
 ## Contribuindo de volta para o projeto original
 
