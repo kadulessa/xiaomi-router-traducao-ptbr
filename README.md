@@ -102,12 +102,15 @@ formulário, entre outras). Detalhes do processo e dos problemas encontrados
   strings que nunca tinham entrado no catálogo `base.en.po` original (são
   recursos mais novos do firmware). Foram extraídas direto dos templates
   do roteador e adicionadas ao catálogo aqui.
-- Algumas strings bem pontuais estão **fixas direto no HTML**, sem passar
-  pelo sistema de tradução (ex: a palavra "频段"/faixa de frequência na
-  tela inicial, dentro de `<span>频段</span>`). Essas não são corrigíveis
-  só editando o catálogo `.po` — exigiriam editar o template HTML/JS do
-  próprio firmware diretamente, o que está fora do escopo (mais arriscado
-  e não reversível do mesmo jeito simples). Ver "Limitações conhecidas".
+- Algumas strings estão **fixas direto no HTML/JS** dos templates, sem
+  passar pelo sistema de tradução `<%:texto%>` (ex: a palavra "频段"/faixa
+  de frequência na tela inicial, dentro de `<span>频段</span>`, ou textos
+  dentro de diálogos de confirmação montados via JavaScript). Essas não são
+  corrigíveis só editando o catálogo `.po`. Depois de identificar e
+  corrigir manualmente todas as que encontrei nos dois roteadores de teste
+  (ver `scripts/patch_hardcoded_strings.py`), esse tipo de caso ficou raro,
+  mas pode não cobrir 100% dos modelos/firmwares. Ver "Limitações
+  conhecidas".
 
 ### Importante: isso não sobrevive a uma atualização de firmware
 
@@ -139,6 +142,20 @@ xmir-patcher).
 - `scripts/find_missing_translations.py` e `scripts/merge_translations.py`
   — ferramentas para quem quiser **contribuir** ampliando a tradução (veja
   "Contribuindo com mais traduções" abaixo).
+- `scripts/patch_hardcoded_strings.py` — corrige, direto no roteador via
+  SSH/SCP, os textos chineses que estão escritos literalmente no HTML/JS
+  dos templates (fora do catálogo `.po`/`.lmo`, ver "Limitações
+  conhecidas"). Faz backup do arquivo original de cada template tocado
+  como `<arquivo>.orig-ptbr` no próprio roteador antes de qualquer
+  alteração, e pode ser rodado várias vezes sem problema. Uso:
+  ```
+  C:\xmir-patcher-main\python\python.exe scripts\patch_hardcoded_strings.py 192.168.1.1 192.168.1.2
+  ```
+  (liste um ou mais IPs de roteadores; o script ignora, sem erro, qualquer
+  arquivo da lista que não exista naquele modelo específico). Precisa de
+  `gateway.py` do xmir-patcher na mesma pasta de onde é executado (ou
+  copie `patch_hardcoded_strings.py` para dentro de `xmir-patcher-main\python\`
+  por causa da restrição de import do Python embarcado).
 
 ## Como usar (recomendado: script automático)
 
@@ -247,9 +264,20 @@ traduzidos quando o nome em português é de uso comum no Brasil).
   ou condicionais (que só aparecem em certos modelos/firmwares) podem ter
   sido deixadas de fora da varredura — ajuda é bem-vinda (veja "Contribuindo
   com mais traduções" abaixo).
-- Algumas poucas strings (ex: a palavra "频段" na tela inicial) estão
-  fixas direto no HTML do firmware, sem passar pelo sistema de tradução —
-  não são corrigíveis só editando o `.po` (veja "Status" acima).
+- Algumas strings ficam fixas direto no HTML/JS do firmware, sem passar
+  pelo sistema de tradução — não são corrigíveis só editando o `.po`.
+  Identifiquei e corrigi manualmente todas as que encontrei nos dois
+  roteadores de teste (AX3000T/RD03 e Redmi AX3000/RA81), inclusive casos
+  em que o mesmo texto chinês é usado para exibição **e** para comparação
+  em JavaScript (ex: seletor de canal "automático", nome de dispositivo
+  Mesh) — nesses casos traduzi os dois lados juntos para não quebrar a
+  lógica. Ver `scripts/patch_hardcoded_strings.py` e "Status" acima.
+  Dois casos foram deixados em chinês de propósito, por risco: a lógica do
+  agendador de reinicialização (`inc/sysinfo.js.htm`), que usa os nomes dos
+  dias da semana tanto para exibir quanto para comparar internamente (sem
+  como testar ao vivo com segurança), e os documentos legais
+  (`inc/agreement*.htm`, `inc/privacy*.htm`), por serem dezenas de
+  parágrafos de texto jurídico denso.
 - Não revisei a tela inteira em busca de texto cortado ou campos
   estourados (textos em português tendem a ser mais longos que em chinês).
 - O repositório `openwrt-xiaomi/xmir-patcher` não declara uma licença

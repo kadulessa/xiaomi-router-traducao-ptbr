@@ -10829,3 +10829,6 @@ msgstr "Ativar o Wi-Fi de convidados também ativará o Wi-Fi"
 
 msgid "WiFi双频合一关闭，5G会默认使用2.4G相同的网络名称（加后缀_5G）和密码，如需设成不一样，请进行修改。"
 msgstr "Com o Wi-Fi de banda dupla unificada desativado, a rede 5G usará por padrão o mesmo nome da rede 2.4G (com o sufixo \"_5G\") e a mesma senha. Altere se quiser nomes diferentes."
+
+msgid "多终端接入优先"
+msgstr "Prioridade de acesso multiterminal"
