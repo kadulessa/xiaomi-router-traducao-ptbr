@@ -21,40 +21,48 @@ Deve funcionar em qualquer roteador suportado pelo recurso de idioma do
 xmir-patcher, já que o arquivo de tradução usa exatamente as mesmas chaves
 do `base.en.po` oficial do projeto (veja "Como foi verificado" abaixo).
 
-## Status: **ainda não aplicado em um roteador real**
+## Status: **testado e funcionando em um Xiaomi AX3000T (RD03) real**
 
-Eu gerei e validei este arquivo por análise estática (descrito abaixo), mas
-**ainda não rodei o instalador contra um roteador físico** para confirmar o
-resultado visual na tela. Antes de considerar isto pronto para uso geral,
-alguém (eu ou outra pessoa) precisa:
-
-1. Rodar o xmir-patcher com `base.pt-br.po` na pasta `data/` dele.
-2. Conferir a interface no navegador procurando por texto cortado, campos
-   que ficaram maiores que a caixa, ou frases estranhas.
-3. Abrir uma *issue* ou PR no xmir-patcher relatando o resultado.
+Testado em 2026-12-29 num roteador físico (RD03, firmware 1.0.64): o
+`.lmo` foi gerado e instalado sem erro pelo próprio xmir-patcher, e a opção
+"pt-br" passou a aparecer no seletor de idiomas do painel depois do ajuste
+em `lang_patch.pt-br.diff` (veja abaixo por que esse ajuste é obrigatório,
+não opcional). Ainda não revisei a tela inteira em busca de texto cortado
+ou campos estourados — se você testar, abra uma *issue* relatando o que
+viu.
 
 ## O que tem aqui
 
 - `data/base.pt-br.po` — arquivo de tradução pronto, no formato que o
   xmir-patcher espera (mesmo formato de `data/base.en.po` e
   `data/base.ru.po` do projeto original).
-- `lang_patch.pt-br.diff` — ajuste de uma linha opcional para o idioma
-  aparecer com o nome "Português (Brasil)" no seletor, em vez de só o
-  código.
+- `lang_patch.pt-br.diff` — ajuste **obrigatório** em `data/lang_patch.sh`
+  para o pt-BR aparecer no seletor de idiomas (veja "Como usar").
 
 ## Como usar
 
 1. Clone o [xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher).
-2. Copie `data/base.pt-br.po` deste pacote para a pasta `data/` do clone
-   (junto dos `base.en.po` e `base.ru.po` que já existem lá).
-3. (Opcional) Aplique o ajuste de `lang_patch.pt-br.diff` em
-   `data/lang_patch.sh`.
+2. Copie `data/base.pt-br.po` deste pacote para a pasta `data/` do clone.
+3. **Aplique o ajuste de `lang_patch.pt-br.diff` em `data/lang_patch.sh`.**
+   Esse passo é obrigatório: o `lang_patch.sh` original só registra
+   manualmente inglês e russo no seletor de idiomas (duas linhas fixas,
+   `uci set luci.languages.en=...` / `...ru=...`); ele não detecta sozinho
+   cada `.po` que existe na pasta. Sem editar isso, o `.lmo` em português é
+   gerado e instalado normalmente, mas **não aparece no seletor** — foi
+   exatamente o que aconteceu no primeiro teste real (veja "Status" acima).
+   Se você também não quiser o russo, apague `data/base.ru.po` (e o
+   `.lmo` gerado, se já existir) antes de instalar, e remova a linha do
+   russo do `lang_patch.sh` (o diff já mostra como deve ficar).
 4. Siga as instruções normais do xmir-patcher para abrir SSH no roteador e
    use a opção **"5 - Install EN/RU languages"** do menu (`menu.py`). A
-   ferramenta detecta automaticamente qualquer `.po` na pasta `data/`, então
-   o pt-BR é instalado junto com inglês e russo.
+   ferramenta converte e envia automaticamente qualquer `.po` que estiver
+   na pasta `data/`.
 5. Depois de instalado, troque o idioma do painel do roteador (em
    `Configurações do sistema → Idioma`, ou o equivalente em chinês/inglês).
+   Se você já tinha instalado antes sem o ajuste do passo 3, rode primeiro
+   a opção de desinstalar (em "8 - Other functions → Uninstall EN/RU
+   languages") e depois instale de novo, para que o `lang_patch.sh`
+   corrigido seja executado.
 
 Para desinstalar (voltar ao chinês original), use a opção correspondente de
 desinstalação no mesmo menu — ela reverte todos os arquivos originais que

@@ -1,18 +1,34 @@
-Pequeno ajuste opcional em data/lang_patch.sh do xmir-patcher, para que o
-pt-BR apareça com nome próprio no seletor de idiomas do roteador (em vez de
-aparecer apenas como um código). Sem isso, o arquivo .lmo já funciona; isso
-só melhora a exibição do nome do idioma.
+Ajuste OBRIGATÓRIO em data/lang_patch.sh do xmir-patcher, para que o pt-BR
+apareça no seletor de idiomas do roteador. Sem isso, o arquivo .lmo é
+gerado e instalado normalmente, mas não aparece na lista (confirmado em
+teste real num Xiaomi AX3000T / RD03 em 2026-12-29): o script original só
+registra manualmente inglês e russo, duas linhas fixas, e não detecta
+sozinho outros .po presentes na pasta data/.
+
+Esta versão do diff também remove o russo do seletor (mantendo só os
+idiomas padrão de fábrica do roteador + inglês + português). Se você quiser
+manter o russo, não remova a linha `uci set luci.languages.ru=...` e não
+apague data/base.ru.po.
 
 Aplique manualmente (ou com `patch -p1 < lang_patch.pt-br.diff` dentro do
-clone do xmir-patcher) adicionando esta linha logo após as duas linhas
-"uci set luci.languages...":
+clone do xmir-patcher):
 
 --- a/data/lang_patch.sh
 +++ b/data/lang_patch.sh
-@@ -75,5 +75,6 @@
+@@ -74,7 +74,7 @@
+
  MAIN_LANG=$( uci -q get luci.main.lang )
  [ "$MAIN_LANG" == "" ] && uci set luci.main.lang=en
- uci set luci.languages.ru=Русский
+-uci set luci.languages.ru=Русский
  uci set luci.languages.en=English
 +uci set luci.languages.pt-br=Português (Brasil)
  uci commit luci
+
+Se também for remover o russo do seletor, apague data/base.ru.po (e o
+data/base.ru.lmo gerado, se existir) antes de rodar a opção "5 - Install
+EN/RU languages" do menu.py — assim a ferramenta só converte e envia
+base.en e base.pt-br.
+
+Se você já tinha instalado os idiomas antes de aplicar este diff, use
+primeiro a opção "8 - Other functions → Uninstall EN/RU languages" do
+menu.py e depois instale de novo, para o lang_patch.sh corrigido rodar.
