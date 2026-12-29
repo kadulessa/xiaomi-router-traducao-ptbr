@@ -7874,3 +7874,2958 @@ msgstr "Porta \"{$wanPort}\" identificada automaticamente como WAN"
 msgid "请将网线连接到任意高亮网口"
 msgstr "Conecte o cabo de rede a qualquer porta destacada"
 
+
+msgid "终端设备"
+msgstr "Dispositivo terminal"
+
+msgid "台"
+msgstr "unidade(s)"
+
+msgid "本机"
+msgstr "Este dispositivo"
+
+msgid "无线中继"
+msgstr "Repetidor sem fio"
+
+msgid "Mesh组网"
+msgstr "Rede Mesh"
+
+msgid "有线中继"
+msgstr "Repetidor com fio"
+
+msgid "主路由器"
+msgstr "Roteador principal"
+
+msgid "路由器型号"
+msgstr "Modelo do roteador"
+
+msgid "系统ROM版本"
+msgstr "Versão da ROM do sistema"
+
+msgid "访问外网"
+msgstr "Acesso à internet"
+
+msgid "全盘访问"
+msgstr "Acesso total"
+
+msgid "已连接"
+msgstr "Conectado"
+
+msgid "IP地址"
+msgstr "Endereço IP"
+
+msgid "Mesh组网设备"
+msgstr "Dispositivos da rede Mesh"
+
+msgid "网线连网设备"
+msgstr "Dispositivos conectados por cabo"
+
+msgid "2.4GHz连网设备"
+msgstr "Dispositivos conectados em 2.4GHz"
+
+msgid "5GHz连网设备"
+msgstr "Dispositivos conectados em 5GHz"
+
+msgid "访客连网设备"
+msgstr "Dispositivos conectados na rede de convidados"
+
+msgid "Wi-Fi连网设备"
+msgstr "Dispositivos conectados via Wi-Fi"
+
+msgid "内测版"
+msgstr "Versão beta interna"
+
+msgid "稳定版"
+msgstr "Versão estável"
+
+msgid "开发版"
+msgstr "Versão de desenvolvimento"
+
+msgid "小米路由器2"
+msgstr "Roteador Xiaomi 2"
+
+msgid "小米路由器HD"
+msgstr "Roteador Xiaomi HD"
+
+msgid "小米路由器MINI"
+msgstr "Roteador Xiaomi Mini"
+
+msgid "小米路由器青春版"
+msgstr "Roteador Xiaomi Youth Edition"
+
+msgid "小米路由器3"
+msgstr "Roteador Xiaomi 3"
+
+msgid "小米路由器3C"
+msgstr "Roteador Xiaomi 3C"
+
+msgid "小米路由器3 Pro"
+msgstr "Roteador Xiaomi 3 Pro"
+
+msgid "小米路由器3A"
+msgstr "Roteador Xiaomi 3A"
+
+msgid "小米路由器3G"
+msgstr "Roteador Xiaomi 3G"
+
+msgid "小米路由器4"
+msgstr "Roteador Xiaomi 4"
+
+msgid "小米路由器4Q"
+msgstr "Roteador Xiaomi 4Q"
+
+msgid "小米路由器4C"
+msgstr "Roteador Xiaomi 4C"
+
+msgid "小米路由器Mesh"
+msgstr "Roteador Xiaomi Mesh"
+
+msgid "小米路由器4A"
+msgstr "Roteador Xiaomi 4A"
+
+msgid "小米路由器4 v2"
+msgstr "Roteador Xiaomi 4 v2"
+
+msgid "小米路由器2600"
+msgstr "Roteador Xiaomi 2600"
+
+msgid "小米路由器2100"
+msgstr "Roteador Xiaomi 2100"
+
+msgid "小米路由器1500"
+msgstr "Roteador Xiaomi 1500"
+
+msgid "小米AIoT路由器 AX3600"
+msgstr "Roteador Xiaomi AIoT AX3600"
+
+msgid "小米路由器 AX6000"
+msgstr "Roteador Xiaomi AX6000"
+
+msgid "小米路由器 AX3000"
+msgstr "Roteador Xiaomi AX3000"
+
+msgid "Redmi路由器 AX3000"
+msgstr "Roteador Redmi AX3000"
+
+msgid "Xiaomi万兆路由器"
+msgstr "Roteador Xiaomi 10 Gigabit"
+
+msgid "Xiaomi路由器BE7000"
+msgstr "Roteador Xiaomi BE7000"
+
+msgid "Xiaomi路由器AX3000T"
+msgstr "Roteador Xiaomi AX3000T"
+
+msgid "小米路由器AC2100"
+msgstr "Roteador Xiaomi AC2100"
+
+msgid "小米AIoT路由器 AX1800"
+msgstr "Roteador Xiaomi AIoT AX1800"
+
+msgid "优"
+msgstr "Ótimo"
+
+msgid "良"
+msgstr "Bom"
+
+msgid "差"
+msgstr "Ruim"
+
+msgid "当前为无线中继模式，中继质量为"
+msgstr "Modo de repetidor sem fio ativo, qualidade do repetidor:"
+
+msgid "上级路由器"
+msgstr "Roteador superior"
+
+msgid "路由器信息"
+msgstr "Informações do roteador"
+
+msgid "当前CPU状态"
+msgstr "Status atual da CPU"
+
+msgid "当前CPU负载："
+msgstr "Carga atual da CPU:"
+
+msgid "CPU核心数"
+msgstr "Número de núcleos da CPU"
+
+msgid "核心频率"
+msgstr "Frequência do núcleo"
+
+msgid "当前内存状态"
+msgstr "Status atual da memória"
+
+msgid "当前内存占用："
+msgstr "Uso atual de memória:"
+
+msgid "内存容量"
+msgstr "Capacidade de memória"
+
+msgid "内存类型"
+msgstr "Tipo de memória"
+
+msgid "内存频率"
+msgstr "Frequência da memória"
+
+msgid "2.4G 漫游"
+msgstr "Roaming 2.4G"
+
+msgid "开启"
+msgstr "Ativar"
+
+msgid "关闭"
+msgstr "Desativar"
+
+msgid "拒绝阈值"
+msgstr "Limite de rejeição"
+
+msgid "需在-95~-65范围内取值"
+msgstr "Deve estar entre -95 e -65"
+
+msgid "踢除阈值"
+msgstr "Limite de desconexão"
+
+msgid "需在-100~-70范围内取值"
+msgstr "Deve estar entre -100 e -70"
+
+msgid "5G 漫游"
+msgstr "Roaming 5G"
+
+msgid "需在-85~-55范围内取值"
+msgstr "Deve estar entre -85 e -55"
+
+msgid "需在-90~-60范围内取值"
+msgstr "Deve estar entre -90 e -60"
+
+msgid "修改 Wi-Fi 设置"
+msgstr "Alterar configurações de Wi-Fi"
+
+msgid "设置成功正在重启，需要30秒请等待..."
+msgstr "Configuração salva, reiniciando. Aguarde cerca de 30 segundos..."
+
+msgid "修改Wi-Fi设置"
+msgstr "Alterar configurações de Wi-Fi"
+
+msgid "该操作将重启 Wi-Fi 并导致 Wi-Fi 下的所有设备失去连接，是否确认修改？"
+msgstr "Esta ação reiniciará o Wi-Fi e todos os dispositivos conectados perderão a conexão. Confirma a alteração?"
+
+msgid "Wi-Fi双频合一"
+msgstr "Wi-Fi de banda dupla unificada"
+
+msgid "Wi-Fi多频合一"
+msgstr "Wi-Fi multibanda unificada"
+
+msgid "开启后，2.4GHz和5GHz将合并显示为同一个名称，路由器将优先为终端选择最佳Wi-Fi网络。合并名称后部分终端可能离线，需重新连接。"
+msgstr "Ao ativar, as redes 2.4GHz e 5GHz serão exibidas com o mesmo nome, e o roteador escolherá automaticamente a melhor rede para cada dispositivo. Alguns dispositivos podem ficar offline após a unificação e precisarão reconectar."
+
+msgid "开启后，2.4GHz、5GHz和5GHz-Game将合并显示为同一个名称，路由器将优先为终端选择最佳Wi-Fi网络。合并名称后部分终端可能离线，需重新连接。"
+msgstr "Ao ativar, as redes 2.4GHz, 5GHz e 5GHz-Game serão exibidas com o mesmo nome, e o roteador escolherá automaticamente a melhor rede para cada dispositivo. Alguns dispositivos podem ficar offline após a unificação e precisarão reconectar."
+
+msgid "开启后，2.4GHz、5GHz和5GHz-2将合并显示为同一个名称，路由器将优先为终端选择最佳Wi-Fi网络。合并名称后部分终端可能离线，需重新连接。"
+msgstr "Ao ativar, as redes 2.4GHz, 5GHz e 5GHz-2 serão exibidas com o mesmo nome, e o roteador escolherá automaticamente a melhor rede para cada dispositivo. Alguns dispositivos podem ficar offline após a unificação e precisarão reconectar."
+
+msgid "Wi-Fi模式切换"
+msgstr "Alternar modo de Wi-Fi"
+
+msgid "双频模式：具有更好的覆盖能力，适合大部分的应用场景。"
+msgstr "Modo de banda dupla: melhor cobertura, adequado para a maioria dos cenários."
+
+msgid "三频模式：覆盖弱于双频。可支持WiFi7手机双5G MLO并联，大幅提升带宽。同时可作为独立电竞频段，减少其他设备干扰。"
+msgstr "Modo de banda tripla: cobertura menor que a banda dupla. Suporta MLO duplo 5G em celulares Wi-Fi 7, aumentando bastante a banda. Também pode servir como faixa dedicada para jogos, reduzindo interferência de outros dispositivos."
+
+msgid "工作模式"
+msgstr "Modo de operação"
+
+msgid "双频模式"
+msgstr "Modo de banda dupla"
+
+msgid "三频模式"
+msgstr "Modo de banda tripla"
+
+msgid "MLO设置"
+msgstr "Configurações MLO"
+
+msgid "多频合一情况下，此路由器会默认开启MLO多链路连接，由Wi-Fi7终端自主选择并发频段接入，提高速率降低延迟。"
+msgstr "No modo multibanda unificada, este roteador ativa por padrão a conexão multi-link MLO, permitindo que dispositivos Wi-Fi 7 escolham automaticamente as faixas de acesso simultâneo, aumentando a velocidade e reduzindo a latência."
+
+msgid "注：检测到已开启Wi-Fi5兼容模式，无法打开MLO开关。"
+msgstr "Nota: o modo de compatibilidade Wi-Fi 5 está ativado, não é possível ativar o MLO."
+
+msgid "Wi-Fi 5 兼容模式"
+msgstr "Modo de compatibilidade Wi-Fi 5"
+
+msgid "某些老设备对Wi-Fi6协议支持不好，可能扫描不到信号或者连接不上等。开启此开关后，将会切换到Wi-Fi5模式，解决兼容问题。但同时会关闭Wi-Fi6的相关功能，如OFDMA、TWT、BSS Coloring等。\n                "
+msgstr "Alguns dispositivos antigos não suportam bem o protocolo Wi-Fi 6, podendo não detectar o sinal ou não conseguir se conectar. Ao ativar esta opção, o roteador mudará para o modo Wi-Fi 5, resolvendo o problema de compatibilidade. Porém, isso desativará recursos do Wi-Fi 6, como OFDMA, TWT e BSS Coloring.\n                "
+
+msgid "TWT节能模式"
+msgstr "Modo de economia de energia TWT"
+
+msgid "TWT节能模式兼容性问题解决办法"
+msgstr "Como resolver problemas de compatibilidade do modo de economia TWT"
+
+msgid "如果出现老旧终端在此路由开启TWT节能模式后出现兼容性问题，建议尝试以下方法："
+msgstr "Se dispositivos antigos apresentarem problemas de compatibilidade após ativar o modo de economia TWT neste roteador, tente os métodos abaixo:"
+
+msgid "1. 到相应终端制造商官网下载更新驱动；"
+msgstr "1. Baixe o driver atualizado no site oficial do fabricante do dispositivo;"
+
+msgid "2. 若最新驱动仍无法解决兼容性问题，建议先关闭该功能。"
+msgstr "2. Se o driver mais recente não resolver o problema, desative este recurso."
+
+msgid "开启TWT节能模式后，可通过TWT节能技术降低接入此路由器的Wi-Fi6终端设备功耗，部分老旧终端可能会有兼容性问题。"
+msgstr "Ao ativar o modo de economia TWT, o consumo de energia dos dispositivos Wi-Fi 6 conectados a este roteador é reduzido através da tecnologia TWT. Alguns dispositivos antigos podem apresentar problemas de compatibilidade."
+
+msgid "注：检测到已开启Wi-Fi5兼容模式，无法打开TWT开关。"
+msgstr "Nota: o modo de compatibilidade Wi-Fi 5 está ativado, não é possível ativar o TWT."
+
+msgid "MU-MIMO“多用户多入多出”技术，可以让路由器与多台终端同时通信，极大改善无线资源利用效率，提升Wi-Fi体验。该功能生效需要路由器和终端同时支持。\n                "
+msgstr "A tecnologia MU-MIMO (\"múltiplos usuários, múltiplas entradas e saídas\") permite que o roteador se comunique com vários dispositivos ao mesmo tempo, melhorando muito a eficiência do uso dos recursos sem fio e a experiência de Wi-Fi. Esse recurso exige suporte tanto do roteador quanto do dispositivo.\n                "
+
+msgid "AIoT智能天线自动扫描"
+msgstr "Varredura automática de antena inteligente AIoT"
+
+msgid "AIoT智能天线自动扫描功能可以自动发现未初始化的小米智能设备，通过米家APP快速入网。"
+msgstr "O recurso de varredura automática de antena inteligente AIoT detecta automaticamente dispositivos inteligentes Xiaomi não inicializados, permitindo configurá-los rapidamente pelo app Mi Home."
+
+msgid "此功能可能在网络拥塞的环境下导致网络出现一定的丢包变多及延时提高的问题。"
+msgstr "Em redes congestionadas, este recurso pode causar maior perda de pacotes e aumento de latência."
+
+msgid "畅快连"
+msgstr "Conexão Rápida"
+
+msgid "开启此功能，路由器可自动发现支持畅快连的未初始化Wi-Fi设备，通过米家APP快速配网；修改路由器密码也将自动同步给支持畅快连的设备。"
+msgstr "Ao ativar este recurso, o roteador detecta automaticamente dispositivos Wi-Fi não inicializados compatíveis com Conexão Rápida, permitindo configurá-los rapidamente pelo app Mi Home; alterar a senha do roteador também sincroniza automaticamente com esses dispositivos."
+
+msgid "2.4GHz 选项"
+msgstr "Opções de 2.4GHz"
+
+msgid "5GHz-Game 选项"
+msgstr "Opções de 5GHz-Game"
+
+msgid "开关"
+msgstr "Ativar/desativar"
+
+msgid "中继模式下不允许关闭"
+msgstr "Não é possível desativar no modo repetidor"
+
+msgid "Wi-Fi名称"
+msgstr "Nome da rede Wi-Fi"
+
+msgid "隐藏网络不被发现"
+msgstr "Ocultar rede (não aparecerá na busca)"
+
+msgid "加密方式"
+msgstr "Tipo de criptografia"
+
+msgid "超强加密(WPA3个人版)"
+msgstr "Criptografia máxima (WPA3 pessoal)"
+
+msgid "强混合加密(WPA3/WPA2个人版)"
+msgstr "Criptografia mista forte (WPA3/WPA2 pessoal)"
+
+msgid "强加密(WPA2个人版)"
+msgstr "Criptografia forte (WPA2 pessoal)"
+
+msgid "混合加密(WPA/WPA2个人版)"
+msgstr "Criptografia mista (WPA/WPA2 pessoal)"
+
+msgid "无加密(允许所有人连接)"
+msgstr "Sem criptografia (permite que qualquer um se conecte)"
+
+msgid "WPA3为新一代加密技术，可使安全性大大加强，但选择该选项后部分旧设备会存在兼容性问题而无法接入"
+msgstr "O WPA3 é uma tecnologia de criptografia de nova geração que aumenta muito a segurança, mas alguns dispositivos antigos podem ter problemas de compatibilidade e não conseguir se conectar com esta opção"
+
+msgid "密码"
+msgstr "Senha"
+
+msgid "Wi-Fi密码"
+msgstr "Senha do Wi-Fi"
+
+msgid "信号强度"
+msgstr "Força do sinal"
+
+msgid "穿墙"
+msgstr "Alto alcance"
+
+msgid "标准"
+msgstr "Padrão"
+
+msgid "节能"
+msgstr "Economia de energia"
+
+msgid "无线信道"
+msgstr "Canal sem fio"
+
+msgid "自动"
+msgstr "Automático"
+
+msgid "频段带宽"
+msgstr "Largura de banda da faixa"
+
+msgid "注：检测到未开启Wi-Fi多频合一，无法打开MLO开关。"
+msgstr "Nota: o Wi-Fi multibanda unificado não está ativado, não é possível ativar o MLO."
+
+msgid "检测到未启用Wi-Fi多频合一，无法打开MLO开关。"
+msgstr "O Wi-Fi multibanda unificado não está ativado, não é possível ativar o MLO."
+
+msgid "关闭MLO多链路加速将会重启Wi-Fi模块，此期间所有接入此路由器的设备都会断开Wi-Fi连接，请确认是否继续。"
+msgstr "Desativar a aceleração multi-link MLO reiniciará o módulo de Wi-Fi; durante esse período, todos os dispositivos conectados a este roteador perderão a conexão. Confirma continuar?"
+
+msgid "设置成功"
+msgstr "Configuração salva"
+
+msgid "设置成功，请等待{$time}秒完成模式切换"
+msgstr "Configuração salva, aguarde {$time} segundos para concluir a troca de modo"
+
+msgid "仅支持WPA加密方式的设备将无法连接"
+msgstr "Dispositivos que suportam apenas criptografia WPA não conseguirão se conectar"
+
+msgid "160MHz频宽只适用于36至64信道，系统将自动为您切换至80MHz频宽"
+msgstr "A largura de banda de 160MHz só se aplica aos canais 36 a 64; o sistema mudará automaticamente para 80MHz"
+
+msgid "当前频宽不支持将要切换的信道，系统已自动选择可用的频宽"
+msgstr "A largura de banda atual não suporta o canal selecionado; o sistema escolheu automaticamente uma largura de banda disponível"
+
+msgid "你手工选择的当前信道有可能造成部分机型较旧的设备无法连接"
+msgstr "O canal selecionado manualmente pode impedir a conexão de alguns dispositivos mais antigos"
+
+msgid "推荐使用自动(80M)频宽，以获得更好的覆盖及抗干扰性能"
+msgstr "Recomendamos usar a largura de banda automática (80MHz) para melhor cobertura e resistência a interferências"
+
+msgid "160MHz频宽只适用于36至64信道，系统将自动为您切换至36信道"
+msgstr "A largura de banda de 160MHz só se aplica aos canais 36 a 64; o sistema mudará automaticamente para o canal 36"
+
+msgid "此SSID会导致某些设备支持不佳"
+msgstr "Este nome de rede (SSID) pode causar problemas de compatibilidade em alguns dispositivos"
+
+msgid "WiFi双频合一关闭，5GHz会默认使用2.4GHz相同的网络名称（加后缀_5G）和密码，如需设成不一样，请进行修改。"
+msgstr "Com o Wi-Fi de banda dupla unificada desativado, a rede de 5GHz usará por padrão o mesmo nome da rede de 2.4GHz (com o sufixo \"_5G\") e a mesma senha. Altere se quiser nomes diferentes."
+
+msgid "WiFi多频合一关闭，5GHz和5GHz-Game Wi-Fi会默认使用2.4GHz相同的网络名称（加后缀）和密码，如需设成不一样，请进行修改。"
+msgstr "Com o Wi-Fi multibanda unificado desativado, as redes de 5GHz e 5GHz-Game usarão por padrão o mesmo nome da rede de 2.4GHz (com sufixo) e a mesma senha. Altere se quiser nomes diferentes."
+
+msgid "WiFi多频合一关闭，5GHz和5GHz-2 Wi-Fi会默认使用2.4GHz相同的网络名称（加后缀）和密码，如需设成不一样，请进行修改。"
+msgstr "Com o Wi-Fi multibanda unificado desativado, as redes de 5GHz e 5GHz-2 usarão por padrão o mesmo nome da rede de 2.4GHz (com sufixo) e a mesma senha. Altere se quiser nomes diferentes."
+
+msgid "设置成功正在重启，遵照国家法律法规，路由器正在做退避雷达信号探测，Wi-Fi信号要"
+msgstr "Configuração salva, reiniciando. Em conformidade com a legislação local, o roteador está realizando a detecção de sinal de radar; o Wi-Fi levará"
+
+msgid "s后才能开启，请稍候..."
+msgstr "s para ficar disponível novamente, aguarde..."
+
+msgid "该修改会导致路由器重启，所有设备会短暂失去连接，是否确认修改？"
+msgstr "Esta alteração fará o roteador reiniciar; todos os dispositivos perderão a conexão brevemente. Confirma a alteração?"
+
+msgid "三频模式覆盖明显弱于双频模式，该修改会导致路由器重启，所有设备会短暂失去连接，是否确认修改？"
+msgstr "O modo de banda tripla tem cobertura visivelmente menor que o modo de banda dupla. Esta alteração fará o roteador reiniciar; todos os dispositivos perderão a conexão brevemente. Confirma a alteração?"
+
+msgid "对不起，小米路由器目前不支持 IE 6 内核的浏览器"
+msgstr "Desculpe, o roteador Xiaomi não é compatível com navegadores baseados no motor do IE 6"
+
+msgid "请将浏览器"
+msgstr "Atualize o navegador"
+
+msgid "升级至最新版本"
+msgstr "para a versão mais recente"
+
+msgid "或使用其他浏览器如"
+msgstr "ou use outro navegador, como"
+
+msgid "访问控制"
+msgstr "Controle de acesso"
+
+msgid "控制模式"
+msgstr "Modo de controle"
+
+msgid "黑名单模式（不允许列表中设备访问）"
+msgstr "Modo lista negra (dispositivos na lista não têm acesso)"
+
+msgid "白名单模式（只允许列表中设备访问）"
+msgstr "Modo lista branca (somente dispositivos na lista têm acesso)"
+
+msgid "正在检测模式列表..."
+msgstr "Verificando a lista do modo..."
+
+msgid "保存并生效"
+msgstr "Salvar e aplicar"
+
+msgid "连接时长"
+msgstr "Tempo de conexão"
+
+msgid "还没有设备添加进来"
+msgstr "Nenhum dispositivo adicionado ainda"
+
+msgid "您已经全部添加过了"
+msgstr "Você já adicionou todos"
+
+msgid "还没有设备连接进来"
+msgstr "Nenhum dispositivo conectado ainda"
+
+msgid "黑名单设备列表"
+msgstr "Lista de dispositivos na lista negra"
+
+msgid "白名单设备列表"
+msgstr "Lista de dispositivos na lista branca"
+
+msgid "无线MAC地址过滤"
+msgstr "Filtro de endereço MAC sem fio"
+
+msgid "您没有在列表中添加任何设备，保存后所有设备将无法访问网络！请返回修改"
+msgstr "Você não adicionou nenhum dispositivo à lista. Ao salvar, todos os dispositivos ficarão sem acesso à rede! Volte e corrija"
+
+msgid "您没有将当前设备添加至白名单，保存后本机将无法访问网络！"
+msgstr "Você não adicionou este dispositivo à lista branca. Ao salvar, este dispositivo perderá o acesso à rede!"
+
+msgid "您将当前设备添加至黑名单，保存后本机将无法访问网络！"
+msgstr "Você adicionou este dispositivo à lista negra. Ao salvar, este dispositivo perderá o acesso à rede!"
+
+msgid "中继路由器切换"
+msgstr "Trocar roteador repetidor"
+
+msgid "切换其他路由器为中继目标"
+msgstr "Trocar para outro roteador como alvo do repetidor"
+
+msgid "切换"
+msgstr "Trocar"
+
+msgid "请选择要扩大范围的无线网络"
+msgstr "Selecione a rede sem fio cujo alcance deseja ampliar"
+
+msgid "选择网络"
+msgstr "Selecionar rede"
+
+msgid "正在扫描附近的无线网络"
+msgstr "Buscando redes sem fio próximas"
+
+msgid "网络名称"
+msgstr "Nome da rede"
+
+msgid "输入密码"
+msgstr "Digite a senha"
+
+msgid "网络密码"
+msgstr "Senha da rede"
+
+msgid "手工输入网络名称"
+msgstr "Digitar o nome da rede manualmente"
+
+msgid "无线网络的名称密码与目标路由器一致"
+msgstr "O nome e a senha da rede devem ser iguais aos do roteador de destino"
+
+msgid "设置WiFi名称和密码"
+msgstr "Definir nome e senha do Wi-Fi"
+
+msgid "WiFi名称"
+msgstr "Nome do Wi-Fi"
+
+msgid "WiFi密码"
+msgstr "Senha do Wi-Fi"
+
+msgid "找不到要中继的网络"
+msgstr "Rede para repetir não encontrada"
+
+msgid "请确认主路由器和中继路由器的Wi-Fi均已开启。"
+msgstr "Confirme que o Wi-Fi do roteador principal e do repetidor estão ativados."
+
+msgid "一键无线中继"
+msgstr "Repetidor sem fio com um clique"
+
+msgid "正在设置中，请稍候..."
+msgstr "Configurando, aguarde..."
+
+msgid "请不要关闭浏览器或断开路由器"
+msgstr "Não feche o navegador nem desconecte o roteador"
+
+msgid "恭喜，小米路由器一键中继设置成功！"
+msgstr "Parabéns, o repetidor com um clique do roteador Xiaomi foi configurado com sucesso!"
+
+msgid "1. 当前无线网络名称为"
+msgstr "1. O nome da rede sem fio atual é"
+
+msgid "2. 当前小米路由器的IP地址为"
+msgstr "2. O endereço IP atual do roteador Xiaomi é"
+
+msgid "中继目标切换"
+msgstr "Trocar alvo do repetidor"
+
+msgid "未能扫描到Wi-Fi,请确保射频开启"
+msgstr "Não foi possível detectar redes Wi-Fi. Confirme que o rádio está ativado"
+
+msgid "输入"
+msgstr "Digitar"
+
+msgid "选择已有网络"
+msgstr "Selecionar rede existente"
+
+msgid "尝试无线中继失败了"
+msgstr "Falha ao tentar configurar o repetidor sem fio"
+
+msgid "运行Docker"
+msgstr "Executar Docker"
+
+msgid "如何使用Docker？"
+msgstr "Como usar o Docker?"
+
+msgid "Docker安装成功后，需要通过安装第三方管理来对它进行使用和管理。"
+msgstr "Após instalar o Docker, é necessário instalar uma ferramenta de gerenciamento de terceiros para usá-lo e gerenciá-lo."
+
+msgid "1.单击安装第三方管理按钮，此时会进行第三方管理工具的安装；"
+msgstr "1. Clique no botão de instalar ferramenta de terceiros para instalar a ferramenta de gerenciamento;"
+
+msgid "2.管理工具安装成功后，单击管理Docker按钮，网页会跳转至第三方管理工具，此页面集成了容器、镜像的基本操作功能和信息展示、管理等功能。"
+msgstr "2. Após a instalação da ferramenta, clique no botão Gerenciar Docker para ser redirecionado à ferramenta de terceiros, que integra operações básicas de contêineres e imagens, exibição de informações e gerenciamento."
+
+msgid "安装第三方管理"
+msgstr "Instalar ferramenta de terceiros"
+
+msgid "管理Docker"
+msgstr "Gerenciar Docker"
+
+msgid "卸载Docker"
+msgstr "Desinstalar Docker"
+
+msgid "路由器外接存储器检测："
+msgstr "Detecção de armazenamento externo do roteador:"
+
+msgid "未检测到"
+msgstr "Não detectado"
+
+msgid "第三方管理工具："
+msgstr "Ferramenta de gerenciamento de terceiros:"
+
+msgid "可用"
+msgstr "Disponível"
+
+msgid "不可用，请先运行docker并安装第三方管理"
+msgstr "Indisponível. Execute o Docker e instale a ferramenta de terceiros primeiro"
+
+msgid "分区名称"
+msgstr "Nome da partição"
+
+msgid "已用"
+msgstr "Usado"
+
+msgid "总容量"
+msgstr "Capacidade total"
+
+msgid "外接存储器格式"
+msgstr "Formato do armazenamento externo"
+
+msgid "下一步"
+msgstr "Próximo"
+
+msgid "Docker安装"
+msgstr "Instalação do Docker"
+
+msgid "Docker卸载"
+msgstr "Desinstalação do Docker"
+
+msgid "卸载超时，请稍候重试"
+msgstr "Tempo esgotado ao desinstalar. Tente novamente mais tarde"
+
+msgid "安装超时，请稍候重试"
+msgstr "Tempo esgotado ao instalar. Tente novamente mais tarde"
+
+msgid "安装成功！"
+msgstr "Instalado com sucesso!"
+
+msgid "安装失败！"
+msgstr "Falha na instalação!"
+
+msgid "存储位置选择"
+msgstr "Escolha do local de armazenamento"
+
+msgid "未检测到可用的外接存储器，请确保分区格式为EXT4且可用容量大于32GB"
+msgstr "Nenhum armazenamento externo disponível detectado. Confirme que a partição está em formato EXT4 e tem mais de 32GB livres"
+
+msgid "是否确认卸载？"
+msgstr "Confirma a desinstalação?"
+
+msgid "已取消安装"
+msgstr "Instalação cancelada"
+
+msgid " 还没有策略加入 "
+msgstr " Ainda não há política adicionada "
+
+msgid "官方网站"
+msgstr "Site oficial"
+
+msgid "官方微博"
+msgstr "Weibo oficial"
+
+msgid "用户社区"
+msgstr "Comunidade de usuários"
+
+msgid "常见问题"
+msgstr "Perguntas frequentes"
+
+msgid "服务热线"
+msgstr "Linha de atendimento"
+
+msgid "游戏网口注意事项"
+msgstr "Observações sobre a porta para jogos"
+
+msgid "请注意，开启以下功能后游戏网口的优先转发功能将会失效："
+msgstr "Atenção: ativar os recursos abaixo desativará o encaminhamento prioritário da porta de jogos:"
+
+msgid "1. Qos设置；"
+msgstr "1. Configurações de QoS;"
+
+msgid "2. VPN服务与智能VPN分流。"
+msgstr "2. Serviço de VPN e desvio inteligente de VPN."
+
+msgid "游戏网口传输的数据会被优先转发，使得延迟更低，更适用于游戏和语音场景"
+msgstr "Os dados transmitidos pela porta de jogos têm prioridade de encaminhamento, reduzindo a latência — ideal para jogos e chamadas de voz"
+
+msgid "确认是否关闭游戏网口功能"
+msgstr "Confirma desativar a função de porta para jogos?"
+
+msgid "访客Wi-Fi"
+msgstr "Wi-Fi de convidados"
+
+msgid "加载中..."
+msgstr "Carregando..."
+
+msgid "消息框"
+msgstr "Caixa de mensagem"
+
+msgid "请输入一个{$0}位以内正整数。"
+msgstr "Digite um número inteiro positivo de até {$0} dígitos."
+
+msgid "数字输入格式为\"{$0}\"。"
+msgstr "O formato numérico é \"{$0}\"."
+
+msgid "输入值太大，最大允许{$0}。"
+msgstr "Valor muito alto. O máximo permitido é {$0}."
+
+msgid "输入值太小，最小允许{$0}。"
+msgstr "Valor muito baixo. O mínimo permitido é {$0}."
+
+msgid "请输入一个2位负整数。"
+msgstr "Digite um número inteiro negativo de 2 dígitos."
+
+msgid "您输入的范围不合理。"
+msgstr "O intervalo digitado não é válido."
+
+msgid "数字前面好像有多余的\"0\"。"
+msgstr "Parece haver um \"0\" a mais no início do número."
+
+msgid "请输入正确的端口号。"
+msgstr "Digite um número de porta válido."
+
+msgid "请输入正确的端口号（XXX、XXX-YYY）。"
+msgstr "Digite um número de porta válido (XXX ou XXX-YYY)."
+
+msgid "起始端口必须小于终止端口"
+msgstr "A porta inicial deve ser menor que a porta final"
+
+msgid "日期输入格式为\"YYYY-MM-DD\"。"
+msgstr "O formato de data é \"AAAA-MM-DD\"."
+
+msgid "日期太晚，最晚允许{$0}。"
+msgstr "Data muito tardia. A data máxima permitida é {$0}."
+
+msgid "日期太早，最早允许{$0}。"
+msgstr "Data muito antecipada. A data mínima permitida é {$0}."
+
+msgid "起始日期不能大于截止日期。"
+msgstr "A data inicial não pode ser posterior à data final."
+
+msgid "截止日期不能小于起始日期。"
+msgstr "A data final não pode ser anterior à data inicial."
+
+msgid "时间跨度不得超过{$0}天。"
+msgstr "O intervalo não pode ultrapassar {$0} dias."
+
+msgid "最多允许{$0}个字。"
+msgstr "No máximo {$0} caracteres."
+
+msgid "请至少输入{$0}个字。"
+msgstr "Digite pelo menos {$0} caracteres."
+
+msgid "最多允许{$0}个字节。"
+msgstr "No máximo {$0} bytes."
+
+msgid "请至少输入{$0}个字节。"
+msgstr "Digite pelo menos {$0} bytes."
+
+msgid "两次输入不一致。"
+msgstr "As duas entradas não coincidem."
+
+msgid "请检查您输入的时间格式。"
+msgstr "Verifique o formato de hora digitado."
+
+msgid "请检查您输入的Email格式。"
+msgstr "Verifique o formato do e-mail digitado."
+
+msgid "请检查您输入的手机号码。"
+msgstr "Verifique o número de celular digitado."
+
+msgid "请检查您输入的电话号码。"
+msgstr "Verifique o número de telefone digitado."
+
+msgid "请检查您输入的电话区号。"
+msgstr "Verifique o código de área digitado."
+
+msgid "请检查您输入的电话分机号码。"
+msgstr "Verifique o ramal digitado."
+
+msgid "无效的手机号"
+msgstr "Número de celular inválido"
+
+msgid "请输入0~10000的正整数。"
+msgstr "Digite um número inteiro positivo entre 0 e 10000."
+
+msgid "请输入有效的IP地址"
+msgstr "Digite um endereço IP válido"
+
+msgid "请检查您输入的邮政编码。"
+msgstr "Verifique o CEP digitado."
+
+msgid "请检查您输入的身份证号码，目前只支持15位或者18位。"
+msgstr "Verifique o número de identidade digitado; apenas 15 ou 18 dígitos são aceitos."
+
+msgid "请检查您输入的银行账号。"
+msgstr "Verifique o número de conta bancária digitado."
+
+msgid "请检查您输入的姓名。"
+msgstr "Verifique o nome digitado."
+
+msgid "请检查您输入的验证码。"
+msgstr "Verifique o código de verificação digitado."
+
+msgid "请检查您选择的图片文件路径，只支持jpg、jpeg、png、gif、tif、bmp格式。"
+msgstr "Verifique o caminho do arquivo de imagem selecionado; apenas os formatos jpg, jpeg, png, gif, tif e bmp são aceitos."
+
+msgid "请检查您的输入。"
+msgstr "Verifique o que você digitou."
+
+msgid "请填写{$0}。"
+msgstr "Preencha {$0}."
+
+msgid "请选择{$0}。"
+msgstr "Selecione {$0}."
+
+msgid "请上传{$0}。"
+msgstr "Envie {$0}."
+
+msgid "{$0}输入不完整."
+msgstr "{$0} está incompleto."
+
+msgid "输入格式不正确,请输入标准字符"
+msgstr "Formato inválido. Digite caracteres padrão"
+
+msgid "MAC地址格式有误，如ab:cd:ef:11:22:33"
+msgstr "Formato de endereço MAC inválido, exemplo: ab:cd:ef:11:22:33"
+
+msgid "黑白名单名称不支持特殊字符$ & | ；‘ ·"
+msgstr "O nome na lista negra/branca não aceita os caracteres especiais $ & | ； ' ·"
+
+msgid "密码输入有误"
+msgstr "Senha digitada incorreta"
+
+msgid "请输入数字、英文字母或英文符号"
+msgstr "Digite números, letras ou símbolos em inglês"
+
+msgid "该地址由4个 0~255 之间的数字组成，数字之间用点区隔"
+msgstr "O endereço é composto por 4 números entre 0 e 255, separados por pontos"
+
+msgid "IPv6地址由8组四个十六进制数组成，每组之间用:区隔"
+msgstr "O endereço IPv6 é composto por 8 grupos de 4 dígitos hexadecimais, separados por \":\""
+
+msgid "LAN IPv6前缀需要以::结尾"
+msgstr "O prefixo IPv6 da LAN precisa terminar com \"::\""
+
+msgid "必须是完整的URL,如 http://miwifi.com"
+msgstr "Deve ser uma URL completa, como http://miwifi.com"
+
+msgid "请输入正确的服务器地址"
+msgstr "Digite um endereço de servidor válido"
+
+msgid "密码应同时包含数字、英文字母和英文字符"
+msgstr "A senha deve conter números, letras e caracteres em inglês"
+
+msgid "密码应同时包含数字、英文字母和特殊字符(~!@#$等)"
+msgstr "A senha deve conter números, letras e caracteres especiais (~!@#$ etc.)"
+
+msgid "IPv6网络设置"
+msgstr "Configurações de rede IPv6"
+
+msgid "IPv6设置介绍"
+msgstr "Sobre as configurações de IPv6"
+
+msgid "小米路由器支持IPv6网络，该路由器提供如下设置方式："
+msgstr "O roteador Xiaomi suporta rede IPv6, com as seguintes opções de configuração:"
+
+msgid "1. Auto模式：智能配置此路由器IPv6网络为Native或NAT 6方式，推荐选择此配置方式；"
+msgstr "1. Modo automático: configura automaticamente a rede IPv6 deste roteador como Nativo ou NAT6 (recomendado);"
+
+msgid "2. DHCPv6：此模式会根据NAT 6方式采用情况动态配置IPv6上网方式；"
+msgstr "2. DHCPv6: configura dinamicamente a conexão IPv6 conforme o uso do modo NAT6;"
+
+msgid "3. PPPoEv6：此模式将默认复用IPv4拨号链路，也可以手动输入IPv6宽带账号密码手动配置；"
+msgstr "3. PPPoEv6: reutiliza por padrão a conexão discada IPv4, ou pode ser configurado manualmente com usuário e senha de banda larga IPv6;"
+
+msgid "4. 静态IP模式：通过手动填写IPv6相关信息配置静态IPv6上网方式。"
+msgstr "4. Modo IP estático: configura a conexão IPv6 estática preenchendo manualmente as informações de IPv6."
+
+msgid "启用此功能后，小米路由器将开启IPv6上网功能（使用前请咨询网络运营商是否支持IPv6）"
+msgstr "Ao ativar este recurso, o roteador Xiaomi habilitará a conexão IPv6 (antes de usar, consulte sua operadora se há suporte a IPv6)"
+
+msgid "上网方式"
+msgstr "Modo de conexão"
+
+msgid "自动配置"
+msgstr "Configuração automática"
+
+msgid "静态IPv6"
+msgstr "IPv6 estático"
+
+msgid "IPv6自动配置模式应用中"
+msgstr "Aplicando modo de configuração automática IPv6"
+
+msgid "应用"
+msgstr "Aplicar"
+
+msgid "前缀授权"
+msgstr "Delegação de prefixo"
+
+msgid "NAT6开关"
+msgstr "Ativar/desativar NAT6"
+
+msgid "地址前缀："
+msgstr "Prefixo de endereço:"
+
+msgid "前缀"
+msgstr "Prefixo"
+
+msgid "前缀长度"
+msgstr "Tamanho do prefixo"
+
+msgid "自动配置DNS"
+msgstr "Configurar DNS automaticamente"
+
+msgid "手动配置DNS"
+msgstr "Configurar DNS manualmente"
+
+msgid "必填"
+msgstr "Obrigatório"
+
+msgid "选填"
+msgstr "Opcional"
+
+msgid "局域网设备获取IP地址方式："
+msgstr "Forma de obtenção de IP dos dispositivos da rede local:"
+
+msgid "仅DHCPv6"
+msgstr "Somente DHCPv6"
+
+msgid "复用IPv4拨号链路"
+msgstr "Reutilizar conexão discada IPv4"
+
+msgid "IPv6宽带账号"
+msgstr "Usuário de banda larga IPv6"
+
+msgid "IPv6宽带密码"
+msgstr "Senha de banda larga IPv6"
+
+msgid "WAN IPv6地址"
+msgstr "Endereço IPv6 da WAN"
+
+msgid "WAN IPv6地址前缀长度默认为128位"
+msgstr "O tamanho padrão do prefixo do endereço IPv6 da WAN é 128 bits"
+
+msgid "WAN IPv6网关"
+msgstr "Gateway IPv6 da WAN"
+
+msgid "网关"
+msgstr "Gateway"
+
+msgid "LAN IPv6前缀"
+msgstr "Prefixo IPv6 da LAN"
+
+msgid "LAN IPv6前缀长度"
+msgstr "Tamanho do prefixo IPv6 da LAN"
+
+msgid "IPv4任播地址"
+msgstr "Endereço anycast IPv4"
+
+msgid "DHCP选项"
+msgstr "Opções de DHCP"
+
+msgid "服务器IPv4地址"
+msgstr "Endereço IPv4 do servidor"
+
+msgid "用户端IPv6地址"
+msgstr "Endereço IPv6 do cliente"
+
+msgid "IPv6前缀长度"
+msgstr "Tamanho do prefixo IPv6"
+
+msgid "IPv6防火墙"
+msgstr "Firewall IPv6"
+
+msgid "开启IPv6防火墙后，将禁止所有外网对局域网设备的主动访问，提高网络安全性"
+msgstr "Ao ativar o firewall IPv6, qualquer acesso externo não solicitado aos dispositivos da rede local será bloqueado, aumentando a segurança da rede"
+
+msgid "IPv6信息"
+msgstr "Informações IPv6"
+
+msgid "连接类型："
+msgstr "Tipo de conexão:"
+
+msgid "WAN IPv6地址："
+msgstr "Endereço IPv6 da WAN:"
+
+msgid "WAN IPv6网关："
+msgstr "Gateway IPv6 da WAN:"
+
+msgid "LAN IPv6地址："
+msgstr "Endereço IPv6 da LAN:"
+
+msgid "LAN IPv6前缀："
+msgstr "Prefixo IPv6 da LAN:"
+
+msgid "未检测到IPv6信息"
+msgstr "Nenhuma informação de IPv6 detectada"
+
+msgid "关闭IPv6设置成功"
+msgstr "IPv6 desativado com sucesso"
+
+msgid "关闭IPv6设置失败"
+msgstr "Falha ao desativar o IPv6"
+
+msgid "IPv6网络方式设置"
+msgstr "Configuração do modo de rede IPv6"
+
+msgid "IPv6网络方式设置中，请稍等..."
+msgstr "Configurando o modo de rede IPv6, aguarde..."
+
+msgid "设置失败"
+msgstr "Falha na configuração"
+
+msgid "什么是虚拟服务器功能?"
+msgstr "O que é a função de servidor virtual?"
+
+msgid "虚拟服务器功能可以在本地网络中建立一个规则，该规则可以将来自外网端口的请求转发给内网的设备，以此让外网可以访问到内网的设备"
+msgstr "A função de servidor virtual cria uma regra na rede local que encaminha solicitações recebidas em uma porta externa para um dispositivo da rede interna, permitindo que a internet acesse esse dispositivo"
+
+msgid "端口转发规则列表："
+msgstr "Lista de regras de encaminhamento de porta:"
+
+msgid "服务类型"
+msgstr "Tipo de serviço"
+
+msgid "协议"
+msgstr "Protocolo"
+
+msgid "外部端口"
+msgstr "Porta externa"
+
+msgid "内部IP地址"
+msgstr "Endereço IP interno"
+
+msgid "内部端口"
+msgstr "Porta interna"
+
+msgid "端口触发"
+msgstr "Acionamento de porta"
+
+msgid "什么是端口触发功能？"
+msgstr "O que é a função de acionamento de porta?"
+
+msgid "端口触发功能可以在本地网络中建立一个规则，当一个固定内网端口尝试与外网建立连接时，该规则生效，可以将来自外网端口的请求转发给内网的设备，以此让外网可以访问到内网的设备"
+msgstr "A função de acionamento de porta cria uma regra que entra em vigor quando uma porta interna fixa tenta se conectar à internet, encaminhando solicitações de uma porta externa para o dispositivo da rede interna, permitindo acesso externo a esse dispositivo"
+
+msgid "端口触发规则列表："
+msgstr "Lista de regras de acionamento de porta:"
+
+msgid "触发端口"
+msgstr "Porta de acionamento"
+
+msgid "触发协议"
+msgstr "Protocolo de acionamento"
+
+msgid "外部协议"
+msgstr "Protocolo externo"
+
+msgid "内部IP地址："
+msgstr "Endereço IP interno:"
+
+msgid "IP地址最后一位"
+msgstr "Último octeto do endereço IP"
+
+msgid "未生效"
+msgstr "Não aplicado"
+
+msgid "确定要删除这条规则吗？"
+msgstr "Tem certeza de que deseja excluir esta regra?"
+
+msgid "新建端口转发规则"
+msgstr "Nova regra de encaminhamento de porta"
+
+msgid "创建端口触发规则"
+msgstr "Criar regra de acionamento de porta"
+
+msgid "添加规则"
+msgstr "Adicionar regra"
+
+msgid "DHCP静态IP分配"
+msgstr "Atribuição de IP estático via DHCP"
+
+msgid "工作模式切换"
+msgstr "Alternar modo de operação"
+
+msgid "此功能与双WAN功能冲突，若想使用，请您先关闭双WAN功能"
+msgstr "Este recurso é incompatível com o WAN duplo. Para usá-lo, desative primeiro o WAN duplo"
+
+msgid "在路由器工作模式和中继工作模式之间进行切换"
+msgstr "Alterna entre o modo roteador e o modo repetidor"
+
+msgid "启用与智能网关的无线配置同步"
+msgstr "Ativar sincronização de configuração sem fio com o gateway inteligente"
+
+msgid "启用此功能后，小米路由器将自动从运营商家庭网关同步Wi-Fi设置"
+msgstr "Ao ativar este recurso, o roteador Xiaomi sincronizará automaticamente as configurações de Wi-Fi com o gateway doméstico da operadora"
+
+msgid "请手工选择需要的工作模式"
+msgstr "Selecione manualmente o modo de operação desejado"
+
+msgid "普通路由器工作模式（创建一个无线网络）"
+msgstr "Modo roteador padrão (cria uma rede sem fio)"
+
+msgid "无线中继工作模式（扩展现有的无线网络）"
+msgstr "Modo repetidor sem fio (estende uma rede sem fio existente)"
+
+msgid "有线中继工作模式（扩展现有的网络）"
+msgstr "Modo repetidor com fio (estende uma rede existente)"
+
+msgid "当前工作模式只能切换到普通路由器模式"
+msgstr "O modo atual só pode ser alterado para o modo roteador padrão"
+
+msgid "当前工作模式切换为普通路由器会恢复为之前路由器的所有设置"
+msgstr "Ao mudar para o modo roteador padrão, todas as configurações anteriores do roteador serão restauradas"
+
+msgid "是否确定切换路由器的工作模式？"
+msgstr "Tem certeza de que deseja mudar o modo de operação do roteador?"
+
+msgid "恭喜，小米路由器切换为普通路由器工作模式成功！"
+msgstr "Parabéns, o roteador Xiaomi foi alterado para o modo roteador padrão com sucesso!"
+
+msgid "3. 用miwifi.com也可以访问路由器管理页面"
+msgstr "3. Você também pode acessar a página de gerenciamento do roteador pelo endereço miwifi.com"
+
+msgid "有线中继工作模式说明"
+msgstr "Descrição do modo repetidor com fio"
+
+msgid "1.请确保小米路由器的WAN口与旧路由器通过网线连接"
+msgstr "1. Certifique-se de que a porta WAN do roteador Xiaomi esteja conectada ao roteador antigo por cabo de rede"
+
+msgid "2.旧路由器与小米路由处于同一局域网中，可以互访"
+msgstr "2. O roteador antigo e o roteador Xiaomi devem estar na mesma rede local e conseguir se comunicar"
+
+msgid "3.中继模式下部分功能和插件将被屏蔽"
+msgstr "3. Alguns recursos e plugins ficarão indisponíveis no modo repetidor"
+
+msgid "恭喜，小米路由器一键有线中继模式设置成功！"
+msgstr "Parabéns, o modo repetidor com fio com um clique foi configurado com sucesso!"
+
+msgid "新建的有线中继无线网络名称为 "
+msgstr "O nome da nova rede sem fio em modo repetidor com fio é "
+
+msgid "小米路由器的管理后台IP为"
+msgstr "O IP de gerenciamento do roteador Xiaomi é"
+
+msgid "提示：中继模式下部分功能和插件将被屏蔽"
+msgstr "Aviso: alguns recursos e plugins ficarão indisponíveis no modo repetidor"
+
+msgid "系统检测你的路由器未接入网线，请接好网线并继续"
+msgstr "O sistema detectou que o roteador não está conectado por cabo de rede. Conecte o cabo e continue"
+
+msgid "我已接好网线，继续"
+msgstr "Já conectei o cabo de rede, continuar"
+
+msgid "放弃"
+msgstr "Cancelar"
+
+msgid "切换为无线中继模式后，您的访客wifi将被关闭"
+msgstr "Ao mudar para o modo repetidor sem fio, o Wi-Fi de convidados será desativado"
+
+msgid "1.如果您已开启访客wifi，切换为无线中继模式后，访客wifi将会关闭"
+msgstr "1. Se o Wi-Fi de convidados estiver ativado, ele será desativado ao mudar para o modo repetidor sem fio"
+
+msgid "2.切换为无线中继模式后，Mesh功能将不可用"
+msgstr "2. O recurso Mesh ficará indisponível ao mudar para o modo repetidor sem fio"
+
+msgid "切换为有线中继模式后，您的访客wifi将被关闭"
+msgstr "Ao mudar para o modo repetidor com fio, o Wi-Fi de convidados será desativado"
+
+msgid "如果您已开启访客wifi，切换为有线中继模式后，访客wifi将会关闭"
+msgstr "Se o Wi-Fi de convidados estiver ativado, ele será desativado ao mudar para o modo repetidor com fio"
+
+msgid "尝试有线中继失败了"
+msgstr "Falha ao tentar configurar o repetidor com fio"
+
+msgid "尝试工作模式切换失败了"
+msgstr "Falha ao tentar alterar o modo de operação"
+
+msgid "修改上网设置"
+msgstr "Alterar configurações de internet"
+
+msgid "修改管理密码"
+msgstr "Alterar senha de administração"
+
+msgid "原密码"
+msgstr "Senha atual"
+
+msgid "新密码"
+msgstr "Nova senha"
+
+msgid "确认密码"
+msgstr "Confirmar senha"
+
+msgid "新密码与原密码相同"
+msgstr "A nova senha é igual à senha atual"
+
+msgid "你什么都没改变，提交什么啊"
+msgstr "Você não alterou nada, o que deseja enviar?"
+
+msgid "如何正确设置SFP+网口速率"
+msgstr "Como configurar corretamente a velocidade da porta SFP+"
+
+msgid "SFP+网口设置"
+msgstr "Configurações da porta SFP+"
+
+msgid "如何正确设置SFP+网口速率？"
+msgstr "Como configurar corretamente a velocidade da porta SFP+?"
+
+msgid "此路由器提供以下SFP+网口速率模式："
+msgstr "Este roteador oferece os seguintes modos de velocidade para a porta SFP+:"
+
+msgid "1. 自动模式（推荐）"
+msgstr "1. Modo automático (recomendado)"
+
+msgid "自动探测插入SFP+光/电模块的速率，兼容性最好。"
+msgstr "Detecta automaticamente a velocidade do módulo óptico/elétrico SFP+ inserido, com a melhor compatibilidade."
+
+msgid "2. 固定速率模式"
+msgstr "2. Modo de velocidade fixa"
+
+msgid "固定SFP+网口为10G、2.5G或1G速率，如插入的SFP+光/电模块与设置的速率没有完全一致，SFP+网口将无法正常工作。"
+msgstr "Fixa a porta SFP+ em 10G, 2,5G ou 1G. Se o módulo óptico/elétrico inserido não corresponder exatamente à velocidade definida, a porta SFP+ não funcionará corretamente."
+
+msgid "* 推荐使用如下型号的SFP+模块："
+msgstr "* Recomendamos usar os seguintes modelos de módulo SFP+:"
+
+msgid "10G光模块："
+msgstr "Módulo óptico 10G:"
+
+msgid "博扬"
+msgstr "Boyang"
+
+msgid "10G电模块："
+msgstr "Módulo elétrico 10G:"
+
+msgid "中科光电"
+msgstr "Zhongke Guangdian"
+
+msgid "1G电模块："
+msgstr "Módulo elétrico 1G:"
+
+msgid "慧谷"
+msgstr "Huigu"
+
+msgid "自动探测"
+msgstr "Detecção automática"
+
+msgid "1G模式"
+msgstr "Modo 1G"
+
+msgid "2.5G模式"
+msgstr "Modo 2,5G"
+
+msgid "10G模式"
+msgstr "Modo 10G"
+
+msgid "正在测速..."
+msgstr "Testando velocidade..."
+
+msgid "还没有进行测速"
+msgstr "Nenhum teste de velocidade realizado ainda"
+
+msgid "立即测速"
+msgstr "Testar velocidade agora"
+
+msgid "发生未知错误，测速失败"
+msgstr "Erro desconhecido, falha no teste de velocidade"
+
+msgid "重新测速"
+msgstr "Testar novamente"
+
+msgid "外网带宽"
+msgstr "Banda larga da internet"
+
+msgid "测速不准？"
+msgstr "Teste de velocidade impreciso?"
+
+msgid "手工设置"
+msgstr "Configuração manual"
+
+msgid "上传带宽"
+msgstr "Banda de upload"
+
+msgid "下载带宽"
+msgstr "Banda de download"
+
+msgid "最高上传速度"
+msgstr "Velocidade máxima de upload"
+
+msgid "最高下载速度"
+msgstr "Velocidade máxima de download"
+
+msgid "限速设置"
+msgstr "Configuração de limite de velocidade"
+
+msgid "上传"
+msgstr "Upload"
+
+msgid "下载"
+msgstr "Download"
+
+msgid "上次测速"
+msgstr "Último teste de velocidade"
+
+msgid "外网速度"
+msgstr "Velocidade da internet"
+
+msgid "开始测速"
+msgstr "Iniciar teste de velocidade"
+
+msgid "设置带宽"
+msgstr "Configurar banda"
+
+msgid "带宽"
+msgstr "Banda"
+
+msgid "网络速度"
+msgstr "Velocidade da rede"
+
+msgid "正在测速，请等待。"
+msgstr "Testando a velocidade, aguarde."
+
+msgid "外网带宽检测"
+msgstr "Detecção da banda da internet"
+
+msgid "处理中..."
+msgstr "Processando..."
+
+msgid "未检测到存储设备，请将USB存储设备连接到你的小米路由器"
+msgstr "Nenhum dispositivo de armazenamento detectado. Conecte um dispositivo USB ao seu roteador Xiaomi"
+
+msgid "路由器USB3.0使用时会对2.4G WiFi有一定影响，如有需要可关闭USB3.0，系统将为您切换至USB2.0模式。（USB2.0对2.4G WiFi没有影响）"
+msgstr "O uso da porta USB 3.0 pode afetar o Wi-Fi 2.4G. Se necessário, desative o USB 3.0 para que o sistema mude para o modo USB 2.0 (que não afeta o Wi-Fi 2.4G)."
+
+msgid "如何使用Samba功能？"
+msgstr "Como usar o recurso Samba?"
+
+msgid "Samba功能"
+msgstr "Recurso Samba"
+
+msgid "第一步：支持Samba协议的PC或电视连入此路由提供的网络；"
+msgstr "Passo 1: conecte um PC ou TV com suporte ao protocolo Samba à rede deste roteador;"
+
+msgid "第二步：根据接入终端的情况进行文件访问"
+msgstr "Passo 2: acesse os arquivos conforme o tipo de dispositivo conectado"
+
+msgid "PC：打开文件资源管理器，输入\\\\"
+msgstr "PC: abra o Explorador de Arquivos e digite \\\\"
+
+msgid "或\\\\"
+msgstr "ou \\\\"
+
+msgid "，回车后即可访问此路由器外接存储器上的文件"
+msgstr "e pressione Enter para acessar os arquivos do armazenamento externo deste roteador"
+
+msgid "电视：找到此电视上的Samba入口，根据电视操作提示进行访问此路由器外接存储器上的共享文件"
+msgstr "TV: localize a opção Samba na TV e siga as instruções na tela para acessar os arquivos compartilhados do armazenamento externo deste roteador"
+
+msgid "*注：部分设备在Samba访问时需要额外的网络凭据，请尝试在用户名输入栏处输入guest，密码输入栏留空尝试连接。如问题仍无法解决，请联系客服处理。"
+msgstr "*Nota: alguns dispositivos exigem credenciais de rede adicionais para acessar via Samba. Tente usar \"guest\" como usuário e deixe a senha em branco. Se o problema persistir, entre em contato com o suporte."
+
+msgid "开启Samba功能后，可以让所有接入此路由器支持Samba协议的终端设备在局域网中访问路由器或其外接U盘/移动硬盘上的共享文件。"
+msgstr "Ao ativar o Samba, qualquer dispositivo compatível conectado a este roteador poderá acessar, na rede local, os arquivos compartilhados do roteador ou do pendrive/HD externo conectado a ele."
+
+msgid "虚拟内存"
+msgstr "Memória virtual"
+
+msgid "该路由器可通过创建虚拟内存来调用外部存储资源充当内存。"
+msgstr "Este roteador pode criar memória virtual usando um dispositivo de armazenamento externo como memória."
+
+msgid "使用方法：将剩余空间大于2GB的U盘或者移动硬盘（推荐NTFS/FAT32/exFAT/EXT4等主流格式）插入此路由USB接口，路由器识别到此存储设备后，选择预扩展内存大小来创建虚拟内存。"
+msgstr "Como usar: conecte um pendrive ou HD externo com mais de 2GB livres (recomendamos os formatos NTFS, FAT32, exFAT ou EXT4) na porta USB do roteador. Após o roteador detectar o dispositivo, escolha o tamanho da memória a ser criada."
+
+msgid "*注：在创建虚拟内存过程中若Docker服务正在运行，Docker服务将会被重启。在虚拟内存使用过程中，请勿直接拔出磁盘，如需拔出磁盘，请使用安全移除磁盘功能。"
+msgstr "*Nota: se o serviço Docker estiver em execução durante a criação da memória virtual, ele será reiniciado. Não remova o disco diretamente enquanto a memória virtual estiver em uso; utilize a função de remoção segura."
+
+msgid "当前路由器内存状态"
+msgstr "Status atual da memória do roteador"
+
+msgid "路由器内存容量"
+msgstr "Capacidade de memória do roteador"
+
+msgid "当前虚拟内存状态"
+msgstr "Status atual da memória virtual"
+
+msgid "虚拟内存容量"
+msgstr "Capacidade da memória virtual"
+
+msgid "删除虚拟内存"
+msgstr "Excluir memória virtual"
+
+msgid "安全移除磁盘"
+msgstr "Remover disco com segurança"
+
+msgid "虚拟内存大小"
+msgstr "Tamanho da memória virtual"
+
+msgid "创建虚拟内存"
+msgstr "Criar memória virtual"
+
+msgid "执行此操作将删除与路由器直连的存储器中扩展的虚拟内存，如果此时Docker服务正在运行，Docker服务将会被重启"
+msgstr "Esta ação excluirá a memória virtual criada no armazenamento conectado diretamente ao roteador. Se o Docker estiver em execução, ele será reiniciado"
+
+msgid "设置成功！请等待一段时间完成虚拟内存创建"
+msgstr "Configuração salva! Aguarde a criação da memória virtual"
+
+msgid "1.创建期间请勿断电或拔插存储设备;"
+msgstr "1. Não desligue a energia nem remova o dispositivo de armazenamento durante a criação;"
+
+msgid "2.使用过程中，如需拔出磁盘请使用安全移除磁盘功能，强行拔出可能会导致路由器工作异常甚至重启;"
+msgstr "2. Durante o uso, utilize a função de remoção segura antes de retirar o disco; removê-lo à força pode causar falhas ou reinicialização do roteador;"
+
+msgid "移除成功"
+msgstr "Removido com sucesso"
+
+msgid "移除失败"
+msgstr "Falha ao remover"
+
+msgid "是否确认移除？"
+msgstr "Confirma a remoção?"
+
+msgid "移除"
+msgstr "Remover"
+
+msgid "将会一并移除此U盘的所有分区，请确认"
+msgstr "Todas as partições deste pendrive serão removidas. Confirma?"
+
+msgid "设置成功，请等待"
+msgstr "Configuração salva, aguarde"
+
+msgid "s完成USB模式切换"
+msgstr "s para concluir a troca de modo USB"
+
+msgid "虚拟内存创建失败，未检测到可用的外接存储器"
+msgstr "Falha ao criar memória virtual: nenhum armazenamento externo disponível detectado"
+
+msgid "虚拟内存创建失败，未检测到满足大小的外接存储器"
+msgstr "Falha ao criar memória virtual: nenhum armazenamento externo com espaço suficiente detectado"
+
+msgid "虚拟内存创建失败，请确保与路由器直连的存储器剩余空间大于将要创建的虚拟内存值"
+msgstr "Falha ao criar memória virtual: certifique-se de que o armazenamento conectado tenha espaço livre maior que o tamanho da memória virtual a ser criada"
+
+msgid "虚拟内存删除成功！"
+msgstr "Memória virtual excluída com sucesso!"
+
+msgid "虚拟内存删除失败"
+msgstr "Falha ao excluir a memória virtual"
+
+msgid "虚拟内存创建中"
+msgstr "Criando memória virtual"
+
+msgid "虚拟内存创建失败，请重新设置。"
+msgstr "Falha ao criar memória virtual. Configure novamente."
+
+msgid "如何设置合适的风扇模式"
+msgstr "Como configurar o modo de ventoinha adequado"
+
+msgid "风扇调节"
+msgstr "Ajuste da ventoinha"
+
+msgid "可在此设置路由器的风扇转速模式"
+msgstr "Configure aqui o modo de velocidade da ventoinha do roteador"
+
+msgid "均衡模式"
+msgstr "Modo equilibrado"
+
+msgid "智能平衡散热与噪音(推荐)"
+msgstr "Equilibra inteligentemente dissipação de calor e ruído (recomendado)"
+
+msgid "散热优先"
+msgstr "Prioridade de resfriamento"
+
+msgid "散热优先，风扇转速较快，噪音较大（建议高负载时使用）"
+msgstr "Prioriza o resfriamento, com velocidade maior e mais ruído (recomendado para cargas altas)"
+
+msgid "降噪优先"
+msgstr "Prioridade de silêncio"
+
+msgid "降噪优先，风扇转速较慢，噪音较小（建议休息时使用）"
+msgstr "Prioriza o silêncio, com velocidade menor e menos ruído (recomendado para uso noturno/repouso)"
+
+msgid "风扇模式设置"
+msgstr "Configuração do modo da ventoinha"
+
+msgid "设置中，请稍等..."
+msgstr "Configurando, aguarde..."
+
+msgid "设置失败，请稍后再试"
+msgstr "Falha na configuração. Tente novamente mais tarde"
+
+msgid "未检测到宽带网线接入"
+msgstr "Nenhum cabo de banda larga detectado"
+
+msgid "速率"
+msgstr "Velocidade"
+
+msgid "10000M/5000M/2500M/1000M/100M自动协商（推荐）"
+msgstr "Negociação automática 10000M/5000M/2500M/1000M/100M (recomendado)"
+
+msgid "2500M/1000M/100M自动协商（推荐）"
+msgstr "Negociação automática 2500M/1000M/100M (recomendado)"
+
+msgid "1000M/100M自动协商（推荐）"
+msgstr "Negociação automática 1000M/100M (recomendado)"
+
+msgid "WAN口参数异常"
+msgstr "Parâmetro da porta WAN inválido"
+
+msgid "当前wan口为SFP口，速率取决于您插入的模块，无法设置。"
+msgstr "A porta WAN atual é uma porta SFP; a velocidade depende do módulo inserido e não pode ser configurada."
+
+msgid "互联网"
+msgstr "Internet"
+
+msgid "外网状态"
+msgstr "Status da internet"
+
+msgid "双WAN模式下，不支持在此处设置外网带宽"
+msgstr "No modo WAN duplo, não é possível configurar a banda da internet aqui"
+
+msgid "连接类型"
+msgstr "Tipo de conexão"
+
+msgid "WAN IPv4地址："
+msgstr "Endereço IPv4 da WAN:"
+
+msgid "网关地址"
+msgstr "Endereço do gateway"
+
+msgid "IPv4网关地址："
+msgstr "Endereço do gateway IPv4:"
+
+msgid "IPv6网关地址："
+msgstr "Endereço do gateway IPv6:"
+
+msgid "暂无设备接入"
+msgstr "Nenhum dispositivo conectado no momento"
+
+msgid "当前未有5G连网设备"
+msgstr "Nenhum dispositivo conectado em 5G no momento"
+
+msgid "5G Wi-Fi是运行在5GHz以上的高频段的独立Wi-Fi比较2.4G Wi-Fi速度更快更稳定，适合电视、盒子包括距离路由器较近的设备"
+msgstr "O Wi-Fi 5G opera em uma faixa de alta frequência acima de 5GHz, sendo mais rápido e estável que o 2.4G. Ideal para TVs, set-top boxes e dispositivos próximos ao roteador"
+
+msgid "去小米网购买5G智能设备"
+msgstr "Comprar dispositivos inteligentes 5G na Mi Store"
+
+msgid "当前未开启访客模式"
+msgstr "O modo convidado não está ativado"
+
+msgid "开启后会自动生成一个独立的WiFi，这样在亲朋到好友到来时，独立的WiFi账号和家庭网络彼此隔离，也不用担心家庭网络中的任何隐私会泄露出去"
+msgstr "Ao ativar, uma rede Wi-Fi independente é criada automaticamente. Assim, quando amigos e familiares visitarem, eles usarão uma rede separada da rede doméstica, sem risco de exposição de dados privados"
+
+msgid "开启访客Wi-Fi"
+msgstr "Ativar Wi-Fi de convidados"
+
+msgid "当前没有访客设备连入"
+msgstr "Nenhum dispositivo de convidado conectado no momento"
+
+msgid "任务名称"
+msgstr "Nome da tarefa"
+
+msgid "内存"
+msgstr "Memória"
+
+msgid "结束"
+msgstr "Encerrar"
+
+msgid "没有运行中的任务"
+msgstr "Nenhuma tarefa em execução"
+
+msgid "点击进行网络检测"
+msgstr "Clique para testar a rede"
+
+msgid "2.4GHz 连网设备"
+msgstr "Dispositivos conectados em 2.4GHz"
+
+msgid "5GHz 连网设备"
+msgstr "Dispositivos conectados em 5GHz"
+
+msgid "5GHz-Game 连网设备"
+msgstr "Dispositivos conectados em 5GHz-Game"
+
+msgid "Wi-Fi 连网设备"
+msgstr "Dispositivos conectados via Wi-Fi"
+
+msgid "你确认要关闭自己？"
+msgstr "Tem certeza de que deseja desconectar este dispositivo (o seu)?"
+
+msgid "小米Wi-Fi 7 路由器"
+msgstr "Roteador Xiaomi Wi-Fi 7"
+
+msgid "正在拨号..."
+msgstr "Discando..."
+
+msgid "拨号失败"
+msgstr "Falha na discagem"
+
+msgid "，正在尝试特殊拨号模式..."
+msgstr ", tentando modo de discagem especial..."
+
+msgid "已断开"
+msgstr "Desconectado"
+
+msgid "立即连接"
+msgstr "Conectar agora"
+
+msgid "静态IP"
+msgstr "IP estático"
+
+msgid "任务管理器"
+msgstr "Gerenciador de tarefas"
+
+msgid "结束 {$pname} 后，相关功能将无法使用。如要再次使用，你需要在当前界面开启该任务。 你确认要结束 {$pname} 吗？"
+msgstr "Ao encerrar {$pname}, o recurso correspondente ficará indisponível. Para usá-lo novamente, será necessário reiniciar a tarefa nesta tela. Confirma encerrar {$pname}?"
+
+msgid "如果因为下载导致路由器卡慢，建议你点击 “暂停所有下载” 来解决。若使用结束任务，路由下载功能将被停用，下次使用时你需要在当前界面再次开启"
+msgstr "Se downloads estiverem deixando o roteador lento, recomendamos clicar em \"Pausar todos os downloads\". Se você encerrar a tarefa, o recurso de download ficará desativado e precisará ser reativado nesta tela"
+
+msgid "暂停所有下载"
+msgstr "Pausar todos os downloads"
+
+msgid "结束任务"
+msgstr "Encerrar tarefa"
+
+msgid "只差一步,通过小米WiFi APP绑定路由器"
+msgstr "Falta só um passo: vincule o roteador pelo app Xiaomi Wi-Fi"
+
+msgid "继续"
+msgstr "Continuar"
+
+msgid "推荐连接到新的无线服务后继续"
+msgstr "Recomendamos conectar-se à nova rede sem fio antes de continuar"
+
+msgid "检测到与上级路由器存在IP冲突"
+msgstr "Detectado conflito de IP com o roteador superior"
+
+msgid "推荐您使用有线中继工作模式"
+msgstr "Recomendamos usar o modo repetidor com fio"
+
+msgid "该模式可以确保您的小米路由器与上"
+msgstr "Este modo garante que o roteador Xiaomi e o"
+
+msgid "级路由器处于同一局域网内可以互访"
+msgstr "roteador superior fiquem na mesma rede local e possam se comunicar"
+
+msgid "有线中继工作模式"
+msgstr "Modo repetidor com fio"
+
+msgid "普通路由器模式"
+msgstr "Modo roteador padrão"
+
+msgid "局域网IP将变更为"
+msgstr "O IP da rede local será alterado para"
+
+msgid "你似乎没有连接网线"
+msgstr "Parece que o cabo de rede não está conectado"
+
+msgid "你可以选择所需的路由器工作模式继续设置"
+msgstr "Você pode escolher o modo de operação desejado para continuar a configuração"
+
+msgid "路由器工作模式(创建一个无线网络)"
+msgstr "Modo roteador (cria uma rede sem fio)"
+
+msgid "中继工作模式(扩展现有的无线网络)"
+msgstr "Modo repetidor (estende uma rede sem fio existente)"
+
+msgid "旧路由器宽带设置已经导入"
+msgstr "As configurações de banda larga do roteador antigo foram importadas"
+
+msgid "请输入网络运营商提供的用户名与密码"
+msgstr "Digite o usuário e a senha fornecidos pela operadora"
+
+msgid "用户名"
+msgstr "Usuário"
+
+msgid "从旧路由器获取"
+msgstr "Obter do roteador antigo"
+
+msgid "无需拨号(DHCP方式)"
+msgstr "Sem discagem (modo DHCP)"
+
+msgid "忘记密码"
+msgstr "Esqueci a senha"
+
+msgid "可通过以下方式以找回宽带密码"
+msgstr "Você pode recuperar a senha da banda larga das seguintes formas"
+
+msgid "联系宽带服务商找回密码"
+msgstr "Entre em contato com a operadora para recuperar a senha"
+
+msgid "中国电信宽带客服"
+msgstr "Atendimento China Telecom"
+
+msgid "中国联通电信客服"
+msgstr "Atendimento China Unicom"
+
+msgid "中国移动宽带客服"
+msgstr "Atendimento China Mobile"
+
+msgid "歌华有线客服"
+msgstr "Atendimento Gehua Cable"
+
+msgid "艾普宽带客服"
+msgstr "Atendimento AP Broadband"
+
+msgid "长城宽带客服"
+msgstr "Atendimento Great Wall Broadband"
+
+msgid "有线通客服"
+msgstr "Atendimento Youxiantong"
+
+msgid "宽带通客服"
+msgstr "Atendimento Kuandaitong"
+
+msgid "铁通宽带客服"
+msgstr "Atendimento China Tietong"
+
+msgid "方正宽带"
+msgstr "Founder Broadband"
+
+msgid "正在拨号，请稍候"
+msgstr "Discando, aguarde"
+
+msgid "拨号失败（错误码"
+msgstr "Falha na discagem (código de erro"
+
+msgid "），请检查用户名密码输入是否有误，或联系运营商确认是否欠费"
+msgstr "). Verifique se o usuário e a senha estão corretos, ou entre em contato com a operadora para confirmar se há débitos pendentes"
+
+msgid "重新输入"
+msgstr "Digitar novamente"
+
+msgid "联系运营商"
+msgstr "Contatar operadora"
+
+msgid "跳过此步骤"
+msgstr "Pular esta etapa"
+
+msgid "联系运营商找回用户名与密码"
+msgstr "Contate a operadora para recuperar usuário e senha"
+
+msgid "中国电信"
+msgstr "China Telecom"
+
+msgid "长城宽带"
+msgstr "Great Wall Broadband"
+
+msgid "中国联通"
+msgstr "China Unicom"
+
+msgid "艾普宽带"
+msgstr "AP Broadband"
+
+msgid "中国移动"
+msgstr "China Mobile"
+
+msgid "鹏博士"
+msgstr "Pengbo Shi (Broadband)"
+
+msgid "中国铁通"
+msgstr "China Tietong"
+
+msgid "宽带通"
+msgstr "Kuandaitong"
+
+msgid "错误码："
+msgstr "Código de erro:"
+
+msgid "更多运营商联系方式"
+msgstr "Mais contatos de operadoras"
+
+msgid "从旧路由器导入宽带设置"
+msgstr "Importar configurações de banda larga do roteador antigo"
+
+msgid "请选择运营商"
+msgstr "Selecione a operadora"
+
+msgid "省会"
+msgstr "Capital da província"
+
+msgid "城市"
+msgstr "Cidade"
+
+msgid "运营商"
+msgstr "Operadora"
+
+msgid "运营商联系方式"
+msgstr "Contato da operadora"
+
+msgid "错误码：691"
+msgstr "Código de erro: 691"
+
+msgid "请设置Wi-Fi名称与密码"
+msgstr "Defina o nome e a senha do Wi-Fi"
+
+msgid "开启穿墙模式"
+msgstr "Ativar modo de alto alcance"
+
+msgid "需要拨号(PPPoE)"
+msgstr "Requer discagem (PPPoE)"
+
+msgid "第一步：请将旧路由器接上电源并开启"
+msgstr "Passo 1: ligue o roteador antigo"
+
+msgid "旧路由器电源"
+msgstr "Energia do roteador antigo"
+
+msgid "第二步：请将网线接到旧路由器WAN口"
+msgstr "Passo 2: conecte o cabo de rede à porta WAN do roteador antigo"
+
+msgid "旧路由器WAN口"
+msgstr "Porta WAN do roteador antigo"
+
+msgid "第三步：请将网线的另一头接到小米路由器任一网口"
+msgstr "Passo 3: conecte a outra ponta do cabo a qualquer porta do roteador Xiaomi"
+
+msgid "立即导入"
+msgstr "Importar agora"
+
+msgid "请稍候...正在从旧路由器导入配置"
+msgstr "Aguarde... importando configurações do roteador antigo"
+
+msgid "从旧路由器导入宽带设置失败"
+msgstr "Falha ao importar configurações de banda larga do roteador antigo"
+
+msgid "从旧路由器导入宽带设置成功"
+msgstr "Configurações de banda larga importadas com sucesso do roteador antigo"
+
+msgid "提示：请将小米路由器与旧路由器之间的网线断开 并确定网线已经接上蓝色WAN口"
+msgstr "Aviso: desconecte o cabo entre o roteador Xiaomi e o roteador antigo, e confirme que o cabo está conectado à porta WAN azul"
+
+msgid "小米路由器WAN口"
+msgstr "Porta WAN do roteador Xiaomi"
+
+msgid "请设置管理密码"
+msgstr "Defina a senha de administração"
+
+msgid "家"
+msgstr "Casa"
+
+msgid "公司"
+msgstr "Empresa"
+
+msgid "自定义"
+msgstr "Personalizado"
+
+msgid "管理密码"
+msgstr "Senha de administração"
+
+msgid "与Wi-Fi 密码相同"
+msgstr "Igual à senha do Wi-Fi"
+
+msgid "配置完成"
+msgstr "Configuração concluída"
+
+msgid "正在创建双频WiFi"
+msgstr "Criando Wi-Fi de banda dupla"
+
+msgid "正在创建WiFi"
+msgstr "Criando Wi-Fi"
+
+msgid "信号穿透力强，覆盖范围广"
+msgstr "Sinal com maior penetração e cobertura mais ampla"
+
+msgid "速度快，适合距离路由器较近的设备"
+msgstr "Mais rápido, ideal para dispositivos próximos ao roteador"
+
+msgid "路由器配置完成后，即可连接网络"
+msgstr "Após concluir a configuração, você já pode se conectar à rede"
+
+msgid "请将电脑连接WiFi后再进行下一步"
+msgstr "Conecte o computador ao Wi-Fi antes de continuar"
+
+msgid "路由器配置完成，我们为你准备"
+msgstr "Configuração do roteador concluída, preparamos para você"
+
+msgid "提示：以上设置可以在APP的“路由设置”中调整"
+msgstr "Dica: essas configurações podem ser ajustadas em \"Configurações do roteador\" no app"
+
+msgid "下载小米WiFi APP"
+msgstr "Baixar o app Xiaomi Wi-Fi"
+
+msgid "使用手机客户端，全面体验智能路由器功能"
+msgstr "Use o aplicativo para aproveitar todos os recursos do roteador inteligente"
+
+msgid "手机扫描二维码安装客户端"
+msgstr "Escaneie o QR code com o celular para instalar o aplicativo"
+
+msgid "重要提示：如果上级路由器不是小米路由器，它分配给中继路由器的管理后台地址可能会改变，因此会造成无法访问后台，建议安装小米路由手机客户端，绑定当前路由器，即可通过手机使用管理功能。"
+msgstr "Importante: se o roteador superior não for um roteador Xiaomi, o endereço de gerenciamento atribuído ao repetidor pode mudar, impedindo o acesso ao painel. Recomendamos instalar o aplicativo Xiaomi Wi-Fi e vincular este roteador para gerenciá-lo pelo celular."
+
+msgid "开始上网"
+msgstr "Começar a usar a internet"
+
+msgid "管理后台"
+msgstr "Painel de administração"
+
+msgid "请选择或输入需要中继的无线网络和密码"
+msgstr "Selecione ou digite a rede sem fio e a senha a serem repetidas"
+
+msgid "请设置新的WI-FI名称和密码"
+msgstr "Defina o novo nome e senha do Wi-Fi"
+
+msgid "2.4G网络名称"
+msgstr "Nome da rede 2.4G"
+
+msgid "5G网络名称"
+msgstr "Nome da rede 5G"
+
+msgid "跳过"
+msgstr "Pular"
+
+msgid "请设置有线中继模式的Wi-Fi名称和密码"
+msgstr "Defina o nome e a senha do Wi-Fi para o modo repetidor com fio"
+
+msgid "有线中继模式说明"
+msgstr "Descrição do modo repetidor com fio"
+
+msgid "1.确保小米路由器的WAN口与旧路由器通过网线连接"
+msgstr "1. Certifique-se de que a porta WAN do roteador Xiaomi esteja conectada ao roteador antigo por cabo de rede"
+
+msgid "小米路由器检测未连接到网线 请确认蓝色WAN口是否连接正常"
+msgstr "O roteador Xiaomi detectou que não há cabo de rede conectado. Verifique se a porta WAN azul está conectada corretamente"
+
+msgid "出错了"
+msgstr "Ocorreu um erro"
+
+msgid "WiFi创建成功，请手动连接"
+msgstr "Wi-Fi criado com sucesso. Conecte-se manualmente"
+
+msgid "欢迎使用小米路由器"
+msgstr "Bem-vindo ao roteador Xiaomi"
+
+msgid "只需简单设置，立即开启全新智能路由器新体验！"
+msgstr "Basta uma configuração simples para começar a usar seu novo roteador inteligente!"
+
+msgid "请先阅读"
+msgstr "Leia primeiro"
+
+msgid "《用户许可使用协议》"
+msgstr "\"Contrato de Licença de Uso\""
+
+msgid "《用户协议》"
+msgstr "\"Termos de Uso\""
+
+msgid "和"
+msgstr "e"
+
+msgid "《隐私协议》"
+msgstr "\"Política de Privacidade\""
+
+msgid "后选择是否同意"
+msgstr "e depois escolha se concorda"
+
+msgid "同意，继续"
+msgstr "Concordo, continuar"
+
+msgid "加入"
+msgstr "Participar"
+
+msgid "《用户体验改进计划》"
+msgstr "\"Programa de Melhoria da Experiência do Usuário\""
+
+msgid "小米路由器已启动安全恢复模式"
+msgstr "O roteador Xiaomi entrou no modo de recuperação segura"
+
+msgid "系统启动失败，可一键恢复"
+msgstr "Falha ao iniciar o sistema. É possível restaurar com um clique"
+
+msgid "系统启动失败，无内置硬盘"
+msgstr "Falha ao iniciar o sistema: sem disco interno"
+
+msgid "哎呀，竟然启动失败了……"
+msgstr "Ops, houve uma falha na inicialização..."
+
+msgid "别担心，小米路由器很坚强，当前的安全恢复模式也可以一样正常上网！"
+msgstr "Não se preocupe, o roteador Xiaomi é resistente — o modo de recuperação segura também permite usar a internet normalmente!"
+
+msgid "但是，小米路由器在没有硬盘的情况下无法支持更多功能。"
+msgstr "No entanto, sem o disco interno, alguns recursos adicionais não estarão disponíveis."
+
+msgid "建议您安全断开电源，重新连接硬盘之后再次进入安全恢复模式，可以一键恢复系统。"
+msgstr "Recomendamos desligar com segurança, reconectar o disco e entrar novamente no modo de recuperação segura para restaurar o sistema com um clique."
+
+msgid "您还可以一键恢复系统，和升级一样简单。"
+msgstr "Você também pode restaurar o sistema com um clique, tão simples quanto uma atualização."
+
+msgid "通过OTA恢复系统"
+msgstr "Restaurar o sistema via OTA"
+
+msgid "什么是DDNS？"
+msgstr "O que é DDNS?"
+
+msgid "DDNS（Dynamic Domain Name Server）是动态域名服务的缩写。"
+msgstr "DDNS (Dynamic Domain Name Server) é a sigla para Serviço de Nome de Domínio Dinâmico."
+
+msgid "目前路由器拨号上网获得的多半都是动态IP，DDNS可以将路由器变化的外网IP和固定的域名绑定，从而用户可以在外网通过该固定域名来访问路由器。"
+msgstr "A maioria das conexões discadas usa IP dinâmico. O DDNS vincula o IP externo variável do roteador a um domínio fixo, permitindo acessar o roteador pela internet usando esse domínio."
+
+msgid "如何设置DDNS？"
+msgstr "Como configurar o DDNS?"
+
+msgid "1. 通过DDNS服务商获得域名及账号密码信息；"
+msgstr "1. Obtenha o domínio e as informações de conta/senha com o provedor de DDNS;"
+
+msgid "2. 开启DDNS服务，添加服务，输入前一步获取的信息，保存并启用该服务。"
+msgstr "2. Ative o serviço DDNS, adicione o serviço, insira as informações obtidas e salve para ativá-lo."
+
+msgid "注意事项"
+msgstr "Observações"
+
+msgid "可以通过内置的DDNS运营商去该运营商官网去注册账号及申请域名；"
+msgstr "Você pode se registrar e solicitar um domínio diretamente no site do provedor de DDNS integrado;"
+
+msgid "用户名和密码为注册该运营商的用户名与密码；"
+msgstr "O usuário e a senha são os mesmos usados no registro junto ao provedor;"
+
+msgid "主机名称为从运营商申请的域名；"
+msgstr "O nome do host é o domínio solicitado ao provedor;"
+
+msgid "强制检查为WAN口IP的检查时间，如无特殊需求，建议使用默认配置；"
+msgstr "A verificação forçada define o intervalo de checagem do IP da WAN; recomendamos manter o padrão, salvo necessidade específica;"
+
+msgid "强制更新为域名与IP强制更新的时间，如无特殊需求，建议使用默认配置；"
+msgstr "A atualização forçada define o intervalo de atualização do domínio e do IP; recomendamos manter o padrão, salvo necessidade específica;"
+
+msgid "只能同时开启一个DDNS服务。"
+msgstr "Apenas um serviço DDNS pode estar ativo por vez."
+
+msgid "服务列表："
+msgstr "Lista de serviços:"
+
+msgid "服务提供商及主机名称"
+msgstr "Provedor de serviço e nome do host"
+
+msgid "最近更新"
+msgstr "Última atualização"
+
+msgid "添加服务"
+msgstr "Adicionar serviço"
+
+msgid "手动更新"
+msgstr "Atualizar manualmente"
+
+msgid "已启用"
+msgstr "Ativado"
+
+msgid "停用"
+msgstr "Desativar"
+
+msgid "未启用"
+msgstr "Não ativado"
+
+msgid "启用"
+msgstr "Ativar"
+
+msgid "连接正常"
+msgstr "Conexão normal"
+
+msgid "连接中..."
+msgstr "Conectando..."
+
+msgid "连接错误"
+msgstr "Erro de conexão"
+
+msgid "服务提供商"
+msgstr "Provedor de serviço"
+
+msgid "花生壳（oray.com）"
+msgstr "Huashengke (oray.com)"
+
+msgid "公云（3322.org）"
+msgstr "Gongyun (3322.org)"
+
+msgid "主机名称"
+msgstr "Nome do host"
+
+msgid "状态检查"
+msgstr "Verificação de status"
+
+msgid "状态检查的分钟间隔"
+msgstr "Intervalo de verificação em minutos"
+
+msgid "强制更新"
+msgstr "Atualização forçada"
+
+msgid "强制更新的小时间隔"
+msgstr "Intervalo de atualização forçada em horas"
+
+msgid "更新成功"
+msgstr "Atualizado com sucesso"
+
+msgid "未启动无法强制更新"
+msgstr "Não é possível forçar a atualização sem o serviço ativo"
+
+msgid "还没有服务添加进来"
+msgstr "Nenhum serviço adicionado ainda"
+
+msgid "编辑服务"
+msgstr "Editar serviço"
+
+msgid "暂无更新"
+msgstr "Sem atualizações"
+
+msgid "已绑定的设备列表："
+msgstr "Lista de dispositivos vinculados:"
+
+msgid "查询中..."
+msgstr "Consultando..."
+
+msgid "解绑选中"
+msgstr "Desvincular selecionados"
+
+msgid "解除绑定"
+msgstr "Desvincular"
+
+msgid "增加一项"
+msgstr "Adicionar item"
+
+msgid "绑定设备"
+msgstr "Vincular dispositivo"
+
+msgid "你确定要解除此项绑定？"
+msgstr "Tem certeza de que deseja desvincular este item?"
+
+msgid "存在IP冲突，请检查输入项"
+msgstr "Há conflito de IP. Verifique os campos informados"
+
+msgid "该IP不在可用IP范围内，请重新输入。您可以参考DHCP服务可用IP段来设定。"
+msgstr "Este IP está fora do intervalo disponível. Digite novamente, usando como referência o intervalo de IPs do serviço DHCP."
+
+msgid "出现异常，请刷新页面"
+msgstr "Ocorreu um erro. Atualize a página"
+
+msgid "确定要删除这项数据吗"
+msgstr "Tem certeza de que deseja excluir este dado?"
+
+msgid "你还未选择任何设备"
+msgstr "Você ainda não selecionou nenhum dispositivo"
+
+msgid "确认要解除选中项目的绑定关系？"
+msgstr "Confirma desvincular os itens selecionados?"
+
+msgid "开启DMZ功能可以将内网某一个设备的IP映射到外网，方便从外网访问到该设备。"
+msgstr "Ativar o DMZ mapeia o IP de um dispositivo da rede interna para a internet, facilitando o acesso externo a esse dispositivo."
+
+msgid "DMZ IP地址"
+msgstr "Endereço IP do DMZ"
+
+msgid "DMZ状态："
+msgstr "Status do DMZ:"
+
+msgid "已生效"
+msgstr "Aplicado"
+
+msgid "端口转发开启了，不可以设置DMZ"
+msgstr "O encaminhamento de porta está ativado; não é possível configurar o DMZ"
+
+msgid "设置DMZ"
+msgstr "Configurar DMZ"
+
+msgid "关闭成功，生效中，请稍候..."
+msgstr "Desativado com sucesso, aplicando, aguarde..."
+
+msgid "配置成功，请稍候..."
+msgstr "Configurado com sucesso, aguarde..."
+
+msgid "网络服务提供商配置"
+msgstr "Configuração do provedor de serviços de rede"
+
+msgid "桥接模式"
+msgstr "Modo ponte"
+
+msgid "IPTV VLAN优先级"
+msgstr "Prioridade de VLAN do IPTV"
+
+msgid "配置生效过程中路由器会短暂断开网络, 确认是否关闭IPTV功能"
+msgstr "O roteador perderá a conexão brevemente durante a aplicação da configuração. Confirma desativar o IPTV?"
+
+msgid "配置生效过程中路由器会短暂断开网络，请确认是否保存修改？"
+msgstr "O roteador perderá a conexão brevemente durante a aplicação da configuração. Confirma salvar as alterações?"
+
+msgid "DHCP服务"
+msgstr "Serviço DHCP"
+
+msgid "什么是DHCP？"
+msgstr "O que é DHCP?"
+
+msgid "1、DHCP 服务器：开启后，小米路由可以自动向您的接入设备分配 IP 地址、DNS 服务器地址等网络参数，并通过此功能实现 IP 地址的集中管理；关闭后，小米路由将不为您的计算机自动分配 IP 地址、DNS 服务器地址等网络参数，当另一台路由器通过 Wi-Fi 中继方式连接此路由器时，中继连接将会失败。"
+msgstr "1. Servidor DHCP: quando ativado, o roteador Xiaomi atribui automaticamente endereço IP, DNS e outros parâmetros de rede aos dispositivos conectados, centralizando o gerenciamento de IPs. Quando desativado, o roteador não atribuirá automaticamente esses parâmetros, e a conexão por repetição Wi-Fi com outro roteador falhará."
+
+msgid "2、租期：IP 地址分配给局域网计算机以后，如果使用时间超过这个租期，小米路由将给计算机分配新的 IP 地址。"
+msgstr "2. Tempo de concessão: após atribuir um IP a um dispositivo da rede local, se o tempo de uso ultrapassar esse período, o roteador atribuirá um novo IP ao dispositivo."
+
+msgid "3、路由器局域网IP地址：登陆Web配置后台的地址。"
+msgstr "3. Endereço IP da LAN do roteador: o endereço usado para acessar o painel de configuração web."
+
+msgid "4、默认网关：路由器下接入设备的默认网关，默认是路由器内网IP。"
+msgstr "4. Gateway padrão: o gateway padrão dos dispositivos conectados ao roteador, geralmente o IP interno do roteador."
+
+msgid "5、静态 IP 地址绑定：通常您计算机的 IP 地址由路由器动态分配。如果您希望计算机拥有静态 IP 地址，您可以在静态 IP 地址绑定列表中手动添加您计算机的 MAC 地址和希望使用的静态 IP 地址。注意，静态 IP 地址需与路由器的局域网 IP 地址在同一网段。"
+msgstr "5. Vinculação de IP estático: normalmente, o IP do seu computador é atribuído dinamicamente pelo roteador. Se desejar um IP estático, adicione manualmente o endereço MAC e o IP desejado na lista de vinculação de IP estático. Atenção: o IP estático deve estar na mesma sub-rede do IP da LAN do roteador."
+
+msgid "开始IP"
+msgstr "IP inicial"
+
+msgid "结束IP"
+msgstr "IP final"
+
+msgid "终端数量"
+msgstr "Número de dispositivos"
+
+msgid "最大终端数量"
+msgstr "Número máximo de dispositivos"
+
+msgid "租约(分)"
+msgstr "Concessão (min)"
+
+msgid "租约"
+msgstr "Concessão"
+
+msgid "默认网关"
+msgstr "Gateway padrão"
+
+msgid "如何扩展"
+msgstr "Como expandir"
+
+msgid "台终端接入？"
+msgstr "dispositivos conectados?"
+
+msgid "局域网IP地址"
+msgstr "Endereço IP da LAN"
+
+msgid "1、局域网IP地址管理栏中，选择255.255.0.0掩码段。"
+msgstr "1. No campo de gerenciamento do IP da LAN, selecione a máscara 255.255.0.0."
+
+msgid "2、保存子网掩码配置，系统将自动重启并开启"
+msgstr "2. Salve a configuração da máscara de sub-rede; o sistema reiniciará automaticamente e habilitará suporte para"
+
+msgid "台终端接入支持。"
+msgstr "dispositivos conectados."
+
+msgid "注：此时路由器管理网段将变为10.31前缀，已保存的DHCP静态绑定、端口转发、DMZ主机设置、QoS限速等需要重新配置。"
+msgstr "Nota: o segmento de gerenciamento do roteador mudará para o prefixo 10.31; vinculações DHCP estáticas, encaminhamento de porta, DMZ e limites de QoS salvos precisarão ser reconfigurados."
+
+msgid "局域网IP"
+msgstr "IP da LAN"
+
+msgid "子网掩码"
+msgstr "Máscara de sub-rede"
+
+msgid "设置有误，请重新输入"
+msgstr "Configuração incorreta. Digite novamente"
+
+msgid "结束IP须大于开始IP，请重新设置"
+msgstr "O IP final deve ser maior que o IP inicial. Reconfigure"
+
+msgid "最多接入设备为1000台，请重新设置"
+msgstr "O máximo de dispositivos conectados é 1000. Reconfigure"
+
+msgid "该过程中网络将会重启，造成设备短暂掉线，请问是否提交？"
+msgstr "A rede será reiniciada durante este processo, causando desconexão temporária dos dispositivos. Confirma enviar?"
+
+msgid "配置为C类IP地址时，请使用掩码255.255.255.0"
+msgstr "Ao configurar um endereço IP classe C, use a máscara 255.255.255.0"
+
+msgid "此操作需要重启才能生效"
+msgstr "Esta ação requer reinicialização para ter efeito"
+
+msgid "如果您已配置了以下内容，掩码的更改将会导致以下内容需重新配置："
+msgstr "Se você já configurou o seguinte, a alteração da máscara exigirá que sejam reconfigurados:"
+
+msgid "-局域网默认网关"
+msgstr "- Gateway padrão da LAN"
+
+msgid "-DHCP静态IP分配"
+msgstr "- Atribuição de IP estático via DHCP"
+
+msgid "-端口转发"
+msgstr "- Encaminhamento de porta"
+
+msgid "-DMZ主机设置"
+msgstr "- Configuração de host DMZ"
+
+msgid "是否提交?"
+msgstr "Confirma enviar?"
+
+msgid "此操作需要重启才能生效，是否提交?"
+msgstr "Esta ação requer reinicialização para ter efeito. Confirma enviar?"
+
+msgid "范围转发规则列表："
+msgstr "Lista de regras de encaminhamento por faixa:"
+
+msgid "起始端口"
+msgstr "Porta inicial"
+
+msgid "结束端口"
+msgstr "Porta final"
+
+msgid "目标IP"
+msgstr "IP de destino"
+
+msgid "TCP和UDP"
+msgstr "TCP e UDP"
+
+msgid "新建范围转发规则"
+msgstr "Nova regra de encaminhamento por faixa"
+
+msgid "规则正在生效中，请等待..."
+msgstr "Aplicando a regra, aguarde..."
+
+msgid "编辑端口转发规则"
+msgstr "Editar regra de encaminhamento de porta"
+
+msgid "更新"
+msgstr "Atualizar"
+
+msgid "编辑范围转发规则"
+msgstr "Editar regra de encaminhamento por faixa"
+
+msgid "目标IP："
+msgstr "IP de destino:"
+
+msgid "配置中，请稍候..."
+msgstr "Configurando, aguarde..."
+
+msgid "最高速度设置"
+msgstr "Configuração de velocidade máxima"
+
+msgid "无限速阈值，请先进行限速设置"
+msgstr "Sem limite de velocidade definido. Configure o limite primeiro"
+
+msgid "当外网下载带宽超过50Mbps时，建议无需开启QoS功能"
+msgstr "Quando a banda de download da internet ultrapassar 50Mbps, recomendamos não ativar o QoS"
+
+msgid "QoS智能分配"
+msgstr "Distribuição inteligente de QoS"
+
+msgid "当前QoS服务暂未开启"
+msgstr "O serviço de QoS não está ativado no momento"
+
+msgid "根据应用优先级分配网速"
+msgstr "Distribui a velocidade da rede conforme a prioridade dos aplicativos"
+
+msgid "自动模式"
+msgstr "Modo automático"
+
+msgid "优先级模式"
+msgstr "Modo de prioridade"
+
+msgid "手工限速模式"
+msgstr "Modo de limite manual"
+
+msgid "游戏优先"
+msgstr "Prioridade para jogos"
+
+msgid "网页优先"
+msgstr "Prioridade para navegação"
+
+msgid "视频优先"
+msgstr "Prioridade para vídeo"
+
+msgid "自动模式下路由器会根据当前网络使用情况动态调整带宽分配，保证网络体验流畅"
+msgstr "No modo automático, o roteador ajusta dinamicamente a distribuição de banda conforme o uso atual da rede, garantindo uma experiência fluida"
+
+msgid "优先级模式下路由器会动态调整带宽分配，保证优先级较高的设备网络体验流畅"
+msgstr "No modo de prioridade, o roteador ajusta dinamicamente a distribuição de banda para garantir uma experiência fluida aos dispositivos com prioridade mais alta"
+
+msgid "手工模式下路由器会根据您设置的速度调整带宽分配"
+msgstr "No modo manual, o roteador ajusta a distribuição de banda conforme a velocidade definida por você"
+
+msgid "系统根据设备需要自动调配网速"
+msgstr "O sistema ajusta automaticamente a velocidade da rede conforme a necessidade dos dispositivos"
+
+msgid "优先保证打游戏的网速，不卡顿不掉线"
+msgstr "Prioriza a velocidade para jogos, sem travamentos ou quedas"
+
+msgid "优先保证浏览网页的网速，大图秒打开"
+msgstr "Prioriza a velocidade para navegação, carregando imagens instantaneamente"
+
+msgid "优先保证看视频的网速，高清也流畅"
+msgstr "Prioriza a velocidade para vídeos, com fluidez mesmo em alta definição"
+
+msgid "家庭WiFi限速"
+msgstr "Limite de velocidade do Wi-Fi doméstico"
+
+msgid "当前网速"
+msgstr "Velocidade atual da rede"
+
+msgid "限速模式"
+msgstr "Modo de limite de velocidade"
+
+msgid "最大速度"
+msgstr "Velocidade máxima"
+
+msgid "优先级"
+msgstr "Prioridade"
+
+msgid "访客WiFi限速"
+msgstr "Limite de velocidade do Wi-Fi de convidados"
+
+msgid "上传限速"
+msgstr "Limite de upload"
+
+msgid "下载限速"
+msgstr "Limite de download"
+
+msgid "路由器自身上传下载限速"
+msgstr "Limite de upload/download do próprio roteador"
+
+msgid "系统自动"
+msgstr "Automático pelo sistema"
+
+msgid "无限制"
+msgstr "Sem limite"
+
+msgid "上传速度"
+msgstr "Velocidade de upload"
+
+msgid "下载速度"
+msgstr "Velocidade de download"
+
+msgid "IP和MAC"
+msgstr "IP e MAC"
+
+msgid "低"
+msgstr "Baixa"
+
+msgid "中"
+msgstr "Média"
+
+msgid "高"
+msgstr "Alta"
+
+msgid "系统错误，请重试"
+msgstr "Erro do sistema. Tente novamente"
+
+msgid "未设置"
+msgstr "Não definido"
+
+msgid "你确定要清除这个设备的QoS配置？"
+msgstr "Tem certeza de que deseja limpar a configuração de QoS deste dispositivo?"
+
+msgid "设置QoS"
+msgstr "Configurar QoS"
+
+msgid "设备限速状态"
+msgstr "Status do limite de velocidade do dispositivo"
+
+msgid "QoS是一种智能带宽分配功能，可以帮助你自动为各设备设置限速，让在线视频与网络游戏同时享有畅快体验！"
+msgstr "O QoS é um recurso de distribuição inteligente de banda que define automaticamente limites de velocidade para cada dispositivo, permitindo vídeos online e jogos ao mesmo tempo com uma ótima experiência!"
+
+msgid "访问协议控制介绍"
+msgstr "Sobre o controle de protocolo de acesso"
+
+msgid "HTTPS开关"
+msgstr "Ativar/desativar HTTPS"
+
+msgid "什么是访问协议控制？"
+msgstr "O que é controle de protocolo de acesso?"
+
+msgid "访问协议控制是小米路由器提供给用户的一种与服务器交互时的安全性提升方案。"
+msgstr "O controle de protocolo de acesso é um recurso do roteador Xiaomi que aumenta a segurança na comunicação com o servidor."
+
+msgid "打开此功能后，小米路由器Web后台的域名访问（router.miwifi.com）"
+msgstr "Ao ativar este recurso, o acesso ao painel web do roteador Xiaomi pelo domínio (router.miwifi.com)"
+
+msgid "和IP访问（"
+msgstr "e pelo IP ("
+
+msgid "）都会被强制重定向为https协议。"
+msgstr ") serão redirecionados obrigatoriamente para o protocolo HTTPS."
+
+msgid "开启后，Web后台访问将强制重定向为https协议"
+msgstr "Ao ativar, o acesso ao painel web será redirecionado obrigatoriamente para HTTPS"
+
+msgid "无线访问控制"
+msgstr "Controle de acesso sem fio"
+
+msgid "管理后台访问控制"
+msgstr "Controle de acesso ao painel de administração"
+
+msgid "开启白名单功能后，将只允许名单中的设备访问管理后台，每次开启会将本机自动添加至白名单。"
+msgstr "Ao ativar a lista branca, apenas os dispositivos da lista poderão acessar o painel de administração. Ao ativar, este dispositivo será adicionado automaticamente à lista."
+
+msgid "MAC地址白名单"
+msgstr "Lista branca de endereços MAC"
+
+msgid "通过MAC地址添加设备"
+msgstr "Adicionar dispositivo pelo endereço MAC"
+
+msgid "无可添加设备"
+msgstr "Nenhum dispositivo disponível para adicionar"
+
+msgid "开启后访问协议将自动重定向为https，需要重新登录Web管理后台。确认开启？"
+msgstr "Ao ativar, o protocolo de acesso será redirecionado automaticamente para HTTPS, exigindo novo login no painel web. Confirma ativar?"
+
+msgid "路由器固件手动升级"
+msgstr "Atualização manual do firmware do roteador"
+
+msgid "如因故无法进行系统OTA升级，或者您需要将路由器软件降级到前一版本时，您可以使用手工方式上传并安装固件。"
+msgstr "Se não for possível atualizar via OTA, ou se precisar reverter para uma versão anterior, você pode enviar e instalar o firmware manualmente."
+
+msgid "注意：升级过程中请勿断开路由器电源，否则将导致路由器损坏而无法使用；升级完成后，路由器将会自动重新启动。"
+msgstr "Atenção: não desligue o roteador durante a atualização, pois isso pode danificá-lo e torná-lo inutilizável. Após a conclusão, o roteador reiniciará automaticamente."
+
+msgid "上传并安装固件"
+msgstr "Enviar e instalar firmware"
+
+msgid "UPnP状态"
+msgstr "Status do UPnP"
+
+msgid "UPnP设备列表："
+msgstr "Lista de dispositivos UPnP:"
+
+msgid "应用名称"
+msgstr "Nome do aplicativo"
+
+msgid "客户端IP"
+msgstr "IP do cliente"
+
+msgid "没有UPnP设备"
+msgstr "Nenhum dispositivo UPnP"
+
+msgid "UPnP未开启"
+msgstr "UPnP não ativado"
+
+msgid "什么是VPN"
+msgstr "O que é VPN"
+
+msgid "VPN属于远程访问技术，应用举例：出差员工在外地通过VPN服务访问企业内部网络。"
+msgstr "VPN é uma tecnologia de acesso remoto. Exemplo de uso: um funcionário em viagem acessa a rede interna da empresa por meio de um serviço VPN."
+
+msgid "PPTP（Point to Point Tunneling Protocol）和L2TP（Layer 2 Tunneling Protocol）为两种互联网隧道协议，都属于VPN（Virtual Private Network）虚拟专用网络的不同协议分类方式。"
+msgstr "PPTP (Point to Point Tunneling Protocol) e L2TP (Layer 2 Tunneling Protocol) são dois protocolos de túnel de internet, ambos categorias de VPN (Virtual Private Network — Rede Privada Virtual)."
+
+msgid "如何设置VPN"
+msgstr "Como configurar a VPN"
+
+msgid "1.首先需要在VPN服务商官网上注册账号，获得用户名、密码、服务器地址、协议类型等信息。"
+msgstr "1. Primeiro, registre-se no site do provedor de VPN para obter usuário, senha, endereço do servidor e tipo de protocolo."
+
+msgid "2.将信息添加到服务中，并启用该VPN服务"
+msgstr "2. Adicione essas informações ao serviço e ative a VPN"
+
+msgid "1.VPN用户名、密码、服务器地址、协议类型等信息需要向VPN服务商获取。"
+msgstr "1. O usuário, a senha, o endereço do servidor e o tipo de protocolo da VPN devem ser obtidos junto ao provedor."
+
+msgid "2.服务器地址可以是域名或IP地址，具体由服务商提供。"
+msgstr "2. O endereço do servidor pode ser um domínio ou IP, conforme fornecido pelo provedor."
+
+msgid "3.开启VPN功能后，游戏网口的优先转发特性将无法生效。"
+msgstr "3. Ao ativar a VPN, o encaminhamento prioritário da porta de jogos não funcionará."
+
+msgid "VPN 服务列表: "
+msgstr "Lista de serviços VPN:"
+
+msgid "协议类型"
+msgstr "Tipo de protocolo"
+
+msgid "服务器地址"
+msgstr "Endereço do servidor"
+
+msgid "开机自动连接"
+msgstr "Conectar automaticamente ao iniciar"
+
+msgid "智能VPN分流"
+msgstr "Desvio inteligente de VPN"
+
+msgid "你可以自定义哪些服务或设备会走VPN的流量"
+msgstr "Você pode personalizar quais serviços ou dispositivos usarão o tráfego da VPN"
+
+msgid "按服务地址分流"
+msgstr "Desviar por endereço de serviço"
+
+msgid "按设备分流"
+msgstr "Desviar por dispositivo"
+
+msgid "可以通过添加服务地址来限定哪些服务流量会经过VPN"
+msgstr "Adicione endereços de serviço para definir quais tráfegos passam pela VPN"
+
+msgid "可以通过添加设备来限定哪些设备可以使用VPN流量"
+msgstr "Adicione dispositivos para definir quais podem usar o tráfego da VPN"
+
+msgid "添加服务地址"
+msgstr "Adicionar endereço de serviço"
+
+msgid "从设备列表添加设备"
+msgstr "Adicionar dispositivo da lista"
+
+msgid "通过MAC地址添加"
+msgstr "Adicionar pelo endereço MAC"
+
+msgid "小米服务走VPN"
+msgstr "Serviços Xiaomi usam VPN"
+
+msgid "当你需要通过VPN使用外网时，可以开启此功能保证小米路由器APP远程服务可用，其他情况下关闭此功能"
+msgstr "Quando precisar acessar a internet externa pela VPN, ative este recurso para garantir que o acesso remoto pelo app Xiaomi funcione. Caso contrário, mantenha desativado"
+
+msgid "服务器"
+msgstr "Servidor"
+
+msgid "断开连接"
+msgstr "Desconectar"
+
+msgid "取消连接"
+msgstr "Cancelar conexão"
+
+msgid "连接"
+msgstr "Conectar"
+
+msgid "重连"
+msgstr "Reconectar"
+
+msgid "请输入设备的MAC地址"
+msgstr "Digite o endereço MAC do dispositivo"
+
+msgid "请输入地址"
+msgstr "Digite o endereço"
+
+msgid "地址"
+msgstr "Endereço"
+
+msgid "连接失败"
+msgstr "Falha na conexão"
+
+msgid "连接异常"
+msgstr "Erro de conexão"
+
+msgid "正在断开..."
+msgstr "Desconectando..."
+
+msgid "你确定要删除此项吗？"
+msgstr "Tem certeza de que deseja excluir este item?"
+
+msgid "VPN设置失败"
+msgstr "Falha na configuração da VPN"
+
+msgid "重新连接vpn后该设置将生效，是否确认重新连接？"
+msgstr "Esta configuração terá efeito após reconectar a VPN. Confirma reconectar?"
+
+msgid "还未添加服务地址"
+msgstr "Nenhum endereço de serviço adicionado ainda"
+
+msgid "还未添加设备"
+msgstr "Nenhum dispositivo adicionado ainda"
+
+msgid "在线"
+msgstr "Online"
+
+msgid "离线"
+msgstr "Offline"
+
+msgid "开启该功能后，需要您重新连接VPN方可生效，且智能分流功能将关闭。若开启后发现路由器App远程访问出现异常，请您关闭。是否确认开启？"
+msgstr "Ao ativar este recurso, será necessário reconectar a VPN para que entre em vigor, e o desvio inteligente será desativado. Se o acesso remoto pelo app apresentar problemas, desative-o. Confirma ativar?"
+
+msgid "请选择需要使用VPN的设备"
+msgstr "Selecione os dispositivos que usarão a VPN"
+
+msgid "通过MAC地址添加要使用VPN的设备"
+msgstr "Adicione pelo endereço MAC os dispositivos que usarão a VPN"
+
+msgid "添加要使用VPN的服务地址"
+msgstr "Adicione os endereços de serviço que usarão a VPN"
+
+msgid "当前正在连接的VPN将被断开，重新连接后该设置将生效。"
+msgstr "A VPN conectada atualmente será desconectada. A configuração terá efeito após reconectar."
+
+msgid "上网信息"
+msgstr "Informações de conexão"
+
+msgid "正在检测上网连接方式，请稍等..."
+msgstr "Detectando o tipo de conexão, aguarde..."
+
+msgid "IPv4信息"
+msgstr "Informações IPv4"
+
+msgid "账号"
+msgstr "Conta"
+
+msgid "手动配置"
+msgstr "Configuração manual"
+
+msgid "特殊拨号"
+msgstr "Discagem especial"
+
+msgid "字节（网络正常情况下不建议修改）"
+msgstr "bytes (não recomendamos alterar se a rede estiver funcionando normalmente)"
+
+msgid "服务名"
+msgstr "Nome do serviço"
+
+msgid "WAN口速率"
+msgstr "Velocidade da porta WAN"
+
+msgid "MAC地址克隆"
+msgstr "Clonagem de endereço MAC"
+
+msgid "当前使用的MAC地址是"
+msgstr "O endereço MAC em uso atualmente é"
+
+msgid "当前管理终端的MAC地址，可以手动更改为其他MAC地址"
+msgstr "O endereço MAC do dispositivo de gerenciamento atual pode ser alterado manualmente para outro"
+
+msgid "克隆"
+msgstr "Clonar"
+
+msgid "IPV6网络设置"
+msgstr "Configurações de rede IPv6"
+
+msgid "防火墙"
+msgstr "Firewall"
+
+msgid "账户："
+msgstr "Conta:"
+
+msgid "IP地址："
+msgstr "Endereço IP:"
+
+msgid "子网掩码："
+msgstr "Máscara de sub-rede:"
+
+msgid "默认网关："
+msgstr "Gateway padrão:"
+
+msgid "外网状态："
+msgstr "Status da internet:"
+
+msgid "问题排查"
+msgstr "Solução de problemas"
+
+msgid "宽带拨号帐号密码输入错误"
+msgstr "Usuário ou senha de discagem incorretos"
+
+msgid "请检查帐号密码是否输入正确"
+msgstr "Verifique se o usuário e a senha foram digitados corretamente"
+
+msgid "PPPOE设置页面"
+msgstr "Página de configuração PPPoE"
+
+msgid "宽带因欠费无法继续使用"
+msgstr "A banda larga está indisponível por falta de pagamento"
+
+msgid "联系运营商查询宽带是否欠费"
+msgstr "Entre em contato com a operadora para verificar débitos pendentes"
+
+msgid "宽带运营商机房故障"
+msgstr "Falha no data center da operadora"
+
+msgid "联系运营商了解是否当地有线路故障"
+msgstr "Entre em contato com a operadora para verificar falhas na linha local"
+
+msgid "拨号状态异常"
+msgstr "Status de discagem anormal"
+
+msgid "办法1:尝试关闭调制解调器(猫)和路由器，几分钟后重新通电再次尝试拨号"
+msgstr "Método 1: desligue o modem e o roteador, aguarde alguns minutos, ligue novamente e tente discar"
+
+msgid "办法2:使用电脑或者旧路由器完成拨号，然后手工选择“结束连接”或“关闭连接”，再尝试使用Redmi路由器拨号。"
+msgstr "Método 2: use um computador ou o roteador antigo para discar, depois selecione manualmente \"Encerrar conexão\" e tente discar novamente com o roteador Redmi."
+
+msgid "办法3:尝试在路由器上网设置中进行mac地址克隆，然后重新拨号"
+msgstr "Método 3: tente clonar o endereço MAC nas configurações de internet do roteador e disque novamente"
+
+msgid "MAC地址克隆设置"
+msgstr "Configuração de clonagem de endereço MAC"
+
+msgid "办法4:尝试调整WAN口协商速率，然后重新拨号"
+msgstr "Método 4: tente ajustar a taxa de negociação da porta WAN e disque novamente"
+
+msgid "WAN口协商速率设置"
+msgstr "Configuração da taxa de negociação da porta WAN"
+
+msgid "更换了接入宽带"
+msgstr "Trocou a banda larga de acesso"
+
+msgid "检查WAN口接入的宽带是否已经变更"
+msgstr "Verifique se a banda larga conectada à porta WAN foi alterada"
+
+msgid "IPv6连接类型："
+msgstr "Tipo de conexão IPv6:"
+
+msgid "获取失败"
+msgstr "Falha ao obter"
+
+msgid "联网方式设置"
+msgstr "Configuração do modo de conexão"
+
+msgid "联网方式设置中，请稍等..."
+msgstr "Configurando o modo de conexão, aguarde..."
+
+msgid "静态IP地址不合法"
+msgstr "Endereço IP estático inválido"
+
+msgid "默认网关不合法"
+msgstr "Gateway padrão inválido"
+
+msgid "DNS服务器无法服务，可以尝试自定义DNS解决（114.114.114.114, 114.114.115.115 国外8.8.8.8 8.8.4.4)"
+msgstr "O servidor DNS está indisponível. Tente definir um DNS personalizado (114.114.114.114, 114.114.115.115 ou, fora da China, 8.8.8.8, 8.8.4.4)"
+
+msgid "开启IPv6后，MTU取值范围为[1280-1492]，如需打开IPv6，请在上网设置中修改MTU值"
+msgstr "Ao ativar o IPv6, o MTU deve estar entre 1280 e 1492. Para ativar o IPv6, ajuste o valor do MTU nas configurações de internet"
+
+msgid "拨号成功"
+msgstr "Discagem bem-sucedida"
+
+msgid "断开"
+msgstr "Desconectar"
+
+msgid "，已断开  "
+msgstr ", desconectado"
+
+msgid "已断开  "
+msgstr "Desconectado"
+
+msgid "经过检测，建议使用PPPoE方式(需要输入帐号与密码)"
+msgstr "De acordo com a detecção, recomendamos usar PPPoE (requer usuário e senha)"
+
+msgid "经过检测，建议使用DHCP方式(系统自动分配IP地址)"
+msgstr "De acordo com a detecção, recomendamos usar DHCP (o IP é atribuído automaticamente)"
+
+msgid "经过检测，建议使用静态IP方式"
+msgstr "De acordo com a detecção, recomendamos usar IP estático"
+
+msgid "经过检测，你的WAN口无法连通，可能网线没插好"
+msgstr "De acordo com a detecção, a porta WAN está sem conexão. O cabo de rede pode não estar bem encaixado"
+
+msgid "经过检测，无法识别你的上网类型，请手工选择上网方式"
+msgstr "Não foi possível identificar o tipo de conexão. Selecione manualmente o modo de conexão"
+
+msgid "该MAC地址与WAN2口MAC地址冲突，请输入其他MAC地址"
+msgstr "Este endereço MAC conflita com o da porta WAN2. Digite outro endereço"
+
+msgid "该MAC地址与当前使用的MAC地址相同"
+msgstr "Este endereço MAC é igual ao que já está em uso"
+
+msgid "无线网络所在区域"
+msgstr "Região da rede sem fio"
+
+msgid "请选择Redmi路由器当前工作的国家/地区"
+msgstr "Selecione o país/região em que o roteador Redmi está operando"
+
+msgid "Wi-Fi信息"
+msgstr "Informações do Wi-Fi"
+
+msgid "少数设备可能不支持中文或特殊字符"
+msgstr "Alguns dispositivos podem não suportar caracteres chineses ou especiais"
+
+msgid "Wi-Fi 信号强度设置"
+msgstr "Configuração de força do sinal Wi-Fi"
+
+msgid "设置已经生效，等待30秒后 Wi-Fi 重启。"
+msgstr "Configuração aplicada. O Wi-Fi reiniciará em 30 segundos."
+
+msgid "切换国家或地区将会变更路由器的无线网络工作信道，需要重启后生效，是否确定？"
+msgstr "Trocar o país/região alterará o canal de operação da rede sem fio, exigindo reinicialização. Confirma?"
+
+msgid "切换国家或地区"
+msgstr "Trocar país/região"
+
+msgid "扫描二维码，下载米家APP"
+msgstr "Escaneie o QR code para baixar o app Mi Home"
+
+msgid "随时随地管理你的路由器"
+msgstr "Gerencie seu roteador de qualquer lugar"
+
+msgid "请输入路由器管理密码"
+msgstr "Digite a senha de administração do roteador"
+
+msgid "使用小米WiFi APP管理您的路由器"
+msgstr "Use o app Xiaomi Wi-Fi para gerenciar seu roteador"
+
+msgid "现在安装"
+msgstr "Instalar agora"
+
+msgid "我已安装，现在打开"
+msgstr "Já instalei, abrir agora"
+
+msgid "不支持手机端网页管理路由器4"
+msgstr "O gerenciamento via navegador no celular não é compatível com o roteador 4"
+
+msgid "本地管理小米路由器"
+msgstr "Gerenciar o roteador Xiaomi localmente"
+
+msgid "密码错误"
+msgstr "Senha incorreta"
+
+msgid "多次密码错误，将禁止继续尝试"
+msgstr "Após várias tentativas incorretas, novas tentativas serão bloqueadas"
+
+msgid "小米路由器网络拓扑图"
+msgstr "Mapa de topologia da rede do roteador Xiaomi"
+
+msgid "小米Wi-Fi放大器"
+msgstr "Amplificador de Wi-Fi Xiaomi"
+
+msgid "请使用小米路由器App进行管理"
+msgstr "Use o app do roteador Xiaomi para gerenciar"
+
+msgid "该MAC地址与WAN1口MAC地址冲突，请输入其他MAC地址"
+msgstr "Este endereço MAC conflita com o da porta WAN1. Digite outro endereço"
+
+msgid "获取中..."
+msgstr "Obtendo..."
+
+msgid "开启后，2.4G和5G会使用同一名称，路由器会自动为终端选择最佳WiFi网络，如离路由器较近，会切换至5G网络，反之会切换至2.4G网络。但由于终端设备存在差异，可能存在：自动切换信号源时网络会短暂中断，甚至频繁掉线等问题。"
+msgstr "Ao ativar, as redes 2.4G e 5G usarão o mesmo nome, e o roteador escolherá automaticamente a melhor rede para cada dispositivo — mudando para 5G quando próximo do roteador, e para 2.4G quando distante. Devido a diferenças entre dispositivos, pode haver interrupções temporárias ou desconexões frequentes durante a troca automática."
+
+msgid "MU-MIMO“多用户多入多出”技术，与其依赖的Beamforming“波束成形”技术结合，可以让路由器与多台终端同时通信，极大改善无线资源利用效率，提升Wi-Fi体验。该功能生效需要路由器和终端同时支持。开启开关会同时启用MU-MIMO和Beamforming。"
+msgstr "A tecnologia MU-MIMO (\"múltiplos usuários, múltiplas entradas e saídas\"), combinada com a tecnologia Beamforming (\"formação de feixe\"), permite que o roteador se comunique com vários dispositivos ao mesmo tempo, melhorando muito a eficiência do uso dos recursos sem fio e a experiência de Wi-Fi. Esse recurso exige suporte tanto do roteador quanto do dispositivo. Ativar esta opção ativa também o MU-MIMO e o Beamforming."
+
+msgid "开启802.11k/v/r技术后可实现与周边无线路由器设备以及不同频段之间的负载均衡，支持客户端设备在无线路由器设备以及不同频段之间的无缝漫游。"
+msgstr "Ao ativar a tecnologia 802.11k/v/r, é possível balancear a carga entre roteadores vizinhos e diferentes faixas de frequência, permitindo que os dispositivos façam roaming contínuo entre roteadores e faixas."
+
+msgid "2.4G 选项"
+msgstr "Opções de 2.4G"
+
+msgid "5G 选项"
+msgstr "Opções de 5G"
+
+msgid "访客SSID和2.4G SSID不能相同"
+msgstr "O SSID de convidados não pode ser igual ao SSID de 2.4G"
+
+msgid "访客SSID和5G SSID不能相同"
+msgstr "O SSID de convidados não pode ser igual ao SSID de 5G"
+
+msgid "关闭2.4G Wi-Fi会同时关闭访客Wi-Fi"
+msgstr "Desativar o Wi-Fi 2.4G também desativará o Wi-Fi de convidados"
+
+msgid "关闭Wi-Fi会同时关闭访客Wi-Fi"
+msgstr "Desativar o Wi-Fi também desativará o Wi-Fi de convidados"
+
+msgid "打开访客Wi-Fi会同时打开Wi-Fi"
+msgstr "Ativar o Wi-Fi de convidados também ativará o Wi-Fi"
+
+msgid "WiFi双频合一关闭，5G会默认使用2.4G相同的网络名称（加后缀_5G）和密码，如需设成不一样，请进行修改。"
+msgstr "Com o Wi-Fi de banda dupla unificada desativado, a rede 5G usará por padrão o mesmo nome da rede 2.4G (com o sufixo \"_5G\") e a mesma senha. Altere se quiser nomes diferentes."

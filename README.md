@@ -19,25 +19,63 @@ pacote de idioma para dentro do sistema de arquivos já instalado e aplica um
 patch que injeta a nova opção no seletor de idiomas. É reversível pela
 própria ferramenta (opção "Uninstall EN/RU languages").
 
-Testado (via análise estática, descrita abaixo) nos seguintes modelos, que
-é o que eu tinha disponível para verificar:
+Testado em hardware real nos seguintes modelos:
 
-- Xiaomi AX3000T (RD03)
-- Redmi AX3000 (RA81)
+- Xiaomi AX3000T (RD03) — funcionando.
+- Redmi AX3000 (RA81) — funcionando.
+- Xiaomi BE3600 2.5G (RD15) — **não é possível instalar**, veja a seção
+  "Limitação: roteadores com `hackCheck` versão 3" abaixo.
 
 Deve funcionar em qualquer roteador suportado pelo recurso de idioma do
-xmir-patcher, já que o arquivo de tradução usa exatamente as mesmas chaves
-do `base.en.po` oficial do projeto (veja "Como foi verificado" abaixo).
+xmir-patcher (ou seja, cujo SSH temporário o xmir-patcher consiga abrir —
+veja a limitação abaixo), já que o arquivo de tradução usa exatamente as
+mesmas chaves do `base.en.po` oficial do projeto.
+
+## Limitação: roteadores com `hackCheck` versão 3 (ex: Xiaomi BE3600 2.5G)
+
+Este pacote depende inteiramente do xmir-patcher conseguir abrir um SSH
+temporário no roteador através de falhas conhecidas do firmware chinês
+(`start_binding`, `arn_switch`, `Smartcontroller`, etc.). Em firmwares mais
+novos, a Xiaomi corrigiu essas falhas — o próprio roteador reporta isso
+como `hackCheck version = 3` ao conectar, e todas as tentativas de exploit
+falham com `WARN: Exploits ... not working!!!` / `WARN: Exploit ...
+not usable (hackCheck:3)`.
+
+Testado num Xiaomi BE3600 2.5G (RD15), firmware 1.0.111: nenhum dos
+exploits do xmir-patcher funciona, então não há como abrir SSH nem instalar
+a tradução por este método. O roteador também não tem inglês nativo (só
+`zh_cn`/`zh_hk`/`zh_tw` na API `get_languages`), então não há nem um
+fallback em inglês para usar.
+
+Não há solução segura para isso agora: as alternativas seriam (a) esperar o
+projeto xmir-patcher adicionar um novo exploit para firmwares com
+`hackCheck:3`, ou (b) fazer downgrade manual para um firmware mais antigo e
+vulnerável — o que eu não recomendo, pois reduz de propósito a segurança do
+roteador e pode não ser suportado oficialmente pela Xiaomi para esse
+modelo. Construir ou distribuir uma firmware modificada (com a tradução já
+embutida, dispensando o exploit) também não é uma rota que eu siga aqui:
+seria necessário desempacotar, alterar e reempacotar um firmware
+assinado/proprietário da Xiaomi — o risco de inutilizar (“brickar”) o
+roteador é real (ao contrário do patch de idioma por cima do sistema já
+instalado, que é só um ajuste reversível, flashear uma imagem inteira
+alterada pode falhar na verificação de assinatura, falhar no meio do
+processo, ou simplesmente não ser aceita, sem uma forma simples de
+reverter) e também envolve redistribuir uma firmware derivada de um binário
+com direitos autorais da Xiaomi, o que este projeto não faz.
 
 ## Status: **confirmado funcionando num Xiaomi AX3000T (RD03) real**
 
-Testado em 2026-12-29 num roteador físico (RD03, firmware 1.0.64 e depois
-1.0.108): o seletor de idiomas mostra "Português (Brasil)" e a grande
-maioria da interface (status, configurações de Wi-Fi/rede/LAN, segurança,
-configurações do sistema, backup/restauração, atualização, Mesh, LED,
-conexão por toque/NFC, WAN dupla, agregação de portas LAN) aparece
-traduzida. Detalhes do processo e dos problemas encontrados (e corrigidos)
-pelo caminho:
+Testado em 2026-12-29 em dois roteadores físicos (AX3000T/RD03 e Redmi
+AX3000/RA81): o seletor de idiomas mostra "Português (Brasil)" e
+praticamente toda a interface está traduzida — o catálogo cobre mais de
+2300 strings, reunidas a partir de uma varredura completa de todos os 106
+templates HTML/JS da interface web dos dois roteadores (status,
+configurações de Wi-Fi/rede/LAN, segurança, sistema, backup/restauração,
+atualização, Mesh, LED, conexão por toque/NFC, WAN dupla, agregação de
+portas LAN, Docker, memória virtual, Samba, DDNS, VPN, QoS, controle de
+acesso, assistente de configuração inicial, mensagens de validação de
+formulário, entre outras). Detalhes do processo e dos problemas encontrados
+(e corrigidos) pelo caminho:
 
 - O registro no seletor de idiomas (`data/lang_patch.sh`) é
   **obrigatório**, não opcional — sem editar esse arquivo, o `.lmo` sobe
@@ -203,11 +241,12 @@ traduzidos quando o nome em português é de uso comum no Brasil).
 - Tradução feita com apoio de IA (Claude), revisada item a item quanto a
   alinhamento e coerência, mas não revisada por um tradutor humano nativo
   especializado em redes.
-- Ainda existem textos em chinês não traduzidos em páginas menos comuns
-  (ex: configurações avançadas de Wi-Fi, páginas de diagnóstico) — uma
-  varredura completa dos templates do roteador encontrou cerca de 1000
-  strings adicionais que ainda não entraram no catálogo. Ajuda é bem-vinda
-  (veja "Contribuindo com mais traduções" abaixo).
+- Uma varredura completa de todos os templates da interface web (106
+  arquivos) foi feita e todas as strings encontradas (mais de 2300 no
+  total) já estão traduzidas e no catálogo. Ainda assim, telas muito raras
+  ou condicionais (que só aparecem em certos modelos/firmwares) podem ter
+  sido deixadas de fora da varredura — ajuda é bem-vinda (veja "Contribuindo
+  com mais traduções" abaixo).
 - Algumas poucas strings (ex: a palavra "频段" na tela inicial) estão
   fixas direto no HTML do firmware, sem passar pelo sistema de tradução —
   não são corrigíveis só editando o `.po` (veja "Status" acima).
