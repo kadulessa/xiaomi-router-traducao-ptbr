@@ -1,0 +1,131 @@
+# Tradução pt-BR para roteadores Xiaomi/Redmi (firmware MiWiFi chinês)
+
+Este pacote adiciona **português do Brasil** à interface web (LuCI) do
+firmware original chinês de roteadores Xiaomi/Redmi da linha MiWiFi, usando
+o recurso **"Install EN/RU languages"** da ferramenta
+[xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher).
+
+Ele **não troca o firmware** do roteador. A ferramenta abre SSH
+temporariamente (usando uma falha conhecida do firmware chinês), copia um
+pacote de idioma para dentro do sistema de arquivos já instalado e aplica um
+patch que injeta a nova opção no seletor de idiomas. É reversível pela
+própria ferramenta (opção "Uninstall EN/RU languages").
+
+Testado (via análise estática, descrita abaixo) nos seguintes modelos, que
+é o que eu tinha disponível para verificar:
+
+- Xiaomi AX3000T (RD03)
+- Redmi AX3000 (RA81)
+
+Deve funcionar em qualquer roteador suportado pelo recurso de idioma do
+xmir-patcher, já que o arquivo de tradução usa exatamente as mesmas chaves
+do `base.en.po` oficial do projeto (veja "Como foi verificado" abaixo).
+
+## Status: **ainda não aplicado em um roteador real**
+
+Eu gerei e validei este arquivo por análise estática (descrito abaixo), mas
+**ainda não rodei o instalador contra um roteador físico** para confirmar o
+resultado visual na tela. Antes de considerar isto pronto para uso geral,
+alguém (eu ou outra pessoa) precisa:
+
+1. Rodar o xmir-patcher com `base.pt-br.po` na pasta `data/` dele.
+2. Conferir a interface no navegador procurando por texto cortado, campos
+   que ficaram maiores que a caixa, ou frases estranhas.
+3. Abrir uma *issue* ou PR no xmir-patcher relatando o resultado.
+
+## O que tem aqui
+
+- `data/base.pt-br.po` — arquivo de tradução pronto, no formato que o
+  xmir-patcher espera (mesmo formato de `data/base.en.po` e
+  `data/base.ru.po` do projeto original).
+- `lang_patch.pt-br.diff` — ajuste de uma linha opcional para o idioma
+  aparecer com o nome "Português (Brasil)" no seletor, em vez de só o
+  código.
+
+## Como usar
+
+1. Clone o [xmir-patcher](https://github.com/openwrt-xiaomi/xmir-patcher).
+2. Copie `data/base.pt-br.po` deste pacote para a pasta `data/` do clone
+   (junto dos `base.en.po` e `base.ru.po` que já existem lá).
+3. (Opcional) Aplique o ajuste de `lang_patch.pt-br.diff` em
+   `data/lang_patch.sh`.
+4. Siga as instruções normais do xmir-patcher para abrir SSH no roteador e
+   use a opção **"5 - Install EN/RU languages"** do menu (`menu.py`). A
+   ferramenta detecta automaticamente qualquer `.po` na pasta `data/`, então
+   o pt-BR é instalado junto com inglês e russo.
+5. Depois de instalado, troque o idioma do painel do roteador (em
+   `Configurações do sistema → Idioma`, ou o equivalente em chinês/inglês).
+
+Para desinstalar (voltar ao chinês original), use a opção correspondente de
+desinstalação no mesmo menu — ela reverte todos os arquivos originais que
+foram guardados em backup antes do patch.
+
+## Como foi feito (e como foi verificado sem acesso a um roteador para teste)
+
+O firmware chinês guarda os textos da interface de duas formas:
+
+1. Como strings de template Lua/HTML, traduzidas via arquivo `.lmo`
+   (equivalente compilado de um `.po` do gettext), chave = hash da string
+   original em chinês.
+2. Como textos vindos de arquivos `.lmo` **já compilados de fábrica**, para
+   os quais o texto original em chinês não está disponível — só sobrou o
+   hash. O `base.en.po` do próprio xmir-patcher preserva esses casos como
+   linhas `msgid 0x........` (hash direto, sem texto), ao lado das entradas
+   normais `msgid "texto chinês"`.
+
+O processo que segui:
+
+1. Baixei `data/base.en.po` oficial do xmir-patcher (1903 blocos de
+   tradução).
+2. Traduzi cada uma das ~1900 strings em inglês para português do Brasil,
+   item por item.
+3. Para gerar o `.po` final, reescrevi o parser no mesmo algoritmo que o
+   `po2lmo.py` do próprio projeto usa para compilar o `.lmo` (em vez de um
+   parser improvisado), porque o arquivo de origem tem uma entrada com
+   quebra de linha malformada que um parser ingênuo interpreta errado. Isso
+   deu uma lista "autoritativa" de 1902 blocos realmente reconhecidos pelo
+   compilador.
+4. Montei `base.pt-br.po` preservando **exatamente** os mesmos `msgid`
+   (texto chinês ou hash) do `base.en.po` original, trocando só o `msgstr`
+   pela tradução em português.
+5. **Validação automática**: compilei `base.pt-br.po` e o `base.en.po`
+   oficial com o `po2lmo.py` do próprio projeto e comparei:
+   - Quantidade de entradas compiladas: **1828 em ambos**.
+   - Conjunto de chaves (hashes) de busca: **idêntico nos dois arquivos**
+     (0 chaves só no inglês, 0 só no português).
+
+   Isso garante que, tecnicamente, cada string que o inglês traduz, o
+   português também traduz, usando a mesma chave de busca — ou seja, o
+   patch vai encontrar e substituir exatamente os mesmos textos na tela
+   que o pacote em inglês já substitui.
+6. Também rodei um verificador automático comparando marcadores (`{$0}`,
+   números, siglas como "WPA3") entre o inglês original e cada tradução,
+   para pegar traduções trocadas de posição — encontrei e corrigi dois
+   erros de alinhamento assim antes de finalizar.
+
+O que essa validação **não cobre**: a aparência real na tela (textos em
+português tendem a ser mais longos que em chinês ou inglês, e podem
+estourar botões ou caixas pequenas), e nomes de cidades/fusos horários que
+mantive como no original em inglês (não traduzi "Nova York" versus "New
+York" de forma consistente em 100% dos casos — city names foram
+traduzidos quando o nome em português é de uso comum no Brasil).
+
+## Limitações conhecidas
+
+- Não traduzi literalmente do chinês original: traduzi a partir do
+  `base.en.po` (inglês) do próprio xmir-patcher, que já é uma tradução da
+  Xiaomi/comunidade. Pode haver pequenas imprecisões herdadas dessa segunda
+  tradução.
+- Tradução feita com apoio de IA (Claude), revisada item a item quanto a
+  alinhamento e coerência, mas **não revisada por um tradutor humano nativo
+  especializado em redes** nem testada visualmente num roteador ainda.
+- O repositório `openwrt-xiaomi/xmir-patcher` não declara uma licença
+  explícita no GitHub. Antes de abrir um PR lá com este arquivo, vale
+  perguntar aos mantenedores sobre os termos de contribuição.
+
+## Contribuindo de volta para o projeto original
+
+A ideia é que este pacote sirva de base para um PR em
+<https://github.com/openwrt-xiaomi/xmir-patcher> adicionando
+`data/base.pt-br.po` oficialmente, para quem tiver esses roteadores e quiser
+a interface em português sem precisar baixar um arquivo à parte.

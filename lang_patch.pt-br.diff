@@ -1,0 +1,18 @@
+Pequeno ajuste opcional em data/lang_patch.sh do xmir-patcher, para que o
+pt-BR apareça com nome próprio no seletor de idiomas do roteador (em vez de
+aparecer apenas como um código). Sem isso, o arquivo .lmo já funciona; isso
+só melhora a exibição do nome do idioma.
+
+Aplique manualmente (ou com `patch -p1 < lang_patch.pt-br.diff` dentro do
+clone do xmir-patcher) adicionando esta linha logo após as duas linhas
+"uci set luci.languages...":
+
+--- a/data/lang_patch.sh
++++ b/data/lang_patch.sh
+@@ -75,5 +75,6 @@
+ MAIN_LANG=$( uci -q get luci.main.lang )
+ [ "$MAIN_LANG" == "" ] && uci set luci.main.lang=en
+ uci set luci.languages.ru=Русский
+ uci set luci.languages.en=English
++uci set luci.languages.pt-br=Português (Brasil)
+ uci commit luci
